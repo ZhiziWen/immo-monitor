@@ -36,5 +36,8 @@
     "eccafc1a-5016-4aa8-8618-2b9b7492b722",
     "ff7087d0-403f-4034-8ab5-5cf2d4b2fb3d"
   ],
-  "sources_confirmed": []
+  "sources_confirmed": [
+    "Apartments",
+    "Houses"
+  ]
 }
