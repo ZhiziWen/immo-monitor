@@ -1,0 +1,72 @@
+name: Grettstadt Cloud Daily Digest
+
+on:
+  schedule:
+    - cron: '0 9 * * *'
+      timezone: Europe/Berlin
+  push:
+    branches: [main]
+    paths:
+      - cloud_rental_digest.py
+      - rental_email_layout.py
+      - tests/test_cloud_digest.py
+      - .github/workflows/rental-cloud-digest.yml
+  pull_request:
+    paths:
+      - cloud_rental_digest.py
+      - rental_email_layout.py
+      - tests/test_cloud_digest.py
+      - .github/workflows/rental-cloud-digest.yml
+  workflow_dispatch:
+    inputs:
+      send_email:
+        description: Send the digest (otherwise verify sources without sending)
+        type: boolean
+        default: false
+
+concurrency:
+  group: grettstadt-cloud-digest-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  digest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: write
+    env:
+      FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: true
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install digest dependencies
+        run: pip install requests==2.31.0 beautifulsoup4==4.12.3
+      - name: Test alert parsing and delivery safeguards
+        run: python -m unittest discover -s tests -p test_cloud_digest.py -v
+      - name: Read provider alerts and build mobile email
+        id: monitor
+        if: ${{ github.event_name != 'pull_request' }}
+        env:
+          GMAIL_USER: ${{ secrets.GMAIL_USER }}
+          GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+          NOTIFY_EMAIL: ${{ secrets.NOTIFY_EMAIL }}
+          DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && !inputs.send_email }}
+        run: |
+          if [ "$DRY_RUN" = "true" ]; then
+            python cloud_rental_digest.py
+          else
+            python cloud_rental_digest.py --send
+          fi
+      - name: Save successfully delivered public listing IDs
+        if: ${{ always() && (steps.monitor.outcome == 'success' || steps.monitor.outcome == 'failure') }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add seen_cloud_rentals.json
+          if ! git diff --staged --quiet; then
+            git commit -m "chore: record delivered cloud rental alerts [skip ci]"
+            git pull --rebase
+            git push
+          fi
