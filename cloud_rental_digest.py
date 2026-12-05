@@ -81,7 +81,7 @@ def parse_card(text, url, category, min_rooms=4, min_area=90):
     room_count = float(rooms.group(1).replace(',', '.'))
     space = de_number(area.group(1))
     amount = de_number(rent.group(1))
-    if room_count < min_rooms or space < min_area or amount <= 0:
+    if room_count < min_rooms or space < min_area or space <= 0 or amount <= 0:
         return None
     # Address data must come from an address-like postcode/city sequence in the card.
     address = re.search(r'\b(\d{5})\s+([A-ZÄÖÜ][A-Za-zÄÖÜäöüß .-]+?)(?=\s*[|•\n]|$)', text)
@@ -132,7 +132,8 @@ def parse_alert(raw, resolver=resolve_listing):
         valid = re.search(r'ab\s*4\s*Zi', text) and re.search(r'ab\s*90\s*m²', text)
         return [], category if valid else None, False
     rows = {}
-    candidates = 0
+    parsed_cards = set()
+    resolved = {}
     for link in soup.select('a[href]'):
         context = None
         for parent in list(link.parents)[:7]:
@@ -151,16 +152,27 @@ def parse_alert(raw, resolver=resolve_listing):
             continue
         if re.search(r'abmelden|deaktivieren|bearbeiten|einstell|privacy|unsubscribe', link.get_text(' ', strip=True), re.I):
             continue
-        candidates += 1
-        url = resolver(link['href'])
+        href = link['href']
+        if href not in resolved:
+            resolved[href] = resolver(href)
+        url = resolved[href]
         if not url:
             continue
-        row = parse_card(context, url, category)
+        # Native alerts omit the search's property type. Use an explicit house
+        # description in the card when available (including German diminutives).
+        card_category = category
+        if re.search(r'\b(?:Haus|Häuschen|Häuser|Einfamilienhaus|Zweifamilienhaus|Reihenhaus|Reihenmittelhaus|Reihenendhaus|Doppelhaushälfte|Bungalow)\b', context, re.I):
+            card_category = 'Houses'
+        # A readable alternative below our limits is a valid, filtered card,
+        # not a parser failure. Missing price/area/rooms still fails visibly.
+        row = parse_card(context, url, card_category, min_rooms=0, min_area=0)
         if row:
-            rows[row['id']] = row
-    # Any non-confirmation Grettstadt provider alert without parseable rows is a
+            parsed_cards.add(row['id'])
+            if row['rooms'] >= 4 and Decimal(row['area_m2']) >= 90:
+                rows[row['id']] = row
+    # Any non-confirmation Grettstadt provider alert without readable cards is a
     # visible parsing failure, never a successful "no new properties" result.
-    return list(rows.values()), None, not rows
+    return list(rows.values()), None, not parsed_cards
 
 
 def fetch_mail():

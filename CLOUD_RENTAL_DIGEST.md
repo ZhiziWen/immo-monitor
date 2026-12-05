@@ -45,11 +45,13 @@ hosts and converted to canonical public `/expose/ID` links. Unknown fields are
 labelled. A price without an explicit cold-rent label is called advertised rent,
 not cold rent. Construction years are shown only if provided in the alert.
 
-The initial source mailbox contained the two genuine subscription confirmations;
-no actual new-property alert was available at deployment time. Card parsing is
-covered by synthetic regression fixtures, not claimed as live-alert validation.
-Relevant unparseable emails produce a diagnostic email and a failed Actions run.
-Review and update the parser when the first real alert uses a different template.
+On 2026-12-05 the parser was verified against three actual provider alerts:
+one matching 4-room, 100 m² house and two alternative apartments below 90 m².
+Readable alternatives below the minimum room/area limits are excluded without
+being misreported as parser failures. Native house descriptions such as
+"Häuschen" also classify correctly when the search-type heading is absent.
+Private source emails are not committed. Synthetic regression cases cover these
+formats. Relevant unparseable emails produce a diagnostic email and a failed run.
 
 ## Delivery and state
 
@@ -61,7 +63,8 @@ in source code, logs, artifacts or commits.
 The English email uses mobile single-column cards, houses before apartments,
 and exact Grettstadt matches before surrounding towns. Exact matches are red;
 `NEW in Grettstadt` appears only for previously unsent public listing IDs.
-The saved state contains only public listing IDs and source-confirmation flags.
+The saved state contains public listing IDs, source-confirmation flags and the
+last successful daily delivery date/time in Europe/Berlin.
 Existing listing IDs from the previously emailed report seed the history.
 
 State advances only after SMTP accepts delivery for every configured recipient.
@@ -73,9 +76,9 @@ unparsed source alerts never silently become a successful empty search.
 
 - PR runs install dependencies and execute the parser/delivery tests; they do not
   access mailbox secrets or send email.
-- A push of digest code to main runs tests and sends one live verification digest.
+- A push of digest code to main runs tests and attempts the daily digest if due.
 - Manual runs default to checking sources without sending. Select `send_email`
-  to send an additional digest intentionally.
+  to send if due; select `force_resend` too for an intentional additional send.
 - Check the Actions summary for source-message count, new matching listing count,
   exact Grettstadt matches, parser failures and whether email was submitted.
 

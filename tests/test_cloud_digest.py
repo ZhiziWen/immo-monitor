@@ -54,6 +54,25 @@ class ParsingTests(unittest.TestCase):
         for text in ['3,5 Zimmer 120 m² 900 €', '4 Zimmer 89 m² 900 €']:
             self.assertIsNone(digest.parse_card(text, 'https://www.immowelt.de/expose/test', 'Houses'))
 
+    def test_native_alternative_below_limits_is_filtered_without_failure(self):
+        for size in ('88,51', '83'):
+            raw = message(f'''<p>Alternatives Angebot für dich in Grettstadt</p>
+                <table><tr><td><a href="https://www.immowelt.de/expose/alternative">
+                750 € Kaltmiete Wohnung 4 Zimmer · {size} m² Schweinfurt (97422)
+                </a></td></tr></table>''')
+            self.assertEqual(digest.parse_alert(raw), ([], None, False))
+
+    def test_native_house_card_without_search_type_heading(self):
+        raw = message('''<p>Neues Angebot für dich in Grettstadt</p>
+            <table><tr><td><a href="https://www.immowelt.de/expose/native-house">
+            1.050 € Kaltmiete Freistehendes Häuschen– modern, gepflegt
+            4 Zimmer · 100 m² Gerolzhofen (97447)</a></td></tr></table>''')
+        rows, _, failed = digest.parse_alert(raw)
+        self.assertFalse(failed)
+        self.assertEqual(rows[0]['category'], 'Houses')
+        self.assertEqual(rows[0]['cold_rent_per_m2_eur'], '10.50')
+        self.assertFalse(rows[0]['exact_grettstadt'])
+
     def test_unparseable_relevant_alert_is_visible_failure(self):
         self.assertTrue(digest.parse_alert(message('<p>Grettstadt - neue Angebote; format changed</p>'))[2])
 
