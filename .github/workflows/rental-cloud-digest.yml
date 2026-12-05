@@ -16,12 +16,14 @@ on:
     branches: [main]
     paths:
       - cloud_rental_digest.py
+      - rental_archive.py
       - rental_email_layout.py
       - tests/test_cloud_digest.py
       - .github/workflows/rental-cloud-digest.yml
   pull_request:
     paths:
       - cloud_rental_digest.py
+      - rental_archive.py
       - rental_email_layout.py
       - tests/test_cloud_digest.py
       - .github/workflows/rental-cloud-digest.yml
@@ -60,6 +62,13 @@ jobs:
         run: pip install requests==2.31.0 beautifulsoup4==4.12.3
       - name: Test alert parsing and delivery safeguards
         run: python -m unittest discover -s tests -p test_cloud_digest.py -v
+      - name: Update cumulative rental archive without sending email
+        id: archive
+        if: ${{ github.event_name != 'pull_request' }}
+        env:
+          GMAIL_USER: ${{ secrets.GMAIL_USER }}
+          GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+        run: python cloud_rental_digest.py --archive-only
       - name: Read provider alerts and build mobile email
         id: monitor
         if: ${{ github.event_name != 'pull_request' }}
@@ -79,12 +88,12 @@ jobs:
               python cloud_rental_digest.py --send
             fi
           fi
-      - name: Save successfully delivered public listing IDs
-        if: ${{ always() && (steps.monitor.outcome == 'success' || steps.monitor.outcome == 'failure') }}
+      - name: Save public listing archive and email delivery state
+        if: ${{ always() && (steps.archive.outcome == 'success' || steps.archive.outcome == 'failure' || steps.monitor.outcome == 'success' || steps.monitor.outcome == 'failure') }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add seen_cloud_rentals.json
+          git add seen_cloud_rentals.json rental_archive.json RENTAL_ARCHIVE.md
           if ! git diff --staged --quiet; then
             git commit -m "chore: record delivered cloud rental alerts [skip ci]"
             git pull --rebase

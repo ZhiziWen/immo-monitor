@@ -53,7 +53,24 @@ being misreported as parser failures. Native house descriptions such as
 Private source emails are not committed. Synthetic regression cases cover these
 formats. Relevant unparseable emails produce a diagnostic email and a failed run.
 
-## Delivery and state
+## Cumulative rental archive
+
+Open [RENTAL_ARCHIVE.md](RENTAL_ARCHIVE.md) for all recorded matching listings,
+including those previously emailed. Each listing has a first-discovered date
+in Europe/Berlin, rooms, area, rent, price per m², construction year when known,
+and a canonical public link. Houses precede apartments; exact Grettstadt matches
+are marked. The archive is English and uses individual entries for mobile reading.
+
+The initial 35 listings use 2026-12-04, the earliest saved browser search snapshot;
+this is not the property's publication date. The new house uses 2026-12-05.
+`rental_archive.json` stores public details only. Every cloud attempt runs
+`python cloud_rental_digest.py --archive-only` before the daily delivery guard,
+so new history is collected even after today's email was sent. First dates and
+details are preserved on repeats; expired listings remain as history. Collecting
+a listing does not mark it emailed or prevent it appearing in the next digest.
+The archive is linked from the repository and is not attached to daily emails.
+
+## Email delivery and state
 
 Reuse existing repository secrets: `GMAIL_USER`, `GMAIL_APP_PASSWORD`, and
 `NOTIFY_EMAIL` (comma-separated recipients). Gmail app-password access must work

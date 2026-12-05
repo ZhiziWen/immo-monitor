@@ -219,6 +219,21 @@ def delivery_due(state, now):
     return local.hour >= 9 and state.get('last_successful_digest_date') != local.date().isoformat()
 
 
+def update_archive(messages=None, now=None):
+    from rental_archive import record_listings
+    now = (now or datetime.now(ZoneInfo('Europe/Berlin'))).astimezone(ZoneInfo('Europe/Berlin'))
+    rows, failures = [], 0
+    for raw in fetch_mail() if messages is None else messages:
+        parsed, _, failed = parse_alert(raw)
+        rows.extend(parsed)
+        failures += int(failed)
+    total = record_listings(rows, now.date().isoformat())
+    print(f'Archive: {total} recorded listings; unparsed alerts: {failures}; no email sent.')
+    if failures:
+        raise RuntimeError('Archive coverage incomplete: provider alerts could not all be parsed')
+    return total
+
+
 def run(send=False, messages=None, now=None, force=False):
     now = (now or datetime.now(ZoneInfo('Europe/Berlin'))).astimezone(ZoneInfo('Europe/Berlin'))
     state = json.loads(STATE.read_text())
@@ -296,9 +311,13 @@ if __name__ == '__main__':
     parser = argparse.ArgumentParser()
     parser.add_argument('--send', action='store_true')
     parser.add_argument('--force', action='store_true', help='Intentionally resend even if today was already delivered')
+    parser.add_argument('--archive-only', action='store_true', help='Update public listing history without sending email')
     args = parser.parse_args()
     try:
-        run(send=args.send, force=args.force)
+        if args.archive_only:
+            update_archive()
+        else:
+            run(send=args.send, force=args.force)
     except Exception as exc:
         # Avoid exception URLs/messages that could contain mailbox or tracking tokens.
         print('Cloud digest failed:', type(exc).__name__)

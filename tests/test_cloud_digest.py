@@ -8,6 +8,7 @@ from pathlib import Path
 from unittest.mock import patch
 
 import cloud_rental_digest as digest
+import rental_archive as archive
 
 
 def message(html, sender='suche@info.immowelt.de'):
@@ -178,6 +179,49 @@ class DeliveryTests(unittest.TestCase):
         self.assertTrue(digest.delivery_due(self.initial, datetime(2026, 7, 5, 7, 0, tzinfo=utc)))
         self.assertFalse(digest.delivery_due(self.initial, datetime(2026, 12, 5, 7, 0, tzinfo=utc)))
         self.assertTrue(digest.delivery_due(self.initial, datetime(2026, 12, 5, 8, 0, tzinfo=utc)))
+
+
+class ArchiveTests(unittest.TestCase):
+    def setUp(self):
+        self.directory = tempfile.TemporaryDirectory()
+        self.path = Path(self.directory.name)
+        self.patches = [patch.object(archive, 'ARCHIVE', self.path / 'archive.json'),
+                        patch.object(archive, 'DOCUMENT', self.path / 'archive.md')]
+        for item in self.patches:
+            item.start()
+
+    def tearDown(self):
+        for item in reversed(self.patches):
+            item.stop()
+        self.directory.cleanup()
+
+    def test_repeat_preserves_first_date_and_does_not_duplicate(self):
+        rows = digest.parse_alert(alert())[0]
+        archive.record_listings(rows, '2026-12-04')
+        archive.record_listings(rows, '2026-12-05')
+        records = json.loads(archive.ARCHIVE.read_text())['listings']
+        self.assertEqual(len(records), 1)
+        self.assertEqual(records[0]['first_discovered_date'], '2026-12-04')
+        self.assertIn('First discovered: 2026-12-04', archive.DOCUMENT.read_text())
+        self.assertNotIn('tracking', archive.ARCHIVE.read_text())
+
+    def test_archive_has_no_dependency_on_smtp_or_notification_history(self):
+        now = datetime(2026, 12, 5, 15, 20, tzinfo=ZoneInfo('Europe/Berlin'))
+        with patch.object(digest, 'send_mail') as send, patch.object(digest.STATE.__class__, 'read_text', side_effect=AssertionError('Must not read delivery history')):
+            total = digest.update_archive(messages=[alert()], now=now)
+        self.assertEqual(total, 1)
+        send.assert_not_called()
+        records = json.loads(archive.ARCHIVE.read_text())['listings']
+        self.assertEqual(records[0]['first_discovered_date'], '2026-12-05')
+
+    def test_valid_history_is_saved_even_when_another_alert_fails(self):
+        with self.assertRaises(RuntimeError):
+            digest.update_archive(messages=[alert(), message('<p>Grettstadt: changed format</p>')])
+        self.assertEqual(len(json.loads(archive.ARCHIVE.read_text())['listings']), 1)
+
+    def test_invalid_external_link_cannot_enter_public_archive(self):
+        with self.assertRaises(ValueError):
+            archive.record_listings([{'id': 'test', 'url': 'https://evil.test/expose/test?secret=value'}], '2026-12-05')
 
 
 if __name__ == '__main__':
