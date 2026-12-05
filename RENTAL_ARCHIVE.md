@@ -17,7 +17,7 @@ First discovered is the date this monitor first recorded the listing (Europe/Ber
 - Rent: €1050/month (cold rent) · €10.50/m²
 - Year built: 2014
 - Sources: year — User-verified listing detail; type — User-verified listing detail
-- Detail check: blocked
+- Detail check: blocked · 2026-12-05
 - Energy: Not specified · Availability at discovery: See listing
 - [Open listing](https://www.immowelt.de/expose/25p8keyrh6n2) · ID: 25p8keyrh6n2
 
@@ -30,7 +30,7 @@ First discovered is the date this monitor first recorded the listing (Europe/Ber
 - Rent: €1700/month (cold rent) · €13.61/m²
 - Year built: 1900
 - Sources: year — Earlier verified search record; type — Earlier verified search record
-- Detail check: Not yet checked automatically
+- Detail check: blocked · 2026-12-05
 - Energy: B · Availability at discovery: 2027-02-01
 - [Open listing](https://www.immowelt.de/expose/250a3afb-e68c-4cc3-99fa-1a3dc8b2ec85) · ID: 250a3afb-e68c-4cc3-99fa-1a3dc8b2ec85
 
@@ -43,7 +43,7 @@ First discovered is the date this monitor first recorded the listing (Europe/Ber
 - Rent: €1260/month (cold rent) · €7.12/m²
 - Year built: 1972
 - Sources: year — Earlier verified search record; type — Earlier verified search record
-- Detail check: Not yet checked automatically
+- Detail check: blocked · 2026-12-05
 - Energy: Not specified · Availability at discovery: Immediately
 - [Open listing](https://www.immowelt.de/expose/26345bp8ybmy) · ID: 26345bp8ybmy
 
@@ -201,7 +201,7 @@ First discovered is the date this monitor first recorded the listing (Europe/Ber
 - Rent: €1220/month (cold rent) · €11.84/m²
 - Year built: 2011
 - Sources: year — Earlier verified search record; type — Not yet verified
-- Detail check: Not yet checked automatically
+- Detail check: blocked · 2026-12-05
 - Energy: A · Availability at discovery: Immediately
 - [Open listing](https://www.immowelt.de/expose/0de04586-ad2c-4b89-acce-1d7019a4ff42) · ID: 0de04586-ad2c-4b89-acce-1d7019a4ff42
 
@@ -212,9 +212,9 @@ First discovered is the date this monitor first recorded the listing (Europe/Ber
 - Type: Not yet verified · Category: Apartments
 - Rooms: 4 · Living area: 95 m²
 - Rent: €945/month (cold rent) · €9.95/m²
-- Year built: Not specified
+- Year built: Not verified - detail page unavailable
 - Sources: year — Not yet verified; type — Not yet verified
-- Detail check: Not yet checked automatically
+- Detail check: blocked · 2026-12-05
 - Energy: Not specified · Availability at discovery: Immediately
 - [Open listing](https://www.immowelt.de/expose/23ejsdnl6jtq) · ID: 23ejsdnl6jtq
 
@@ -227,7 +227,7 @@ First discovered is the date this monitor first recorded the listing (Europe/Ber
 - Rent: €1130/month (cold rent) · €8.31/m²
 - Year built: 1993
 - Sources: year — Earlier verified search record; type — Not yet verified
-- Detail check: Not yet checked automatically
+- Detail check: blocked · 2026-12-05
 - Energy: Not specified · Availability at discovery: 2027-02-01
 - [Open listing](https://www.immowelt.de/expose/261rapfkkglu) · ID: 261rapfkkglu
 

@@ -16,7 +16,9 @@
       "url": "https://www.immowelt.de/expose/0de04586-ad2c-4b89-acce-1d7019a4ff42",
       "first_discovered_date": "2026-12-04",
       "discovery_date_basis": "Earliest saved browser search snapshot (not provider publication date)",
-      "year_built_source": "Earlier verified search record"
+      "year_built_source": "Earlier verified search record",
+      "detail_status": "blocked",
+      "detail_checked_at": "2026-12-05T15:54:59.067194+01:00"
     },
     {
       "id": "23ejsdnl6jtq",
@@ -26,14 +28,16 @@
       "area_m2": "95",
       "cold_rent_eur": "945",
       "cold_rent_per_m2_eur": "9.95",
-      "year_built_display": "Not specified",
+      "year_built_display": "Not verified - detail page unavailable",
       "energy": "Not specified",
       "available": "Immediately",
       "exact_grettstadt": false,
       "url": "https://www.immowelt.de/expose/23ejsdnl6jtq",
       "first_discovered_date": "2026-12-04",
       "discovery_date_basis": "Earliest saved browser search snapshot (not provider publication date)",
-      "year_built_source": "Not yet verified"
+      "year_built_source": "Not yet verified",
+      "detail_status": "blocked",
+      "detail_checked_at": "2026-12-05T15:54:59.067194+01:00"
     },
     {
       "id": "250a3afb-e68c-4cc3-99fa-1a3dc8b2ec85",
@@ -52,7 +56,9 @@
       "discovery_date_basis": "Earliest saved browser search snapshot (not provider publication date)",
       "year_built_source": "Earlier verified search record",
       "property_type": "Mid-terrace house",
-      "property_type_source": "Earlier verified search record"
+      "property_type_source": "Earlier verified search record",
+      "detail_status": "blocked",
+      "detail_checked_at": "2026-12-05T15:54:59.067194+01:00"
     },
     {
       "id": "25p8keyrh6n2",
@@ -73,7 +79,8 @@
       "year_built_source": "User-verified listing detail",
       "property_type": "Detached single-family house",
       "property_type_source": "User-verified listing detail",
-      "detail_status": "blocked"
+      "detail_status": "blocked",
+      "detail_checked_at": "2026-12-05T15:54:59.067194+01:00"
     },
     {
       "id": "261rapfkkglu",
@@ -90,7 +97,9 @@
       "url": "https://www.immowelt.de/expose/261rapfkkglu",
       "first_discovered_date": "2026-12-04",
       "discovery_date_basis": "Earliest saved browser search snapshot (not provider publication date)",
-      "year_built_source": "Earlier verified search record"
+      "year_built_source": "Earlier verified search record",
+      "detail_status": "blocked",
+      "detail_checked_at": "2026-12-05T15:54:59.067194+01:00"
     },
     {
       "id": "26345bp8ybmy",
@@ -109,7 +118,9 @@
       "discovery_date_basis": "Earliest saved browser search snapshot (not provider publication date)",
       "year_built_source": "Earlier verified search record",
       "property_type": "Detached house",
-      "property_type_source": "Earlier verified search record"
+      "property_type_source": "Earlier verified search record",
+      "detail_status": "blocked",
+      "detail_checked_at": "2026-12-05T15:54:59.067194+01:00"
     },
     {
       "id": "263adj72vb2v",
