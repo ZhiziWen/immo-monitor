@@ -31,14 +31,19 @@ def escaped(value):
 
 
 def render_document(records):
+    from rental_market_history import history_lines
     lines = ['# Grettstadt rental archive', '',
              'Search: Grettstadt +20 km · 4+ rooms · 90+ m².', '',
              f'**{len(records)} recorded listings.** Houses appear before apartments.', '',
              'First discovered is the date this monitor first recorded the listing '
              '(Europe/Berlin), not its publication date. Historical entries use the '
              'earliest saved search record. Listings remain here even if removed by '
-             'the provider; current availability has not been rechecked. Different '
-             'listing IDs may advertise the same home.', '']
+             'the provider. Different listing IDs may advertise the same home.', '',
+             'Price histories contain observed asking prices only. First discovery '
+             'is not the publication date; removal is not proof of a lease. Failed '
+             'or blocked checks leave current availability unknown. Historical '
+             'price changes before our first observation cannot be reconstructed. '
+             'A relisted home with a new ID is not automatically linked.', '']
     for category in ('Houses', 'Apartments'):
         subset = [r for r in records if r['category'] == category]
         lines += [f'## {category} ({len(subset)})', '']
@@ -54,13 +59,17 @@ def render_document(records):
                       f"- Sources: year — {escaped(r.get('year_built_source', 'Not yet verified'))}; type — {escaped(r.get('property_type_source', 'Not yet verified'))}",
                       f"- Detail check: {escaped(r.get('detail_status', 'Not yet checked automatically'))}{' · ' + escaped(r['detail_checked_at'][:10]) if r.get('detail_checked_at') else ''}",
                       f"- Energy: {escaped(r.get('energy', 'Not specified'))} · Availability at discovery: {escaped(r.get('available', 'See listing'))}",
+                      *history_lines(r),
                       f"- [Open listing]({r['url']}) · ID: {escaped(r['id'])}", '']
     return '\n'.join(lines) + '\n'
 
 
 def record_listings(rows, discovered_date, basis='First parsed by cloud monitor'):
+    from rental_market_history import initialise, observe_price, observe_check
     data = json.loads(ARCHIVE.read_text()) if ARCHIVE.exists() else {'schema_version': 1, 'listings': []}
     records = {r['id']: r for r in data['listings']}
+    for saved in records.values():
+        initialise(saved)
     for row in rows:
         cleaned = clean_listing(row)
         # Preserve the first saved details/date across repeats and later changes.
@@ -77,6 +86,12 @@ def record_listings(rows, discovered_date, basis='First parsed by cloud monitor'
                 if new and not new.startswith(('Not ', 'Unknown')) and (not old or old.startswith(('Not ', 'Unknown'))):
                     saved[field] = cleaned[field]
                     saved[source] = cleaned.get(source, 'Provider alert')
+        saved = records[cleaned['id']]
+        if not row.get('observation_date_unverified'):
+            observed_at = row.get('price_observed_at', discovered_date)
+            observe_price(saved, cleaned['cold_rent_eur'], cleaned['area_m2'],
+                          cleaned.get('rent_label', 'cold rent'), observed_at, 'Provider alert')
+            observe_check(saved, 'active', observed_at, 'Provider alert')
     data['listings'] = sorted(records.values(), key=lambda r: r['id'])
     for path, content in ((ARCHIVE, json.dumps(data, ensure_ascii=False, indent=2) + '\n'),
                           (DOCUMENT, render_document(data['listings']))):

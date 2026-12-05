@@ -225,11 +225,28 @@ def delivery_due(state, now):
 
 
 def update_archive(messages=None, now=None):
+    from email.utils import parsedate_to_datetime
     from rental_archive import record_listings
     now = (now or datetime.now(ZoneInfo('Europe/Berlin'))).astimezone(ZoneInfo('Europe/Berlin'))
     rows, failures = [], 0
     for raw in fetch_mail() if messages is None else messages:
         parsed, _, failed = parse_alert(raw)
+        # Replayed 14-day emails are dated observations, not live page checks.
+        try:
+            observed = parsedate_to_datetime(str(email.message_from_bytes(raw, policy=default).get('Date', '')))
+            if observed.tzinfo is None:
+                observed = observed.replace(tzinfo=ZoneInfo('Europe/Berlin'))
+            observed = observed.astimezone(ZoneInfo('Europe/Berlin'))
+            if observed > now:
+                observed = now
+        except (ValueError, TypeError, IndexError):
+            observed = None
+        if observed:
+            for row in parsed:
+                row['price_observed_at'] = observed.isoformat()
+        else:
+            for row in parsed:
+                row['observation_date_unverified'] = True
         rows.extend(parsed)
         failures += int(failed)
     total = record_listings(rows, now.date().isoformat())

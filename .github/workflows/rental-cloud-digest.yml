@@ -18,6 +18,7 @@ on:
       - cloud_rental_digest.py
       - rental_archive.py
       - listing_details.py
+      - rental_market_history.py
       - rental_email_layout.py
       - tests/test_cloud_digest.py
       - .github/workflows/rental-cloud-digest.yml
@@ -26,6 +27,7 @@ on:
       - cloud_rental_digest.py
       - rental_archive.py
       - listing_details.py
+      - rental_market_history.py
       - rental_email_layout.py
       - tests/test_cloud_digest.py
       - .github/workflows/rental-cloud-digest.yml
@@ -71,7 +73,7 @@ jobs:
           GMAIL_USER: ${{ secrets.GMAIL_USER }}
           GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
         run: python cloud_rental_digest.py --archive-only
-      - name: Enrich construction year and property subtype from public details
+      - name: Check asking prices, availability and public property details
         if: ${{ github.event_name != 'pull_request' }}
         continue-on-error: true
         run: python cloud_rental_digest.py --enrich-details

@@ -78,7 +78,8 @@ Each cloud attempt then runs `--enrich-details`. It attempts at most six public
 detail URLs, in order of oldest check/newest discovery, with a ten-second request
 timeout and no redirects. Blocked requests, CAPTCHA pages and unreadable content
 remain explicit in `detail_status` and retry after six hours. Completed checks
-are refreshed after 30 days. Detail enrichment is best effort and does not block
+are refreshed after one day so asking prices and availability can be revisited.
+Detail enrichment is best effort and does not block
 the daily email when the provider refuses access. It does not solve CAPTCHAs or
 depend on the user's browser/computer.
 
@@ -96,6 +97,37 @@ Subtypes include detached, semi-detached, mid/end terrace, two/multi-family,
 bungalow and selected apartment types. `Einfamilienhaus` alone is labelled
 single-family with detachment unspecified; it is not assumed to be detached.
 Historical subtypes are recovered from the previously verified search records.
+
+## Asking-price history and listing lifecycle
+
+`rental_market_history.py` keeps dated asking-price change points and availability
+observations in each archive entry. The existing 36 saved quotes initialize the
+history with their original discovery dates. No earlier price history, platform
+publication date, completed-lease price or signing date is invented.
+
+Every eligible detail refresh attempts to read an explicitly labelled cold rent
+and records active/unavailable/provider-marked-rented status when supported by the
+page. A canonical URL mismatch, redirect, ambiguous price, CAPTCHA, rate limit or
+network failure leaves current availability unknown; it never becomes a rental
+completion. Provider-marked-rented remains the provider's statement, not a
+verified lease or evidence of an achieved rent.
+
+Repeat alerts are dated using their provider Date header and cannot roll a newer
+price back to an old one. Undated repeat emails do not update lifecycle/price
+observations. Identical quotes collapse into change points, while the latest
+price observation date is retained. Price-change percentages are shown only
+where rent basis and living area agree. Check failures do not erase old quotes.
+Unavailable observations bracket removal between the previous active observation
+and the first unavailable observation; they do not prove a completed rental.
+The document shows time since first monitor discovery, not verified days on
+market. Reappearance under the same ID is recorded; relisting under a new ID
+is not automatically recognized or counted as a separate leased property.
+
+The runner checks up to six oldest-due listings per attempt. It therefore takes
+multiple cloud attempts to cover the archive. Price history is best effort:
+Immowelt blocked all six direct detail requests in the preceding live validation,
+and native alert emails may not report every price change or withdrawal.
+Archive updates do not send additional mail or change daily email deduplication.
 
 ## Email delivery and state
 

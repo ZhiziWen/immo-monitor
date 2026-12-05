@@ -10,6 +10,7 @@ from unittest.mock import patch
 import cloud_rental_digest as digest
 import rental_archive as archive
 import listing_details as details
+import rental_market_history as market
 
 
 def message(html, sender='suche@info.immowelt.de'):
@@ -258,6 +259,74 @@ class ArchiveTests(unittest.TestCase):
             enriched = digest.apply_archived_details(digest.parse_alert(alert())[0])[0]
         self.assertEqual(enriched['year_built_display'], '2014')
         self.assertEqual(enriched['property_type'], 'Semi-detached house')
+
+
+class MarketHistoryTests(unittest.TestCase):
+    def row(self):
+        row = digest.parse_alert(alert())[0][0]
+        row['first_discovered_date'] = '2026-12-04'
+        return row
+
+    def test_price_drop_preserves_first_quote_and_old_email_cannot_revert(self):
+        row = self.row()
+        market.observe_price(row, '1100', '120', 'cold rent', '2026-12-10', 'Public listing detail')
+        market.observe_price(row, '1200', '120', 'cold rent', '2026-12-04', 'Provider alert')
+        self.assertEqual(row['cold_rent_eur'], '1100')
+        self.assertEqual(len(row['price_history']), 2)
+        self.assertEqual(row['first_discovered_date'], '2026-12-04')
+        self.assertIn('€-100.00/month (-8.3%)', '\n'.join(market.history_lines(row, today='2026-12-10')))
+
+    def test_same_price_daily_and_replayed_alerts_do_not_duplicate_history(self):
+        row = self.row()
+        for day in ('2026-12-04', '2026-12-05', '2026-12-05'):
+            market.observe_price(row, '1200.00', '120.00', 'cold rent', day, 'Provider alert')
+        self.assertEqual(len(row['price_history']), 1)
+        self.assertEqual(row['last_price_observed_at'], '2026-12-05')
+
+    def test_warm_rent_or_area_change_does_not_claim_price_cut(self):
+        for basis, area in [('advertised rent', '120'), ('cold rent', '140')]:
+            row = self.row()
+            market.observe_price(row, '1100', area, basis, '2026-12-10', 'Public listing detail')
+            self.assertIn('not directly comparable', '\n'.join(market.history_lines(row)))
+
+    def test_errors_do_not_mark_delisted_or_rented(self):
+        row = self.row()
+        for status in ('blocked', 'fetch_failed', 'http_error'):
+            market.observe_check(row, status, '2026-12-05', 'Public listing detail')
+        text = '\n'.join(market.history_lines(row))
+        self.assertIn('Unknown — check failed', text)
+        self.assertNotIn('Disappearance observed', text)
+        self.assertEqual(row['last_active_observed_at'], '2026-12-04')
+
+    def test_disappearance_brackets_then_reappears_without_a_claimed_lease(self):
+        row = self.row()
+        market.observe_check(row, 'active', '2026-12-06', 'Public listing detail')
+        market.observe_check(row, 'unavailable', '2026-12-10', 'Public listing detail')
+        text = '\n'.join(market.history_lines(row))
+        self.assertIn('between 2026-12-06 and 2026-12-10', text)
+        self.assertIn('Achieved rent / completed lease date: not publicly verified', text)
+        market.observe_check(row, 'active', '2026-12-12', 'Public listing detail')
+        self.assertIn('reappeared under same ID', '\n'.join(market.history_lines(row)))
+
+    def test_realistic_cold_price_separates_unit_price_warm_rent_and_parking(self):
+        html = '''<main><h1>Doppelhaushälfte zur Miete</h1><p>120 m² Wohnfläche</p>
+            <section>Kaltmiete 12,50 €/m² 1.500 € Warmmiete 1.800 € Nebenkosten 300 € Stellplatz 40 €</section></main>'''
+        result = market.parse_market_snapshot(html, 'https://www.immowelt.de/expose/test')
+        self.assertEqual(result['market_status'], 'active')
+        self.assertEqual(result['observed_rent_eur'], '1500')
+        self.assertEqual(result['observed_area_m2'], '120')
+
+    def test_generic_page_conflicting_prices_and_mismatched_canonical_rejected(self):
+        url = 'https://www.immowelt.de/expose/test'
+        for html in ('<h1>Suche</h1>Kaltmiete 1000 €',
+                     '<h1>Haus zur Miete</h1>Kaltmiete 1000 € <p>Kaltmiete 1100 €</p>',
+                     '<link rel="canonical" href="https://www.immowelt.de/expose/other"><h1>Haus zur Miete</h1>Kaltmiete 1000 €'):
+            self.assertNotEqual(market.parse_market_snapshot(html, url)['market_status'], 'active')
+
+    def test_inactive_page_is_not_successful_letting(self):
+        result = market.parse_market_snapshot('<h1>Dieses Angebot ist nicht mehr verfügbar</h1>', 'https://www.immowelt.de/expose/test')
+        self.assertEqual(result['market_status'], 'unavailable')
+        self.assertNotIn('observed_rent_eur', result)
 
 
 class DetailTests(unittest.TestCase):

@@ -4,7 +4,9 @@ Search: Grettstadt +20 km · 4+ rooms · 90+ m².
 
 **36 recorded listings.** Houses appear before apartments.
 
-First discovered is the date this monitor first recorded the listing (Europe/Berlin), not its publication date. Historical entries use the earliest saved search record. Listings remain here even if removed by the provider; current availability has not been rechecked. Different listing IDs may advertise the same home.
+First discovered is the date this monitor first recorded the listing (Europe/Berlin), not its publication date. Historical entries use the earliest saved search record. Listings remain here even if removed by the provider. Different listing IDs may advertise the same home.
+
+Price histories contain observed asking prices only. First discovery is not the publication date; removal is not proof of a lease. Failed or blocked checks leave current availability unknown. Historical price changes before our first observation cannot be reconstructed. A relisted home with a new ID is not automatically linked.
 
 ## Houses (14)
 
@@ -19,6 +21,13 @@ First discovered is the date this monitor first recorded the listing (Europe/Ber
 - Sources: year — User-verified listing detail; type — User-verified listing detail
 - Detail check: blocked · 2026-12-05
 - Energy: Not specified · Availability at discovery: See listing
+- Time since first discovery: 0 days (not verified days on market)
+- Asking-price observations (not completed-lease prices):
+  - 2026-12-05: €1050/month (cold rent); 100 m² · Initial saved monitor record
+- Latest recorded quote: €1050/month (cold rent); last price observation 2026-12-05
+- Last observed active: 2026-12-05
+- Current availability: not verified since the saved observation.
+- Achieved rent / completed lease date: not publicly verified
 - [Open listing](https://www.immowelt.de/expose/25p8keyrh6n2) · ID: 25p8keyrh6n2
 
 ### Altstadt, Schweinfurt (mid-terrace house)
@@ -32,6 +41,13 @@ First discovered is the date this monitor first recorded the listing (Europe/Ber
 - Sources: year — Earlier verified search record; type — Earlier verified search record
 - Detail check: blocked · 2026-12-05
 - Energy: B · Availability at discovery: 2027-02-01
+- Time since first discovery: 1 days (not verified days on market)
+- Asking-price observations (not completed-lease prices):
+  - 2026-12-04: €1700/month (cold rent); 124.9 m² · Initial saved monitor record
+- Latest recorded quote: €1700/month (cold rent); last price observation 2026-12-04
+- Last observed active: 2026-12-04
+- Current availability: not verified since the saved observation.
+- Achieved rent / completed lease date: not publicly verified
 - [Open listing](https://www.immowelt.de/expose/250a3afb-e68c-4cc3-99fa-1a3dc8b2ec85) · ID: 250a3afb-e68c-4cc3-99fa-1a3dc8b2ec85
 
 ### Burgweg 3, Oberschwarzach (detached house)
@@ -45,6 +61,13 @@ First discovered is the date this monitor first recorded the listing (Europe/Ber
 - Sources: year — Earlier verified search record; type — Earlier verified search record
 - Detail check: blocked · 2026-12-05
 - Energy: Not specified · Availability at discovery: Immediately
+- Time since first discovery: 1 days (not verified days on market)
+- Asking-price observations (not completed-lease prices):
+  - 2026-12-04: €1260/month (cold rent); 177 m² · Initial saved monitor record
+- Latest recorded quote: €1260/month (cold rent); last price observation 2026-12-04
+- Last observed active: 2026-12-04
+- Current availability: not verified since the saved observation.
+- Achieved rent / completed lease date: not publicly verified
 - [Open listing](https://www.immowelt.de/expose/26345bp8ybmy) · ID: 26345bp8ybmy
 
 ### Uchenhofen, Haßfurt (detached house)
@@ -58,6 +81,13 @@ First discovered is the date this monitor first recorded the listing (Europe/Ber
 - Sources: year — Earlier verified search record; type — Earlier verified search record
 - Detail check: Not yet checked automatically
 - Energy: E · Availability at discovery: 2027-01-01
+- Time since first discovery: 1 days (not verified days on market)
+- Asking-price observations (not completed-lease prices):
+  - 2026-12-04: €1950/month (cold rent); 230 m² · Initial saved monitor record
+- Latest recorded quote: €1950/month (cold rent); last price observation 2026-12-04
+- Last observed active: 2026-12-04
+- Current availability: not verified since the saved observation.
+- Achieved rent / completed lease date: not publicly verified
 - [Open listing](https://www.immowelt.de/expose/26mzd3akmc6h) · ID: 26mzd3akmc6h
 
 ### Deutschhof, Schweinfurt (terraced house)
@@ -71,6 +101,13 @@ First discovered is the date this monitor first recorded the listing (Europe/Ber
 - Sources: year — Earlier verified search record; type — Earlier verified search record
 - Detail check: Not yet checked automatically
 - Energy: Not specified · Availability at discovery: Immediately
+- Time since first discovery: 1 days (not verified days on market)
+- Asking-price observations (not completed-lease prices):
+  - 2026-12-04: €800/month (cold rent); 145 m² · Initial saved monitor record
+- Latest recorded quote: €800/month (cold rent); last price observation 2026-12-04
+- Last observed active: 2026-12-04
+- Current availability: not verified since the saved observation.
+- Achieved rent / completed lease date: not publicly verified
 - [Open listing](https://www.immowelt.de/expose/26rubjzd1ugj) · ID: 26rubjzd1ugj
 
 ### Üchtelhausen (multi-family house)
@@ -84,6 +121,13 @@ First discovered is the date this monitor first recorded the listing (Europe/Ber
 - Sources: year — Earlier verified search record; type — Earlier verified search record
 - Detail check: Not yet checked automatically
 - Energy: G · Availability at discovery: Immediately
+- Time since first discovery: 1 days (not verified days on market)
+- Asking-price observations (not completed-lease prices):
+  - 2026-12-04: €1350/month (cold rent); 215 m² · Initial saved monitor record
+- Latest recorded quote: €1350/month (cold rent); last price observation 2026-12-04
+- Last observed active: 2026-12-04
+- Current availability: not verified since the saved observation.
+- Achieved rent / completed lease date: not publicly verified
 - [Open listing](https://www.immowelt.de/expose/3d29705e-057a-4057-bfee-88a28d4de0fb) · ID: 3d29705e-057a-4057-bfee-88a28d4de0fb
 
 ### Heimgartenweg 22, Bergl, Schweinfurt (end-terrace house)
@@ -97,6 +141,13 @@ First discovered is the date this monitor first recorded the listing (Europe/Ber
 - Sources: year — Earlier verified search record; type — Earlier verified search record
 - Detail check: Not yet checked automatically
 - Energy: C · Availability at discovery: 2027-02-01
+- Time since first discovery: 1 days (not verified days on market)
+- Asking-price observations (not completed-lease prices):
+  - 2026-12-04: €1100/month (cold rent); 135 m² · Initial saved monitor record
+- Latest recorded quote: €1100/month (cold rent); last price observation 2026-12-04
+- Last observed active: 2026-12-04
+- Current availability: not verified since the saved observation.
+- Achieved rent / completed lease date: not publicly verified
 - [Open listing](https://www.immowelt.de/expose/438eab46-7d22-426b-bbcc-b1cf50f60812) · ID: 438eab46-7d22-426b-bbcc-b1cf50f60812
 
 ### Herlheim, Kolitzheim (detached house; first occupancy)
@@ -110,6 +161,13 @@ First discovered is the date this monitor first recorded the listing (Europe/Ber
 - Sources: year — Not yet verified; type — Earlier verified search record
 - Detail check: Not yet checked automatically
 - Energy: Not specified · Availability at discovery: Not specified
+- Time since first discovery: 1 days (not verified days on market)
+- Asking-price observations (not completed-lease prices):
+  - 2026-12-04: €1390/month (cold rent); 120 m² · Initial saved monitor record
+- Latest recorded quote: €1390/month (cold rent); last price observation 2026-12-04
+- Last observed active: 2026-12-04
+- Current availability: not verified since the saved observation.
+- Achieved rent / completed lease date: not publicly verified
 - [Open listing](https://www.immowelt.de/expose/446c535a-16d4-4b2e-ab07-4739dd414482) · ID: 446c535a-16d4-4b2e-ab07-4739dd414482
 
 ### Röthlein (detached house; first occupancy)
@@ -123,6 +181,13 @@ First discovered is the date this monitor first recorded the listing (Europe/Ber
 - Sources: year — Not yet verified; type — Earlier verified search record
 - Detail check: Not yet checked automatically
 - Energy: Not specified · Availability at discovery: Not specified
+- Time since first discovery: 1 days (not verified days on market)
+- Asking-price observations (not completed-lease prices):
+  - 2026-12-04: €1250/month (cold rent); 140 m² · Initial saved monitor record
+- Latest recorded quote: €1250/month (cold rent); last price observation 2026-12-04
+- Last observed active: 2026-12-04
+- Current availability: not verified since the saved observation.
+- Achieved rent / completed lease date: not publicly verified
 - [Open listing](https://www.immowelt.de/expose/788c304f-6550-40ff-a877-7bf88d69ddf3) · ID: 788c304f-6550-40ff-a877-7bf88d69ddf3
 
 ### Volkach (detached house; first occupancy; listing postcode: 97236)
@@ -136,6 +201,13 @@ First discovered is the date this monitor first recorded the listing (Europe/Ber
 - Sources: year — Not yet verified; type — Earlier verified search record
 - Detail check: Not yet checked automatically
 - Energy: Not specified · Availability at discovery: Not specified
+- Time since first discovery: 1 days (not verified days on market)
+- Asking-price observations (not completed-lease prices):
+  - 2026-12-04: €1150/month (cold rent); 120 m² · Initial saved monitor record
+- Latest recorded quote: €1150/month (cold rent); last price observation 2026-12-04
+- Last observed active: 2026-12-04
+- Current availability: not verified since the saved observation.
+- Achieved rent / completed lease date: not publicly verified
 - [Open listing](https://www.immowelt.de/expose/7f3997fd-8a24-49a2-8a60-31dd841f2d62) · ID: 7f3997fd-8a24-49a2-8a60-31dd841f2d62
 
 ### Reupelsdorf, Wiesentheid (detached house)
@@ -149,6 +221,13 @@ First discovered is the date this monitor first recorded the listing (Europe/Ber
 - Sources: year — Not yet verified; type — Earlier verified search record
 - Detail check: Not yet checked automatically
 - Energy: Not specified · Availability at discovery: Not specified
+- Time since first discovery: 1 days (not verified days on market)
+- Asking-price observations (not completed-lease prices):
+  - 2026-12-04: €800/month (cold rent); 100 m² · Initial saved monitor record
+- Latest recorded quote: €800/month (cold rent); last price observation 2026-12-04
+- Last observed active: 2026-12-04
+- Current availability: not verified since the saved observation.
+- Achieved rent / completed lease date: not publicly verified
 - [Open listing](https://www.immowelt.de/expose/8f13b6c7-7488-4384-99b8-c2de0497dbf2) · ID: 8f13b6c7-7488-4384-99b8-c2de0497dbf2
 
 ### Schwebheim (semi-detached house)
@@ -162,6 +241,13 @@ First discovered is the date this monitor first recorded the listing (Europe/Ber
 - Sources: year — Earlier verified search record; type — Earlier verified search record
 - Detail check: Not yet checked automatically
 - Energy: Not specified · Availability at discovery: 2027-03-01
+- Time since first discovery: 1 days (not verified days on market)
+- Asking-price observations (not completed-lease prices):
+  - 2026-12-04: €915/month (cold rent); 122 m² · Initial saved monitor record
+- Latest recorded quote: €915/month (cold rent); last price observation 2026-12-04
+- Last observed active: 2026-12-04
+- Current availability: not verified since the saved observation.
+- Achieved rent / completed lease date: not publicly verified
 - [Open listing](https://www.immowelt.de/expose/9a5d92ee-f010-4b58-bb15-fc32b55bc4dc) · ID: 9a5d92ee-f010-4b58-bb15-fc32b55bc4dc
 
 ### Rimbach, Volkach (detached house)
@@ -175,6 +261,13 @@ First discovered is the date this monitor first recorded the listing (Europe/Ber
 - Sources: year — Not yet verified; type — Earlier verified search record
 - Detail check: Not yet checked automatically
 - Energy: Not specified · Availability at discovery: Immediately
+- Time since first discovery: 1 days (not verified days on market)
+- Asking-price observations (not completed-lease prices):
+  - 2026-12-04: €1490/month (cold rent); 200 m² · Initial saved monitor record
+- Latest recorded quote: €1490/month (cold rent); last price observation 2026-12-04
+- Last observed active: 2026-12-04
+- Current availability: not verified since the saved observation.
+- Achieved rent / completed lease date: not publicly verified
 - [Open listing](https://www.immowelt.de/expose/be6a2326-ea4a-4dac-9e9d-28b4499ec41f) · ID: be6a2326-ea4a-4dac-9e9d-28b4499ec41f
 
 ### Röthlein (semi-detached house; first occupancy)
@@ -188,6 +281,13 @@ First discovered is the date this monitor first recorded the listing (Europe/Ber
 - Sources: year — Not yet verified; type — Earlier verified search record
 - Detail check: Not yet checked automatically
 - Energy: Not specified · Availability at discovery: Not specified
+- Time since first discovery: 1 days (not verified days on market)
+- Asking-price observations (not completed-lease prices):
+  - 2026-12-04: €1660/month (cold rent); 125 m² · Initial saved monitor record
+- Latest recorded quote: €1660/month (cold rent); last price observation 2026-12-04
+- Last observed active: 2026-12-04
+- Current availability: not verified since the saved observation.
+- Achieved rent / completed lease date: not publicly verified
 - [Open listing](https://www.immowelt.de/expose/e9e17efe-e813-4c67-9abb-359056531dbc) · ID: e9e17efe-e813-4c67-9abb-359056531dbc
 
 ## Apartments (22)
@@ -203,6 +303,13 @@ First discovered is the date this monitor first recorded the listing (Europe/Ber
 - Sources: year — Earlier verified search record; type — Not yet verified
 - Detail check: blocked · 2026-12-05
 - Energy: A · Availability at discovery: Immediately
+- Time since first discovery: 1 days (not verified days on market)
+- Asking-price observations (not completed-lease prices):
+  - 2026-12-04: €1220/month (cold rent); 103 m² · Initial saved monitor record
+- Latest recorded quote: €1220/month (cold rent); last price observation 2026-12-04
+- Last observed active: 2026-12-04
+- Current availability: not verified since the saved observation.
+- Achieved rent / completed lease date: not publicly verified
 - [Open listing](https://www.immowelt.de/expose/0de04586-ad2c-4b89-acce-1d7019a4ff42) · ID: 0de04586-ad2c-4b89-acce-1d7019a4ff42
 
 ### Hambach, Dittelbrunn
@@ -216,6 +323,13 @@ First discovered is the date this monitor first recorded the listing (Europe/Ber
 - Sources: year — Not yet verified; type — Not yet verified
 - Detail check: blocked · 2026-12-05
 - Energy: Not specified · Availability at discovery: Immediately
+- Time since first discovery: 1 days (not verified days on market)
+- Asking-price observations (not completed-lease prices):
+  - 2026-12-04: €945/month (cold rent); 95 m² · Initial saved monitor record
+- Latest recorded quote: €945/month (cold rent); last price observation 2026-12-04
+- Last observed active: 2026-12-04
+- Current availability: not verified since the saved observation.
+- Achieved rent / completed lease date: not publicly verified
 - [Open listing](https://www.immowelt.de/expose/23ejsdnl6jtq) · ID: 23ejsdnl6jtq
 
 ### Volkach
@@ -229,6 +343,13 @@ First discovered is the date this monitor first recorded the listing (Europe/Ber
 - Sources: year — Earlier verified search record; type — Not yet verified
 - Detail check: blocked · 2026-12-05
 - Energy: Not specified · Availability at discovery: 2027-02-01
+- Time since first discovery: 1 days (not verified days on market)
+- Asking-price observations (not completed-lease prices):
+  - 2026-12-04: €1130/month (cold rent); 136 m² · Initial saved monitor record
+- Latest recorded quote: €1130/month (cold rent); last price observation 2026-12-04
+- Last observed active: 2026-12-04
+- Current availability: not verified since the saved observation.
+- Achieved rent / completed lease date: not publicly verified
 - [Open listing](https://www.immowelt.de/expose/261rapfkkglu) · ID: 261rapfkkglu
 
 ### Herrleinstraße 38, Augsfeld, Haßfurt
@@ -242,6 +363,13 @@ First discovered is the date this monitor first recorded the listing (Europe/Ber
 - Sources: year — Earlier verified search record; type — Not yet verified
 - Detail check: Not yet checked automatically
 - Energy: Not specified · Availability at discovery: 2027-01-01
+- Time since first discovery: 1 days (not verified days on market)
+- Asking-price observations (not completed-lease prices):
+  - 2026-12-04: €1250/month (cold rent); 151 m² · Initial saved monitor record
+- Latest recorded quote: €1250/month (cold rent); last price observation 2026-12-04
+- Last observed active: 2026-12-04
+- Current availability: not verified since the saved observation.
+- Achieved rent / completed lease date: not publicly verified
 - [Open listing](https://www.immowelt.de/expose/263adj72vb2v) · ID: 263adj72vb2v
 
 ### Volkach
@@ -255,6 +383,13 @@ First discovered is the date this monitor first recorded the listing (Europe/Ber
 - Sources: year — Earlier verified search record; type — Not yet verified
 - Detail check: Not yet checked automatically
 - Energy: B · Availability at discovery: Immediately
+- Time since first discovery: 1 days (not verified days on market)
+- Asking-price observations (not completed-lease prices):
+  - 2026-12-04: €1695/month (cold rent); 153 m² · Initial saved monitor record
+- Latest recorded quote: €1695/month (cold rent); last price observation 2026-12-04
+- Last observed active: 2026-12-04
+- Current availability: not verified since the saved observation.
+- Achieved rent / completed lease date: not publicly verified
 - [Open listing](https://www.immowelt.de/expose/26cccdd5-78be-4fa7-99c9-49128e4d8e23) · ID: 26cccdd5-78be-4fa7-99c9-49128e4d8e23
 
 ### Eßleben, Werneck
@@ -268,6 +403,13 @@ First discovered is the date this monitor first recorded the listing (Europe/Ber
 - Sources: year — Not yet verified; type — Not yet verified
 - Detail check: Not yet checked automatically
 - Energy: Not specified · Availability at discovery: 2027-03-01
+- Time since first discovery: 1 days (not verified days on market)
+- Asking-price observations (not completed-lease prices):
+  - 2026-12-04: €979/month (cold rent); 110 m² · Initial saved monitor record
+- Latest recorded quote: €979/month (cold rent); last price observation 2026-12-04
+- Last observed active: 2026-12-04
+- Current availability: not verified since the saved observation.
+- Achieved rent / completed lease date: not publicly verified
 - [Open listing](https://www.immowelt.de/expose/26cinyn7j4ld) · ID: 26cinyn7j4ld
 
 ### Ostring 22 a, Niederwerrn
@@ -281,6 +423,13 @@ First discovered is the date this monitor first recorded the listing (Europe/Ber
 - Sources: year — Earlier verified search record; type — Not yet verified
 - Detail check: Not yet checked automatically
 - Energy: Not specified · Availability at discovery: 2027-03-01
+- Time since first discovery: 1 days (not verified days on market)
+- Asking-price observations (not completed-lease prices):
+  - 2026-12-04: €850/month (cold rent); 94 m² · Initial saved monitor record
+- Latest recorded quote: €850/month (cold rent); last price observation 2026-12-04
+- Last observed active: 2026-12-04
+- Current availability: not verified since the saved observation.
+- Achieved rent / completed lease date: not publicly verified
 - [Open listing](https://www.immowelt.de/expose/26frj3eq95u7) · ID: 26frj3eq95u7
 
 ### St.-Urban-Straße 8, Stammheim, Kolitzheim
@@ -294,6 +443,13 @@ First discovered is the date this monitor first recorded the listing (Europe/Ber
 - Sources: year — Earlier verified search record; type — Not yet verified
 - Detail check: Not yet checked automatically
 - Energy: Not specified · Availability at discovery: 2027-04-01
+- Time since first discovery: 1 days (not verified days on market)
+- Asking-price observations (not completed-lease prices):
+  - 2026-12-04: €1420/month (cold rent); 123 m² · Initial saved monitor record
+- Latest recorded quote: €1420/month (cold rent); last price observation 2026-12-04
+- Last observed active: 2026-12-04
+- Current availability: not verified since the saved observation.
+- Achieved rent / completed lease date: not publicly verified
 - [Open listing](https://www.immowelt.de/expose/26n9h73iujik) · ID: 26n9h73iujik
 
 ### Altstadt, Schweinfurt
@@ -307,6 +463,13 @@ First discovered is the date this monitor first recorded the listing (Europe/Ber
 - Sources: year — Earlier verified search record; type — Not yet verified
 - Detail check: Not yet checked automatically
 - Energy: D · Availability at discovery: Immediately
+- Time since first discovery: 1 days (not verified days on market)
+- Asking-price observations (not completed-lease prices):
+  - 2026-12-04: €1800/month (cold rent); 243 m² · Initial saved monitor record
+- Latest recorded quote: €1800/month (cold rent); last price observation 2026-12-04
+- Last observed active: 2026-12-04
+- Current availability: not verified since the saved observation.
+- Achieved rent / completed lease date: not publicly verified
 - [Open listing](https://www.immowelt.de/expose/28496379-83ba-467e-8b12-74f92202d702) · ID: 28496379-83ba-467e-8b12-74f92202d702
 
 ### Volkach
@@ -320,6 +483,13 @@ First discovered is the date this monitor first recorded the listing (Europe/Ber
 - Sources: year — Not yet verified; type — Not yet verified
 - Detail check: Not yet checked automatically
 - Energy: Not specified · Availability at discovery: Immediately
+- Time since first discovery: 1 days (not verified days on market)
+- Asking-price observations (not completed-lease prices):
+  - 2026-12-04: €900/month (cold rent); 98 m² · Initial saved monitor record
+- Latest recorded quote: €900/month (cold rent); last price observation 2026-12-04
+- Last observed active: 2026-12-04
+- Current availability: not verified since the saved observation.
+- Achieved rent / completed lease date: not publicly verified
 - [Open listing](https://www.immowelt.de/expose/2cc10674-3754-4112-80db-1c75264d094b) · ID: 2cc10674-3754-4112-80db-1c75264d094b
 
 ### Mainblick, Schonungen
@@ -333,6 +503,13 @@ First discovered is the date this monitor first recorded the listing (Europe/Ber
 - Sources: year — Earlier verified search record; type — Not yet verified
 - Detail check: Not yet checked automatically
 - Energy: Not specified · Availability at discovery: Immediately
+- Time since first discovery: 1 days (not verified days on market)
+- Asking-price observations (not completed-lease prices):
+  - 2026-12-04: €1400/month (cold rent); 280 m² · Initial saved monitor record
+- Latest recorded quote: €1400/month (cold rent); last price observation 2026-12-04
+- Last observed active: 2026-12-04
+- Current availability: not verified since the saved observation.
+- Achieved rent / completed lease date: not publicly verified
 - [Open listing](https://www.immowelt.de/expose/3420e456-076e-4e97-a580-d6bd64645be9) · ID: 3420e456-076e-4e97-a580-d6bd64645be9
 
 ### Strehlhof / Rimbach, Volkach
@@ -346,6 +523,13 @@ First discovered is the date this monitor first recorded the listing (Europe/Ber
 - Sources: year — Not yet verified; type — Not yet verified
 - Detail check: Not yet checked automatically
 - Energy: Not specified · Availability at discovery: Not specified
+- Time since first discovery: 1 days (not verified days on market)
+- Asking-price observations (not completed-lease prices):
+  - 2026-12-04: €1490/month (cold rent); 200 m² · Initial saved monitor record
+- Latest recorded quote: €1490/month (cold rent); last price observation 2026-12-04
+- Last observed active: 2026-12-04
+- Current availability: not verified since the saved observation.
+- Achieved rent / completed lease date: not publicly verified
 - [Open listing](https://www.immowelt.de/expose/521bbad1-1ef2-4717-990b-dab748bca816) · ID: 521bbad1-1ef2-4717-990b-dab748bca816
 
 ### Hochfeld-Steinberg, Schweinfurt
@@ -359,6 +543,13 @@ First discovered is the date this monitor first recorded the listing (Europe/Ber
 - Sources: year — Earlier verified search record; type — Not yet verified
 - Detail check: Not yet checked automatically
 - Energy: C · Availability at discovery: Immediately
+- Time since first discovery: 1 days (not verified days on market)
+- Asking-price observations (not completed-lease prices):
+  - 2026-12-04: €558.86/month (cold rent); 96.19 m² · Initial saved monitor record
+- Latest recorded quote: €558.86/month (cold rent); last price observation 2026-12-04
+- Last observed active: 2026-12-04
+- Current availability: not verified since the saved observation.
+- Achieved rent / completed lease date: not publicly verified
 - [Open listing](https://www.immowelt.de/expose/5a9b2e3a-a136-4771-b952-883b682cee20) · ID: 5a9b2e3a-a136-4771-b952-883b682cee20
 
 ### Werneck
@@ -372,6 +563,13 @@ First discovered is the date this monitor first recorded the listing (Europe/Ber
 - Sources: year — Not yet verified; type — Not yet verified
 - Detail check: Not yet checked automatically
 - Energy: Not specified · Availability at discovery: Immediately
+- Time since first discovery: 1 days (not verified days on market)
+- Asking-price observations (not completed-lease prices):
+  - 2026-12-04: €1290/month (cold rent); 133 m² · Initial saved monitor record
+- Latest recorded quote: €1290/month (cold rent); last price observation 2026-12-04
+- Last observed active: 2026-12-04
+- Current availability: not verified since the saved observation.
+- Achieved rent / completed lease date: not publicly verified
 - [Open listing](https://www.immowelt.de/expose/72a696d1-ee85-489b-9352-1f6f2cccdc71) · ID: 72a696d1-ee85-489b-9352-1f6f2cccdc71
 
 ### Grafenrheinfeld
@@ -385,6 +583,13 @@ First discovered is the date this monitor first recorded the listing (Europe/Ber
 - Sources: year — Earlier verified search record; type — Not yet verified
 - Detail check: Not yet checked automatically
 - Energy: E · Availability at discovery: Not specified
+- Time since first discovery: 1 days (not verified days on market)
+- Asking-price observations (not completed-lease prices):
+  - 2026-12-04: €1293.20/month (cold rent); 152.14 m² · Initial saved monitor record
+- Latest recorded quote: €1293.20/month (cold rent); last price observation 2026-12-04
+- Last observed active: 2026-12-04
+- Current availability: not verified since the saved observation.
+- Achieved rent / completed lease date: not publicly verified
 - [Open listing](https://www.immowelt.de/expose/7fc2d282-bac5-429c-a671-c5fa7735309b) · ID: 7fc2d282-bac5-429c-a671-c5fa7735309b
 
 ### Innenstadt, Schweinfurt
@@ -398,6 +603,13 @@ First discovered is the date this monitor first recorded the listing (Europe/Ber
 - Sources: year — Earlier verified search record; type — Not yet verified
 - Detail check: Not yet checked automatically
 - Energy: E · Availability at discovery: Not specified
+- Time since first discovery: 1 days (not verified days on market)
+- Asking-price observations (not completed-lease prices):
+  - 2026-12-04: €1420/month (cold rent); 135 m² · Initial saved monitor record
+- Latest recorded quote: €1420/month (cold rent); last price observation 2026-12-04
+- Last observed active: 2026-12-04
+- Current availability: not verified since the saved observation.
+- Achieved rent / completed lease date: not publicly verified
 - [Open listing](https://www.immowelt.de/expose/8cc7610a-afdc-42f0-bcff-ccb65483e89e) · ID: 8cc7610a-afdc-42f0-bcff-ccb65483e89e
 
 ### Matthias-Grünewald-Ring 28, Haardt, Schweinfurt
@@ -411,6 +623,13 @@ First discovered is the date this monitor first recorded the listing (Europe/Ber
 - Sources: year — Earlier verified search record; type — Not yet verified
 - Detail check: Not yet checked automatically
 - Energy: Not specified · Availability at discovery: Immediately
+- Time since first discovery: 1 days (not verified days on market)
+- Asking-price observations (not completed-lease prices):
+  - 2026-12-04: €880/month (cold rent); 103.68 m² · Initial saved monitor record
+- Latest recorded quote: €880/month (cold rent); last price observation 2026-12-04
+- Last observed active: 2026-12-04
+- Current availability: not verified since the saved observation.
+- Achieved rent / completed lease date: not publicly verified
 - [Open listing](https://www.immowelt.de/expose/987b8162-102a-4fd9-8596-e82824b76d3e) · ID: 987b8162-102a-4fd9-8596-e82824b76d3e
 
 ### Knetzgau
@@ -424,6 +643,13 @@ First discovered is the date this monitor first recorded the listing (Europe/Ber
 - Sources: year — Not yet verified; type — Not yet verified
 - Detail check: Not yet checked automatically
 - Energy: G · Availability at discovery: Immediately
+- Time since first discovery: 1 days (not verified days on market)
+- Asking-price observations (not completed-lease prices):
+  - 2026-12-04: €1100/month (cold rent); 130 m² · Initial saved monitor record
+- Latest recorded quote: €1100/month (cold rent); last price observation 2026-12-04
+- Last observed active: 2026-12-04
+- Current availability: not verified since the saved observation.
+- Achieved rent / completed lease date: not publicly verified
 - [Open listing](https://www.immowelt.de/expose/b4805420-df54-4c21-8ef2-99b21260ed3d) · ID: b4805420-df54-4c21-8ef2-99b21260ed3d
 
 ### Volkach
@@ -437,6 +663,13 @@ First discovered is the date this monitor first recorded the listing (Europe/Ber
 - Sources: year — Earlier verified search record; type — Not yet verified
 - Detail check: Not yet checked automatically
 - Energy: F · Availability at discovery: Not specified
+- Time since first discovery: 1 days (not verified days on market)
+- Asking-price observations (not completed-lease prices):
+  - 2026-12-04: €850/month (cold rent); 91 m² · Initial saved monitor record
+- Latest recorded quote: €850/month (cold rent); last price observation 2026-12-04
+- Last observed active: 2026-12-04
+- Current availability: not verified since the saved observation.
+- Achieved rent / completed lease date: not publicly verified
 - [Open listing](https://www.immowelt.de/expose/b4a0fa40-6c26-42c3-b672-485c02516b5a) · ID: b4a0fa40-6c26-42c3-b672-485c02516b5a
 
 ### Volkach
@@ -450,6 +683,13 @@ First discovered is the date this monitor first recorded the listing (Europe/Ber
 - Sources: year — Earlier verified search record; type — Not yet verified
 - Detail check: Not yet checked automatically
 - Energy: F · Availability at discovery: Not specified
+- Time since first discovery: 1 days (not verified days on market)
+- Asking-price observations (not completed-lease prices):
+  - 2026-12-04: €850/month (cold rent); 91 m² · Initial saved monitor record
+- Latest recorded quote: €850/month (cold rent); last price observation 2026-12-04
+- Last observed active: 2026-12-04
+- Current availability: not verified since the saved observation.
+- Achieved rent / completed lease date: not publicly verified
 - [Open listing](https://www.immowelt.de/expose/d8c1a179-a56d-4438-9e3b-fa609ea46848) · ID: d8c1a179-a56d-4438-9e3b-fa609ea46848
 
 ### Egenhausen, Werneck
@@ -463,6 +703,13 @@ First discovered is the date this monitor first recorded the listing (Europe/Ber
 - Sources: year — Earlier verified search record; type — Not yet verified
 - Detail check: Not yet checked automatically
 - Energy: H · Availability at discovery: Immediately
+- Time since first discovery: 1 days (not verified days on market)
+- Asking-price observations (not completed-lease prices):
+  - 2026-12-04: €600/month (cold rent); 100 m² · Initial saved monitor record
+- Latest recorded quote: €600/month (cold rent); last price observation 2026-12-04
+- Last observed active: 2026-12-04
+- Current availability: not verified since the saved observation.
+- Achieved rent / completed lease date: not publicly verified
 - [Open listing](https://www.immowelt.de/expose/eccafc1a-5016-4aa8-8618-2b9b7492b722) · ID: eccafc1a-5016-4aa8-8618-2b9b7492b722
 
 ### Rückertstraße, Altstadt, Schweinfurt
@@ -476,5 +723,12 @@ First discovered is the date this monitor first recorded the listing (Europe/Ber
 - Sources: year — Not yet verified; type — Not yet verified
 - Detail check: Not yet checked automatically
 - Energy: Not specified · Availability at discovery: Immediately
+- Time since first discovery: 1 days (not verified days on market)
+- Asking-price observations (not completed-lease prices):
+  - 2026-12-04: €1400/month (cold rent); 155 m² · Initial saved monitor record
+- Latest recorded quote: €1400/month (cold rent); last price observation 2026-12-04
+- Last observed active: 2026-12-04
+- Current availability: not verified since the saved observation.
+- Achieved rent / completed lease date: not publicly verified
 - [Open listing](https://www.immowelt.de/expose/ff7087d0-403f-4034-8ab5-5cf2d4b2fb3d) · ID: ff7087d0-403f-4034-8ab5-5cf2d4b2fb3d
 

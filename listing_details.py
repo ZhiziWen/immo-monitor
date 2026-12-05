@@ -93,24 +93,29 @@ def fetch_detail(url):
             return {'detail_status': 'unavailable'}
         if response.status_code != 200:
             return {'detail_status': 'http_error'}
-        return parse_detail(response.text, expected_url=url)
+        from rental_market_history import parse_market_snapshot
+        result = parse_detail(response.text, expected_url=url)
+        result.update(parse_market_snapshot(response.text, expected_url=url))
+        return result
     except requests.RequestException:
         return {'detail_status': 'fetch_failed'}
 
 
 def enrich_archive(now=None, fetcher=None, limit=6):
     import rental_archive as archive
+    from rental_market_history import initialise, observe_price, observe_check
     now = now or datetime.now(ZoneInfo('Europe/Berlin'))
     fetcher = fetcher or fetch_detail
     data = json.loads(archive.ARCHIVE.read_text())
     candidates = []
     for row in data['listings']:
+        initialise(row)
         if not row.get('property_type') or row['property_type'].startswith('Not '):
             kind = property_type(row.get('location', ''))
             if kind:
                 row.update(property_type=kind, property_type_source='Earlier verified search record')
         last = row.get('detail_checked_at')
-        delay = timedelta(days=30) if row.get('detail_status') in ('checked', 'unavailable') else timedelta(hours=6)
+        delay = timedelta(days=1) if row.get('detail_status') in ('checked', 'unavailable') else timedelta(hours=6)
         if not last or now - datetime.fromisoformat(last) >= delay:
             candidates.append(row)
     # Untested listings first, then oldest attempt. Bounded work per cloud run.
@@ -118,6 +123,11 @@ def enrich_archive(now=None, fetcher=None, limit=6):
     attempted = candidates[:limit]
     for row in attempted:
         result = fetcher(row['url'])
+        state = result.get('market_status', result['detail_status'])
+        observe_check(row, state, now.isoformat(), 'Public listing detail')
+        if state == 'active' and result.get('observed_rent_eur'):
+            observe_price(row, result['observed_rent_eur'], result.get('observed_area_m2', row['area_m2']),
+                          result['observed_rent_basis'], now.isoformat(), 'Public listing detail')
         for field in ('year_built_display', 'year_built_source', 'property_type', 'property_type_source'):
             # Preserve stronger manually verified detail records.
             source = 'year_built_source' if field.startswith('year_') else 'property_type_source'
