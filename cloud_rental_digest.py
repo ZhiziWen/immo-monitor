@@ -131,6 +131,13 @@ def parse_alert(raw, resolver=resolve_listing):
     text = soup.get_text(' ', strip=True)
     if 'grettstadt' not in (str(msg.get('Subject', '')) + ' ' + text).lower():
         return [], None, False
+    # Saved-search service mail is not a property alert. Require the specific
+    # app-onboarding heading and CTA, and no price, so ordinary alert footers
+    # mentioning the app cannot suppress real (even changed-format) listings.
+    if (re.search(r'Verbinde deine Suche mit der App', text, re.I)
+            and re.search(r'Jetzt App starten', text, re.I)
+            and '€' not in text):
+        return [], None, False
     category = 'Houses' if re.search(r'\b(?:Haus|Häuser) zur Miete', text, re.I) else 'Apartments'
     if re.search(r'Suche erfolgreich gespeichert', text, re.I):
         # A confirmation is not a property alert and must never create a listing.

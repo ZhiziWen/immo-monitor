@@ -79,6 +79,22 @@ class ParsingTests(unittest.TestCase):
     def test_unparseable_relevant_alert_is_visible_failure(self):
         self.assertTrue(digest.parse_alert(message('<p>Grettstadt - neue Angebote; format changed</p>'))[2])
 
+    def test_saved_search_app_onboarding_is_not_a_property_alert(self):
+        raw = message('''<h1>Verbinde deine Suche mit der App</h1>
+            <p>Deine gespeicherte Suche in Grettstadt ist auch in der immowelt App aktiv.</p>
+            <p>Haus zur Miete ab 4 Zi. ab 90 m²</p><a>Jetzt App starten</a>''')
+        self.assertEqual(digest.parse_alert(raw), ([], None, False))
+
+    def test_app_promotion_does_not_hide_real_or_unparseable_priced_cards(self):
+        promo = '<h1>Verbinde deine Suche mit der App</h1><a>Jetzt App starten</a>'
+        raw = message(promo + '''<table><tr><td>
+            <a href="https://www.immowelt.de/expose/test-priced">4 Zimmer · 120 m² · 1.200 € Kaltmiete · 97508 Grettstadt</a>
+            </td></tr></table>''')
+        rows, _, failed = digest.parse_alert(raw)
+        self.assertEqual(len(rows), 1)
+        self.assertFalse(failed)
+        self.assertTrue(digest.parse_alert(message(promo + '<p>Grettstadt: New format 1.200 €</p>'))[2])
+
     def test_unrelated_and_forged_sender_ignored(self):
         self.assertEqual(digest.parse_alert(message('<p>Grettstadt 4 Zimmer 120 m² 900 €</p>', 'x@immowelt.de.evil.test')), ([], None, False))
 
