@@ -15,7 +15,8 @@
       "exact_grettstadt": false,
       "url": "https://www.immowelt.de/expose/0de04586-ad2c-4b89-acce-1d7019a4ff42",
       "first_discovered_date": "2026-12-04",
-      "discovery_date_basis": "Earliest saved browser search snapshot (not provider publication date)"
+      "discovery_date_basis": "Earliest saved browser search snapshot (not provider publication date)",
+      "year_built_source": "Earlier verified search record"
     },
     {
       "id": "23ejsdnl6jtq",
@@ -31,7 +32,8 @@
       "exact_grettstadt": false,
       "url": "https://www.immowelt.de/expose/23ejsdnl6jtq",
       "first_discovered_date": "2026-12-04",
-      "discovery_date_basis": "Earliest saved browser search snapshot (not provider publication date)"
+      "discovery_date_basis": "Earliest saved browser search snapshot (not provider publication date)",
+      "year_built_source": "Not yet verified"
     },
     {
       "id": "250a3afb-e68c-4cc3-99fa-1a3dc8b2ec85",
@@ -47,7 +49,10 @@
       "exact_grettstadt": false,
       "url": "https://www.immowelt.de/expose/250a3afb-e68c-4cc3-99fa-1a3dc8b2ec85",
       "first_discovered_date": "2026-12-04",
-      "discovery_date_basis": "Earliest saved browser search snapshot (not provider publication date)"
+      "discovery_date_basis": "Earliest saved browser search snapshot (not provider publication date)",
+      "year_built_source": "Earlier verified search record",
+      "property_type": "Mid-terrace house",
+      "property_type_source": "Earlier verified search record"
     },
     {
       "id": "25p8keyrh6n2",
@@ -57,14 +62,18 @@
       "area_m2": "100",
       "cold_rent_eur": "1050",
       "cold_rent_per_m2_eur": "10.50",
-      "year_built_display": "Not specified in alert",
+      "year_built_display": "2014",
       "energy": "Not specified",
       "available": "See listing",
       "rent_label": "cold rent",
       "exact_grettstadt": false,
       "url": "https://www.immowelt.de/expose/25p8keyrh6n2",
       "first_discovered_date": "2026-12-05",
-      "discovery_date_basis": "First parsed by cloud monitor"
+      "discovery_date_basis": "First parsed by cloud monitor",
+      "year_built_source": "User-verified listing detail",
+      "property_type": "Detached single-family house",
+      "property_type_source": "User-verified listing detail",
+      "detail_status": "blocked"
     },
     {
       "id": "261rapfkkglu",
@@ -80,7 +89,8 @@
       "exact_grettstadt": false,
       "url": "https://www.immowelt.de/expose/261rapfkkglu",
       "first_discovered_date": "2026-12-04",
-      "discovery_date_basis": "Earliest saved browser search snapshot (not provider publication date)"
+      "discovery_date_basis": "Earliest saved browser search snapshot (not provider publication date)",
+      "year_built_source": "Earlier verified search record"
     },
     {
       "id": "26345bp8ybmy",
@@ -96,7 +106,10 @@
       "exact_grettstadt": false,
       "url": "https://www.immowelt.de/expose/26345bp8ybmy",
       "first_discovered_date": "2026-12-04",
-      "discovery_date_basis": "Earliest saved browser search snapshot (not provider publication date)"
+      "discovery_date_basis": "Earliest saved browser search snapshot (not provider publication date)",
+      "year_built_source": "Earlier verified search record",
+      "property_type": "Detached house",
+      "property_type_source": "Earlier verified search record"
     },
     {
       "id": "263adj72vb2v",
@@ -112,7 +125,8 @@
       "exact_grettstadt": false,
       "url": "https://www.immowelt.de/expose/263adj72vb2v",
       "first_discovered_date": "2026-12-04",
-      "discovery_date_basis": "Earliest saved browser search snapshot (not provider publication date)"
+      "discovery_date_basis": "Earliest saved browser search snapshot (not provider publication date)",
+      "year_built_source": "Earlier verified search record"
     },
     {
       "id": "26cccdd5-78be-4fa7-99c9-49128e4d8e23",
@@ -128,7 +142,8 @@
       "exact_grettstadt": false,
       "url": "https://www.immowelt.de/expose/26cccdd5-78be-4fa7-99c9-49128e4d8e23",
       "first_discovered_date": "2026-12-04",
-      "discovery_date_basis": "Earliest saved browser search snapshot (not provider publication date)"
+      "discovery_date_basis": "Earliest saved browser search snapshot (not provider publication date)",
+      "year_built_source": "Earlier verified search record"
     },
     {
       "id": "26cinyn7j4ld",
@@ -144,7 +159,8 @@
       "exact_grettstadt": false,
       "url": "https://www.immowelt.de/expose/26cinyn7j4ld",
       "first_discovered_date": "2026-12-04",
-      "discovery_date_basis": "Earliest saved browser search snapshot (not provider publication date)"
+      "discovery_date_basis": "Earliest saved browser search snapshot (not provider publication date)",
+      "year_built_source": "Not yet verified"
     },
     {
       "id": "26frj3eq95u7",
@@ -160,7 +176,8 @@
       "exact_grettstadt": false,
       "url": "https://www.immowelt.de/expose/26frj3eq95u7",
       "first_discovered_date": "2026-12-04",
-      "discovery_date_basis": "Earliest saved browser search snapshot (not provider publication date)"
+      "discovery_date_basis": "Earliest saved browser search snapshot (not provider publication date)",
+      "year_built_source": "Earlier verified search record"
     },
     {
       "id": "26mzd3akmc6h",
@@ -176,7 +193,10 @@
       "exact_grettstadt": false,
       "url": "https://www.immowelt.de/expose/26mzd3akmc6h",
       "first_discovered_date": "2026-12-04",
-      "discovery_date_basis": "Earliest saved browser search snapshot (not provider publication date)"
+      "discovery_date_basis": "Earliest saved browser search snapshot (not provider publication date)",
+      "year_built_source": "Earlier verified search record",
+      "property_type": "Detached house",
+      "property_type_source": "Earlier verified search record"
     },
     {
       "id": "26n9h73iujik",
@@ -192,7 +212,8 @@
       "exact_grettstadt": false,
       "url": "https://www.immowelt.de/expose/26n9h73iujik",
       "first_discovered_date": "2026-12-04",
-      "discovery_date_basis": "Earliest saved browser search snapshot (not provider publication date)"
+      "discovery_date_basis": "Earliest saved browser search snapshot (not provider publication date)",
+      "year_built_source": "Earlier verified search record"
     },
     {
       "id": "26rubjzd1ugj",
@@ -208,7 +229,10 @@
       "exact_grettstadt": false,
       "url": "https://www.immowelt.de/expose/26rubjzd1ugj",
       "first_discovered_date": "2026-12-04",
-      "discovery_date_basis": "Earliest saved browser search snapshot (not provider publication date)"
+      "discovery_date_basis": "Earliest saved browser search snapshot (not provider publication date)",
+      "year_built_source": "Earlier verified search record",
+      "property_type": "Terraced house",
+      "property_type_source": "Earlier verified search record"
     },
     {
       "id": "28496379-83ba-467e-8b12-74f92202d702",
@@ -224,7 +248,8 @@
       "exact_grettstadt": false,
       "url": "https://www.immowelt.de/expose/28496379-83ba-467e-8b12-74f92202d702",
       "first_discovered_date": "2026-12-04",
-      "discovery_date_basis": "Earliest saved browser search snapshot (not provider publication date)"
+      "discovery_date_basis": "Earliest saved browser search snapshot (not provider publication date)",
+      "year_built_source": "Earlier verified search record"
     },
     {
       "id": "2cc10674-3754-4112-80db-1c75264d094b",
@@ -240,7 +265,8 @@
       "exact_grettstadt": false,
       "url": "https://www.immowelt.de/expose/2cc10674-3754-4112-80db-1c75264d094b",
       "first_discovered_date": "2026-12-04",
-      "discovery_date_basis": "Earliest saved browser search snapshot (not provider publication date)"
+      "discovery_date_basis": "Earliest saved browser search snapshot (not provider publication date)",
+      "year_built_source": "Not yet verified"
     },
     {
       "id": "3420e456-076e-4e97-a580-d6bd64645be9",
@@ -256,7 +282,8 @@
       "exact_grettstadt": false,
       "url": "https://www.immowelt.de/expose/3420e456-076e-4e97-a580-d6bd64645be9",
       "first_discovered_date": "2026-12-04",
-      "discovery_date_basis": "Earliest saved browser search snapshot (not provider publication date)"
+      "discovery_date_basis": "Earliest saved browser search snapshot (not provider publication date)",
+      "year_built_source": "Earlier verified search record"
     },
     {
       "id": "3d29705e-057a-4057-bfee-88a28d4de0fb",
@@ -272,7 +299,10 @@
       "exact_grettstadt": false,
       "url": "https://www.immowelt.de/expose/3d29705e-057a-4057-bfee-88a28d4de0fb",
       "first_discovered_date": "2026-12-04",
-      "discovery_date_basis": "Earliest saved browser search snapshot (not provider publication date)"
+      "discovery_date_basis": "Earliest saved browser search snapshot (not provider publication date)",
+      "year_built_source": "Earlier verified search record",
+      "property_type": "Multi-family house",
+      "property_type_source": "Earlier verified search record"
     },
     {
       "id": "438eab46-7d22-426b-bbcc-b1cf50f60812",
@@ -288,7 +318,10 @@
       "exact_grettstadt": false,
       "url": "https://www.immowelt.de/expose/438eab46-7d22-426b-bbcc-b1cf50f60812",
       "first_discovered_date": "2026-12-04",
-      "discovery_date_basis": "Earliest saved browser search snapshot (not provider publication date)"
+      "discovery_date_basis": "Earliest saved browser search snapshot (not provider publication date)",
+      "year_built_source": "Earlier verified search record",
+      "property_type": "End-terrace house",
+      "property_type_source": "Earlier verified search record"
     },
     {
       "id": "446c535a-16d4-4b2e-ab07-4739dd414482",
@@ -304,7 +337,10 @@
       "exact_grettstadt": false,
       "url": "https://www.immowelt.de/expose/446c535a-16d4-4b2e-ab07-4739dd414482",
       "first_discovered_date": "2026-12-04",
-      "discovery_date_basis": "Earliest saved browser search snapshot (not provider publication date)"
+      "discovery_date_basis": "Earliest saved browser search snapshot (not provider publication date)",
+      "year_built_source": "Not yet verified",
+      "property_type": "Detached house",
+      "property_type_source": "Earlier verified search record"
     },
     {
       "id": "521bbad1-1ef2-4717-990b-dab748bca816",
@@ -320,7 +356,8 @@
       "exact_grettstadt": false,
       "url": "https://www.immowelt.de/expose/521bbad1-1ef2-4717-990b-dab748bca816",
       "first_discovered_date": "2026-12-04",
-      "discovery_date_basis": "Earliest saved browser search snapshot (not provider publication date)"
+      "discovery_date_basis": "Earliest saved browser search snapshot (not provider publication date)",
+      "year_built_source": "Not yet verified"
     },
     {
       "id": "5a9b2e3a-a136-4771-b952-883b682cee20",
@@ -336,7 +373,8 @@
       "exact_grettstadt": false,
       "url": "https://www.immowelt.de/expose/5a9b2e3a-a136-4771-b952-883b682cee20",
       "first_discovered_date": "2026-12-04",
-      "discovery_date_basis": "Earliest saved browser search snapshot (not provider publication date)"
+      "discovery_date_basis": "Earliest saved browser search snapshot (not provider publication date)",
+      "year_built_source": "Earlier verified search record"
     },
     {
       "id": "72a696d1-ee85-489b-9352-1f6f2cccdc71",
@@ -352,7 +390,8 @@
       "exact_grettstadt": false,
       "url": "https://www.immowelt.de/expose/72a696d1-ee85-489b-9352-1f6f2cccdc71",
       "first_discovered_date": "2026-12-04",
-      "discovery_date_basis": "Earliest saved browser search snapshot (not provider publication date)"
+      "discovery_date_basis": "Earliest saved browser search snapshot (not provider publication date)",
+      "year_built_source": "Not yet verified"
     },
     {
       "id": "788c304f-6550-40ff-a877-7bf88d69ddf3",
@@ -368,7 +407,10 @@
       "exact_grettstadt": false,
       "url": "https://www.immowelt.de/expose/788c304f-6550-40ff-a877-7bf88d69ddf3",
       "first_discovered_date": "2026-12-04",
-      "discovery_date_basis": "Earliest saved browser search snapshot (not provider publication date)"
+      "discovery_date_basis": "Earliest saved browser search snapshot (not provider publication date)",
+      "year_built_source": "Not yet verified",
+      "property_type": "Detached house",
+      "property_type_source": "Earlier verified search record"
     },
     {
       "id": "7f3997fd-8a24-49a2-8a60-31dd841f2d62",
@@ -384,7 +426,10 @@
       "exact_grettstadt": false,
       "url": "https://www.immowelt.de/expose/7f3997fd-8a24-49a2-8a60-31dd841f2d62",
       "first_discovered_date": "2026-12-04",
-      "discovery_date_basis": "Earliest saved browser search snapshot (not provider publication date)"
+      "discovery_date_basis": "Earliest saved browser search snapshot (not provider publication date)",
+      "year_built_source": "Not yet verified",
+      "property_type": "Detached house",
+      "property_type_source": "Earlier verified search record"
     },
     {
       "id": "7fc2d282-bac5-429c-a671-c5fa7735309b",
@@ -400,7 +445,8 @@
       "exact_grettstadt": false,
       "url": "https://www.immowelt.de/expose/7fc2d282-bac5-429c-a671-c5fa7735309b",
       "first_discovered_date": "2026-12-04",
-      "discovery_date_basis": "Earliest saved browser search snapshot (not provider publication date)"
+      "discovery_date_basis": "Earliest saved browser search snapshot (not provider publication date)",
+      "year_built_source": "Earlier verified search record"
     },
     {
       "id": "8cc7610a-afdc-42f0-bcff-ccb65483e89e",
@@ -416,7 +462,8 @@
       "exact_grettstadt": false,
       "url": "https://www.immowelt.de/expose/8cc7610a-afdc-42f0-bcff-ccb65483e89e",
       "first_discovered_date": "2026-12-04",
-      "discovery_date_basis": "Earliest saved browser search snapshot (not provider publication date)"
+      "discovery_date_basis": "Earliest saved browser search snapshot (not provider publication date)",
+      "year_built_source": "Earlier verified search record"
     },
     {
       "id": "8f13b6c7-7488-4384-99b8-c2de0497dbf2",
@@ -432,7 +479,10 @@
       "exact_grettstadt": false,
       "url": "https://www.immowelt.de/expose/8f13b6c7-7488-4384-99b8-c2de0497dbf2",
       "first_discovered_date": "2026-12-04",
-      "discovery_date_basis": "Earliest saved browser search snapshot (not provider publication date)"
+      "discovery_date_basis": "Earliest saved browser search snapshot (not provider publication date)",
+      "year_built_source": "Not yet verified",
+      "property_type": "Detached house",
+      "property_type_source": "Earlier verified search record"
     },
     {
       "id": "987b8162-102a-4fd9-8596-e82824b76d3e",
@@ -448,7 +498,8 @@
       "exact_grettstadt": false,
       "url": "https://www.immowelt.de/expose/987b8162-102a-4fd9-8596-e82824b76d3e",
       "first_discovered_date": "2026-12-04",
-      "discovery_date_basis": "Earliest saved browser search snapshot (not provider publication date)"
+      "discovery_date_basis": "Earliest saved browser search snapshot (not provider publication date)",
+      "year_built_source": "Earlier verified search record"
     },
     {
       "id": "9a5d92ee-f010-4b58-bb15-fc32b55bc4dc",
@@ -464,7 +515,10 @@
       "exact_grettstadt": false,
       "url": "https://www.immowelt.de/expose/9a5d92ee-f010-4b58-bb15-fc32b55bc4dc",
       "first_discovered_date": "2026-12-04",
-      "discovery_date_basis": "Earliest saved browser search snapshot (not provider publication date)"
+      "discovery_date_basis": "Earliest saved browser search snapshot (not provider publication date)",
+      "year_built_source": "Earlier verified search record",
+      "property_type": "Semi-detached house",
+      "property_type_source": "Earlier verified search record"
     },
     {
       "id": "b4805420-df54-4c21-8ef2-99b21260ed3d",
@@ -480,7 +534,8 @@
       "exact_grettstadt": false,
       "url": "https://www.immowelt.de/expose/b4805420-df54-4c21-8ef2-99b21260ed3d",
       "first_discovered_date": "2026-12-04",
-      "discovery_date_basis": "Earliest saved browser search snapshot (not provider publication date)"
+      "discovery_date_basis": "Earliest saved browser search snapshot (not provider publication date)",
+      "year_built_source": "Not yet verified"
     },
     {
       "id": "b4a0fa40-6c26-42c3-b672-485c02516b5a",
@@ -496,7 +551,8 @@
       "exact_grettstadt": false,
       "url": "https://www.immowelt.de/expose/b4a0fa40-6c26-42c3-b672-485c02516b5a",
       "first_discovered_date": "2026-12-04",
-      "discovery_date_basis": "Earliest saved browser search snapshot (not provider publication date)"
+      "discovery_date_basis": "Earliest saved browser search snapshot (not provider publication date)",
+      "year_built_source": "Earlier verified search record"
     },
     {
       "id": "be6a2326-ea4a-4dac-9e9d-28b4499ec41f",
@@ -512,7 +568,10 @@
       "exact_grettstadt": false,
       "url": "https://www.immowelt.de/expose/be6a2326-ea4a-4dac-9e9d-28b4499ec41f",
       "first_discovered_date": "2026-12-04",
-      "discovery_date_basis": "Earliest saved browser search snapshot (not provider publication date)"
+      "discovery_date_basis": "Earliest saved browser search snapshot (not provider publication date)",
+      "year_built_source": "Not yet verified",
+      "property_type": "Detached house",
+      "property_type_source": "Earlier verified search record"
     },
     {
       "id": "d8c1a179-a56d-4438-9e3b-fa609ea46848",
@@ -528,7 +587,8 @@
       "exact_grettstadt": false,
       "url": "https://www.immowelt.de/expose/d8c1a179-a56d-4438-9e3b-fa609ea46848",
       "first_discovered_date": "2026-12-04",
-      "discovery_date_basis": "Earliest saved browser search snapshot (not provider publication date)"
+      "discovery_date_basis": "Earliest saved browser search snapshot (not provider publication date)",
+      "year_built_source": "Earlier verified search record"
     },
     {
       "id": "e9e17efe-e813-4c67-9abb-359056531dbc",
@@ -544,7 +604,10 @@
       "exact_grettstadt": false,
       "url": "https://www.immowelt.de/expose/e9e17efe-e813-4c67-9abb-359056531dbc",
       "first_discovered_date": "2026-12-04",
-      "discovery_date_basis": "Earliest saved browser search snapshot (not provider publication date)"
+      "discovery_date_basis": "Earliest saved browser search snapshot (not provider publication date)",
+      "year_built_source": "Not yet verified",
+      "property_type": "Semi-detached house",
+      "property_type_source": "Earlier verified search record"
     },
     {
       "id": "eccafc1a-5016-4aa8-8618-2b9b7492b722",
@@ -560,7 +623,8 @@
       "exact_grettstadt": false,
       "url": "https://www.immowelt.de/expose/eccafc1a-5016-4aa8-8618-2b9b7492b722",
       "first_discovered_date": "2026-12-04",
-      "discovery_date_basis": "Earliest saved browser search snapshot (not provider publication date)"
+      "discovery_date_basis": "Earliest saved browser search snapshot (not provider publication date)",
+      "year_built_source": "Earlier verified search record"
     },
     {
       "id": "ff7087d0-403f-4034-8ab5-5cf2d4b2fb3d",
@@ -576,7 +640,8 @@
       "exact_grettstadt": false,
       "url": "https://www.immowelt.de/expose/ff7087d0-403f-4034-8ab5-5cf2d4b2fb3d",
       "first_discovered_date": "2026-12-04",
-      "discovery_date_basis": "Earliest saved browser search snapshot (not provider publication date)"
+      "discovery_date_basis": "Earliest saved browser search snapshot (not provider publication date)",
+      "year_built_source": "Not yet verified"
     }
   ]
 }

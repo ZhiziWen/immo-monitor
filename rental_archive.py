@@ -8,7 +8,8 @@ ARCHIVE = ROOT / 'rental_archive.json'
 DOCUMENT = ROOT / 'RENTAL_ARCHIVE.md'
 FIELDS = ('id', 'category', 'location', 'rooms', 'area_m2', 'cold_rent_eur',
           'cold_rent_per_m2_eur', 'year_built_display', 'energy', 'available',
-          'rent_label', 'exact_grettstadt')
+          'rent_label', 'exact_grettstadt', 'property_type', 'property_type_source',
+          'year_built_source')
 
 
 def clean_listing(row):
@@ -46,10 +47,12 @@ def render_document(records):
             marker = '🔴 GRETTSTADT · ' if r.get('exact_grettstadt') else ''
             lines += [f"### {marker}{escaped(r.get('location', 'Location not specified'))}", '',
                       f"**First discovered: {r['first_discovered_date']}**", '',
-                      f"- Type: {category}",
+                      f"- Type: {escaped(r.get('property_type', 'Not yet verified'))} · Category: {category}",
                       f"- Rooms: {escaped(r.get('rooms', 'Not specified'))} · Living area: {escaped(r.get('area_m2', 'Not specified'))} m²",
                       f"- Rent: €{escaped(r.get('cold_rent_eur', 'Not specified'))}/month ({escaped(r.get('rent_label', 'cold rent'))}) · €{escaped(r.get('cold_rent_per_m2_eur', 'Not specified'))}/m²",
                       f"- Year built: {escaped(r.get('year_built_display', 'Not specified'))}",
+                      f"- Sources: year — {escaped(r.get('year_built_source', 'Not yet verified'))}; type — {escaped(r.get('property_type_source', 'Not yet verified'))}",
+                      f"- Detail check: {escaped(r.get('detail_status', 'Not yet checked automatically'))}{' · ' + escaped(r['detail_checked_at'][:10]) if r.get('detail_checked_at') else ''}",
                       f"- Energy: {escaped(r.get('energy', 'Not specified'))} · Availability at discovery: {escaped(r.get('available', 'See listing'))}",
                       f"- [Open listing]({r['url']}) · ID: {escaped(r['id'])}", '']
     return '\n'.join(lines) + '\n'
@@ -64,6 +67,16 @@ def record_listings(rows, discovered_date, basis='First parsed by cloud monitor'
         if cleaned['id'] not in records:
             records[cleaned['id']] = dict(cleaned, first_discovered_date=discovered_date,
                                           discovery_date_basis=basis)
+        else:
+            saved = records[cleaned['id']]
+            # Keep first discovery immutable, but let later alerts fill missing
+            # details. A sparse repeat must never erase a verified value.
+            for field, source in (('year_built_display', 'year_built_source'),
+                                  ('property_type', 'property_type_source')):
+                old, new = str(saved.get(field, '')), str(cleaned.get(field, ''))
+                if new and not new.startswith(('Not ', 'Unknown')) and (not old or old.startswith(('Not ', 'Unknown'))):
+                    saved[field] = cleaned[field]
+                    saved[source] = cleaned.get(source, 'Provider alert')
     data['listings'] = sorted(records.values(), key=lambda r: r['id'])
     for path, content in ((ARCHIVE, json.dumps(data, ensure_ascii=False, indent=2) + '\n'),
                           (DOCUMENT, render_document(data['listings']))):

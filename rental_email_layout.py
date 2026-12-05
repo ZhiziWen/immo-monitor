@@ -21,9 +21,12 @@ def rental_card(row):
         f'<div class="rental-card" style="box-sizing:border-box;margin:0 0 16px;padding:18px;border:1px solid {border};border-left:5px solid {border};border-radius:12px;background:{background};overflow-wrap:anywhere">'
         + badge
         + '<h3 style="font-size:18px;line-height:26px;margin:0 0 12px;color:#142d3a">' + escape(row['location']) + '</h3>'
+        + '<p style="margin:6px 0;font-size:16px;line-height:25px">Property type: <strong>' + escape(row.get('property_type', 'Not yet verified')) + '</strong></p>'
         + f'<p style="margin:0 0 12px;font-size:25px;line-height:32px;font-weight:bold;color:#102b3a">€{Decimal(row["cold_rent_eur"]):,.2f}<span style="font-size:14px;font-weight:normal"> / month {escape(row.get("rent_label", "cold rent"))}</span></p>'
         + f'<p style="margin:6px 0;font-size:16px;line-height:25px">Rooms: <strong>{row["rooms"]:g}</strong> &nbsp;·&nbsp; Living area: <strong>{Decimal(row["area_m2"]):g} m²</strong></p>'
         + '<p style="margin:6px 0;font-size:16px;line-height:25px">Year built: <strong>' + escape(row['year_built_display']) + '</strong></p>'
+        + '<p style="margin:6px 0;font-size:12px;line-height:18px;color:#526b77">Year source: ' + escape(row.get('year_built_source', 'Earlier verified search record')) + '; type source: ' + escape(row.get('property_type_source', 'Not yet verified')) + '</p>'
+        + ('<p style="margin:6px 0;font-size:12px;line-height:18px;color:#526b77">Detail check: ' + escape(row['detail_status']) + '</p>' if row.get('detail_status') else '')
         + '<p style="margin:6px 0;font-size:16px;line-height:25px">' + escape(row.get('per_m2_label', 'Cold rent per m²')) + ': <strong>' + escape(per_m2) + '</strong></p>'
         + '<p style="margin:6px 0;font-size:16px;line-height:25px">Energy rating: <strong>' + escape(row['energy']) + '</strong></p>'
         + '<p style="margin:6px 0 14px;font-size:16px;line-height:25px">Available: <strong>' + escape(row['available']) + '</strong></p>'

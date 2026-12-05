@@ -95,12 +95,17 @@ def parse_card(text, url, category, min_rooms=4, min_area=90):
     year = re.search(r'\b(?:Baujahr|Bj\.)\s*:?\s*((?:17|18|19|20)\d{2})\b', text, re.I)
     energy = re.search(r'(?:Energieklasse|Energieeffizienzklasse)\s*:?\s*(A\+|[A-H])\b', text, re.I)
     cold = bool(re.search(r'Kaltmiete|Nettokaltmiete', text, re.I))
+    from listing_details import property_type
+    kind = property_type(text)
     row = {
         'id': PUBLIC_ID.fullmatch(urlsplit(url).path).group(1), 'url': url,
         'category': category, 'location': location, 'rooms': room_count,
         'area_m2': str(space), 'cold_rent_eur': str(amount),
         'cold_rent_per_m2_eur': str((amount / space).quantize(Decimal('.01'), rounding=ROUND_HALF_UP)),
         'year_built_display': year.group(1) if year else 'Not specified in alert',
+        'year_built_source': 'Provider alert' if year else 'Not yet verified',
+        'property_type': kind or 'Not specified in alert',
+        'property_type_source': 'Provider alert' if kind else 'Not yet verified',
         'energy': energy.group(1).upper() if energy else 'Not specified',
         'available': 'See listing', 'notes': '',
         'per_m2_source': 'Calculated from provider alert',
@@ -234,6 +239,23 @@ def update_archive(messages=None, now=None):
     return total
 
 
+def apply_archived_details(rows):
+    from rental_archive import ARCHIVE
+    if not ARCHIVE.exists():
+        return rows
+    records = {r['id']: r for r in json.loads(ARCHIVE.read_text())['listings']}
+    for row in rows:
+        saved = records.get(row['id'], {})
+        for field in ('year_built_display', 'year_built_source', 'property_type', 'property_type_source', 'detail_status', 'detail_checked_at'):
+            value = saved.get(field)
+            if field == 'year_built_display' and value and not str(row.get(field, '')).isdigit():
+                row[field] = value
+                continue
+            if value and not str(value).startswith(('Not specified', 'Not verified', 'Not yet')):
+                row[field] = value
+    return rows
+
+
 def run(send=False, messages=None, now=None, force=False):
     now = (now or datetime.now(ZoneInfo('Europe/Berlin'))).astimezone(ZoneInfo('Europe/Berlin'))
     state = json.loads(STATE.read_text())
@@ -260,7 +282,7 @@ def run(send=False, messages=None, now=None, force=False):
     missing = {'Houses', 'Apartments'} - sources
     if missing:
         raise RuntimeError('One or more search subscription confirmations are missing')
-    rows = list(new.values())
+    rows = apply_archived_details(list(new.values()))
     exact = sum(r['exact_grettstadt'] for r in rows)
     subject = (f'[Grettstadt Rental] NEW in Grettstadt: {exact} listing(s)' if exact else f'[Grettstadt Rental] Daily digest: {len(rows)} new matching alert listing(s)')
     if not rows:
@@ -273,7 +295,7 @@ def run(send=False, messages=None, now=None, force=False):
         f'{len(rows)} previously unsent matching listings from received provider alerts.',
         'Rooms means the German total room count, not the number of bedrooms.',
         'This is a digest of native alert emails received by the monitoring mailbox, not a complete site recrawl. A zero-alert digest does not mean no properties are available.',
-        'Construction year is shown only when provided in the source alert. Otherwise it is labelled Not specified in alert. Check the listing for current availability and complete costs.',
+        'Construction year and property subtype use the alert, accessible listing details or a saved verified record. Each card names its source; unavailable details remain unverified. Check the listing for current availability and complete costs.',
         'Rent per m² is calculated from the rent and living area stated in the alert. Where cold/warm rent is not stated, the card explicitly labels the price as advertised rent.',
         f'Source emails checked: {len(messages)}. Confirmed feeds: houses and apartments. Unparsed relevant alerts: {failures}.',
     ]
@@ -284,7 +306,7 @@ def run(send=False, messages=None, now=None, force=False):
     for category in ('Houses', 'Apartments'):
         text += '\n' + category.upper() + '\n'
         for r in sorted((r for r in rows if r['category'] == category), key=lambda r: (not r['exact_grettstadt'], Decimal(r['cold_rent_eur']))):
-            text += f"\n{'[GRETTSTADT - NEW] ' if r['exact_grettstadt'] else ''}{r['location']}\nRooms: {r['rooms']:g}; living area: {r['area_m2']} m²; year built: {r['year_built_display']}\nEUR {r['cold_rent_eur']}/month ({r['rent_label']}); EUR {r['cold_rent_per_m2_eur']}/m²\n{r['url']}\n"
+            text += f"\n{'[GRETTSTADT - NEW] ' if r['exact_grettstadt'] else ''}{r['location']}\nType: {r.get('property_type', 'Not verified')}\nRooms: {r['rooms']:g}; living area: {r['area_m2']} m²; year built: {r['year_built_display']}\nYear source: {r.get('year_built_source', 'Not yet verified')}; type source: {r.get('property_type_source', 'Not yet verified')}\nEUR {r['cold_rent_eur']}/month ({r['rent_label']}); EUR {r['cold_rent_per_m2_eur']}/m²\n{r['url']}\n"
     if send:
         send_mail(subject, text, html)
         updated = {'listing_ids': sorted(seen | set(new)), 'sources_confirmed': sorted(sources),
@@ -312,9 +334,13 @@ if __name__ == '__main__':
     parser.add_argument('--send', action='store_true')
     parser.add_argument('--force', action='store_true', help='Intentionally resend even if today was already delivered')
     parser.add_argument('--archive-only', action='store_true', help='Update public listing history without sending email')
+    parser.add_argument('--enrich-details', action='store_true', help='Fill archived details from public listing pages without sending')
     args = parser.parse_args()
     try:
-        if args.archive_only:
+        if args.enrich_details:
+            from listing_details import enrich_archive
+            enrich_archive()
+        elif args.archive_only:
             update_archive()
         else:
             run(send=args.send, force=args.force)

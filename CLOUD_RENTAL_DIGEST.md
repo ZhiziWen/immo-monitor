@@ -43,7 +43,8 @@ Incoming alert cards must include a usable provider listing link, rent, living
 area and room count. Provider tracking redirects are followed only on Immowelt
 hosts and converted to canonical public `/expose/ID` links. Unknown fields are
 labelled. A price without an explicit cold-rent label is called advertised rent,
-not cold rent. Construction years are shown only if provided in the alert.
+not cold rent. Construction years and property subtypes can be supplemented
+from accessible public detail pages or a saved verified record, with sources shown.
 
 On 2026-12-05 the parser was verified against three actual provider alerts:
 one matching 4-room, 100 m² house and two alternative apartments below 90 m².
@@ -65,10 +66,36 @@ The initial 35 listings use 2026-12-04, the earliest saved browser search snapsh
 this is not the property's publication date. The new house uses 2026-12-05.
 `rental_archive.json` stores public details only. Every cloud attempt runs
 `python cloud_rental_digest.py --archive-only` before the daily delivery guard,
-so new history is collected even after today's email was sent. First dates and
-details are preserved on repeats; expired listings remain as history. Collecting
+so new history is collected even after today's email was sent. First dates are
+preserved on repeats; missing year/type can be filled later and expired listings
+remain as history. Collecting
 a listing does not mark it emailed or prevent it appearing in the next digest.
 The archive is linked from the repository and is not attached to daily emails.
+
+## Detail enrichment and uncertainty
+
+Each cloud attempt then runs `--enrich-details`. It attempts at most six public
+detail URLs, in order of oldest check/newest discovery, with a ten-second request
+timeout and no redirects. Blocked requests, CAPTCHA pages and unreadable content
+remain explicit in `detail_status` and retry after six hours. Completed checks
+are refreshed after 30 days. Detail enrichment is best effort and does not block
+the daily email when the provider refuses access. It does not solve CAPTCHAs or
+depend on the user's browser/computer.
+
+Only explicitly labelled construction years or matching real-estate structured
+data are accepted; renovation, first occupancy and publication dates are not
+construction years. Conflicting years are not guessed. A failed fetch never
+erases a known year or type. Emails use the enriched archive fields before
+rendering and show year/type sources. Manually verified details are protected
+against automatic replacement. The 2014 construction year and Einfamilienhaus
+type for `25p8keyrh6n2` were supplied by the user after viewing the listing;
+its detached status also appears in the provider alert title. The monitor has
+not independently accessed that detail page at the time of this correction.
+
+Subtypes include detached, semi-detached, mid/end terrace, two/multi-family,
+bungalow and selected apartment types. `Einfamilienhaus` alone is labelled
+single-family with detachment unspecified; it is not assumed to be detached.
+Historical subtypes are recovered from the previously verified search records.
 
 ## Email delivery and state
 

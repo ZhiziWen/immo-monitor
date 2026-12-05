@@ -9,6 +9,7 @@ from unittest.mock import patch
 
 import cloud_rental_digest as digest
 import rental_archive as archive
+import listing_details as details
 
 
 def message(html, sender='suche@info.immowelt.de'):
@@ -222,6 +223,75 @@ class ArchiveTests(unittest.TestCase):
     def test_invalid_external_link_cannot_enter_public_archive(self):
         with self.assertRaises(ValueError):
             archive.record_listings([{'id': 'test', 'url': 'https://evil.test/expose/test?secret=value'}], '2026-12-05')
+
+    def test_details_can_be_filled_later_without_changing_discovery_date(self):
+        row = digest.parse_alert(alert())[0][0]
+        row['year_built_display'] = 'Not verified'
+        archive.record_listings([row], '2026-12-04')
+        row.update(year_built_display='2014', year_built_source='Provider alert',
+                   property_type='Semi-detached house')
+        archive.record_listings([row], '2026-12-05')
+        saved = json.loads(archive.ARCHIVE.read_text())['listings'][0]
+        self.assertEqual(saved['first_discovered_date'], '2026-12-04')
+        self.assertEqual(saved['year_built_display'], '2014')
+        self.assertEqual(saved['property_type'], 'Semi-detached house')
+
+    def test_blocked_details_preserve_verified_year_and_retry_after_six_hours(self):
+        row = digest.parse_alert(alert())[0][0]
+        row.update(year_built_display='2014', year_built_source='User-verified listing detail')
+        archive.record_listings([row], '2026-12-04')
+        now = datetime(2026, 12, 5, 15, 20, tzinfo=ZoneInfo('Europe/Berlin'))
+        with patch.object(details, 'fetch_detail', return_value={'detail_status': 'blocked'}) as fetch:
+            details.enrich_archive(now=now)
+            details.enrich_archive(now=now.replace(hour=16))
+            self.assertEqual(fetch.call_count, 1)
+            details.enrich_archive(now=now.replace(hour=22))
+            self.assertEqual(fetch.call_count, 2)
+        saved = json.loads(archive.ARCHIVE.read_text())['listings'][0]
+        self.assertEqual(saved['year_built_display'], '2014')
+
+    def test_email_uses_corrected_archive_fields(self):
+        row = digest.parse_alert(alert())[0][0]
+        row.update(year_built_display='2014', property_type='Semi-detached house')
+        archive.record_listings([row], '2026-12-04')
+        with patch.object(digest, 'send_mail'):
+            enriched = digest.apply_archived_details(digest.parse_alert(alert())[0])[0]
+        self.assertEqual(enriched['year_built_display'], '2014')
+        self.assertEqual(enriched['property_type'], 'Semi-detached house')
+
+
+class DetailTests(unittest.TestCase):
+    def test_type_distinguishes_detachment_and_single_family(self):
+        for text, expected in (
+            ('Einfamilienhaus', 'Single-family house (detachment not specified)'),
+            ('freistehendes Einfamilienhaus', 'Detached single-family house'),
+            ('Freistehendes Häuschen– modern', 'Detached house'),
+            ('Doppelhaushälfte', 'Semi-detached house'),
+            ('Reihenendhaus', 'End-terrace house'),
+            ('Reihenmittelhaus', 'Mid-terrace house')):
+            self.assertEqual(details.property_type(text), expected)
+
+    def test_year_uses_building_year_not_renovation_or_first_occupancy(self):
+        result = details.parse_detail('<main><h1>Doppelhaushälfte</h1>Baujahr: 2014 · Modernisierung: 2022 · Erstbezug: 2027</main>')
+        self.assertEqual(result['year_built_display'], '2014')
+        self.assertEqual(result['property_type'], 'Semi-detached house')
+        self.assertNotIn('year_built_display', details.parse_detail('<main><h1>Haus</h1>Erstbezug 2027 · Modernisierung 2022 · Baujahr der Heizung 2020</main>'))
+
+    def test_conflicting_years_and_captcha_do_not_invent_values(self):
+        result = details.parse_detail('<main>Baujahr 2014 · Baujahr laut Energieausweis 2012</main>')
+        self.assertEqual(result['detail_status'], 'conflicting_years')
+        self.assertNotIn('year_built_display', result)
+        self.assertEqual(details.parse_detail('<body>Verification required: CAPTCHA</body>')['detail_status'], 'blocked')
+
+    def test_blocked_http_is_visible_and_not_followed(self):
+        with patch.object(details.requests, 'get') as request:
+            request.return_value.status_code = 403
+            self.assertEqual(details.fetch_detail('https://www.immowelt.de/expose/test')['detail_status'], 'blocked')
+            self.assertFalse(request.call_args.kwargs['allow_redirects'])
+
+    def test_structured_data_excludes_other_listing_and_publication_year(self):
+        html = '''<script type="application/ld+json">{"@type":"House", "url":"https://www.immowelt.de/expose/other", "yearBuilt":1990,"datePublished":"2026"}</script>'''
+        self.assertNotIn('year_built_display', details.parse_detail(html, expected_url='https://www.immowelt.de/expose/test'))
 
 
 if __name__ == '__main__':

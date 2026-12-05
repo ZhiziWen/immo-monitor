@@ -12,10 +12,12 @@ First discovered is the date this monitor first recorded the listing (Europe/Ber
 
 **First discovered: 2026-12-05**
 
-- Type: Houses
+- Type: Detached single-family house · Category: Houses
 - Rooms: 4.0 · Living area: 100 m²
 - Rent: €1050/month (cold rent) · €10.50/m²
-- Year built: Not specified in alert
+- Year built: 2014
+- Sources: year — User-verified listing detail; type — User-verified listing detail
+- Detail check: blocked
 - Energy: Not specified · Availability at discovery: See listing
 - [Open listing](https://www.immowelt.de/expose/25p8keyrh6n2) · ID: 25p8keyrh6n2
 
@@ -23,10 +25,12 @@ First discovered is the date this monitor first recorded the listing (Europe/Ber
 
 **First discovered: 2026-12-04**
 
-- Type: Houses
+- Type: Mid-terrace house · Category: Houses
 - Rooms: 4 · Living area: 124.9 m²
 - Rent: €1700/month (cold rent) · €13.61/m²
 - Year built: 1900
+- Sources: year — Earlier verified search record; type — Earlier verified search record
+- Detail check: Not yet checked automatically
 - Energy: B · Availability at discovery: 2027-02-01
 - [Open listing](https://www.immowelt.de/expose/250a3afb-e68c-4cc3-99fa-1a3dc8b2ec85) · ID: 250a3afb-e68c-4cc3-99fa-1a3dc8b2ec85
 
@@ -34,10 +38,12 @@ First discovered is the date this monitor first recorded the listing (Europe/Ber
 
 **First discovered: 2026-12-04**
 
-- Type: Houses
+- Type: Detached house · Category: Houses
 - Rooms: 8 · Living area: 177 m²
 - Rent: €1260/month (cold rent) · €7.12/m²
 - Year built: 1972
+- Sources: year — Earlier verified search record; type — Earlier verified search record
+- Detail check: Not yet checked automatically
 - Energy: Not specified · Availability at discovery: Immediately
 - [Open listing](https://www.immowelt.de/expose/26345bp8ybmy) · ID: 26345bp8ybmy
 
@@ -45,10 +51,12 @@ First discovered is the date this monitor first recorded the listing (Europe/Ber
 
 **First discovered: 2026-12-04**
 
-- Type: Houses
+- Type: Detached house · Category: Houses
 - Rooms: 8 · Living area: 230 m²
 - Rent: €1950/month (cold rent) · €8.48/m²
 - Year built: 1979
+- Sources: year — Earlier verified search record; type — Earlier verified search record
+- Detail check: Not yet checked automatically
 - Energy: E · Availability at discovery: 2027-01-01
 - [Open listing](https://www.immowelt.de/expose/26mzd3akmc6h) · ID: 26mzd3akmc6h
 
@@ -56,10 +64,12 @@ First discovered is the date this monitor first recorded the listing (Europe/Ber
 
 **First discovered: 2026-12-04**
 
-- Type: Houses
+- Type: Terraced house · Category: Houses
 - Rooms: 5 · Living area: 145 m²
 - Rent: €800/month (cold rent) · €5.52/m²
 - Year built: 1975
+- Sources: year — Earlier verified search record; type — Earlier verified search record
+- Detail check: Not yet checked automatically
 - Energy: Not specified · Availability at discovery: Immediately
 - [Open listing](https://www.immowelt.de/expose/26rubjzd1ugj) · ID: 26rubjzd1ugj
 
@@ -67,10 +77,12 @@ First discovered is the date this monitor first recorded the listing (Europe/Ber
 
 **First discovered: 2026-12-04**
 
-- Type: Houses
+- Type: Multi-family house · Category: Houses
 - Rooms: 7 · Living area: 215 m²
 - Rent: €1350/month (cold rent) · €6.28/m²
 - Year built: 1968
+- Sources: year — Earlier verified search record; type — Earlier verified search record
+- Detail check: Not yet checked automatically
 - Energy: G · Availability at discovery: Immediately
 - [Open listing](https://www.immowelt.de/expose/3d29705e-057a-4057-bfee-88a28d4de0fb) · ID: 3d29705e-057a-4057-bfee-88a28d4de0fb
 
@@ -78,10 +90,12 @@ First discovered is the date this monitor first recorded the listing (Europe/Ber
 
 **First discovered: 2026-12-04**
 
-- Type: Houses
+- Type: End-terrace house · Category: Houses
 - Rooms: 5 · Living area: 135 m²
 - Rent: €1100/month (cold rent) · €8.15/m²
 - Year built: 1991
+- Sources: year — Earlier verified search record; type — Earlier verified search record
+- Detail check: Not yet checked automatically
 - Energy: C · Availability at discovery: 2027-02-01
 - [Open listing](https://www.immowelt.de/expose/438eab46-7d22-426b-bbcc-b1cf50f60812) · ID: 438eab46-7d22-426b-bbcc-b1cf50f60812
 
@@ -89,10 +103,12 @@ First discovered is the date this monitor first recorded the listing (Europe/Ber
 
 **First discovered: 2026-12-04**
 
-- Type: Houses
+- Type: Detached house · Category: Houses
 - Rooms: 4 · Living area: 120 m²
 - Rent: €1390/month (cold rent) · €11.58/m²
 - Year built: Not specified
+- Sources: year — Not yet verified; type — Earlier verified search record
+- Detail check: Not yet checked automatically
 - Energy: Not specified · Availability at discovery: Not specified
 - [Open listing](https://www.immowelt.de/expose/446c535a-16d4-4b2e-ab07-4739dd414482) · ID: 446c535a-16d4-4b2e-ab07-4739dd414482
 
@@ -100,10 +116,12 @@ First discovered is the date this monitor first recorded the listing (Europe/Ber
 
 **First discovered: 2026-12-04**
 
-- Type: Houses
+- Type: Detached house · Category: Houses
 - Rooms: 5 · Living area: 140 m²
 - Rent: €1250/month (cold rent) · €8.93/m²
 - Year built: Not specified
+- Sources: year — Not yet verified; type — Earlier verified search record
+- Detail check: Not yet checked automatically
 - Energy: Not specified · Availability at discovery: Not specified
 - [Open listing](https://www.immowelt.de/expose/788c304f-6550-40ff-a877-7bf88d69ddf3) · ID: 788c304f-6550-40ff-a877-7bf88d69ddf3
 
@@ -111,10 +129,12 @@ First discovered is the date this monitor first recorded the listing (Europe/Ber
 
 **First discovered: 2026-12-04**
 
-- Type: Houses
+- Type: Detached house · Category: Houses
 - Rooms: 4 · Living area: 120 m²
 - Rent: €1150/month (cold rent) · €9.58/m²
 - Year built: Not specified
+- Sources: year — Not yet verified; type — Earlier verified search record
+- Detail check: Not yet checked automatically
 - Energy: Not specified · Availability at discovery: Not specified
 - [Open listing](https://www.immowelt.de/expose/7f3997fd-8a24-49a2-8a60-31dd841f2d62) · ID: 7f3997fd-8a24-49a2-8a60-31dd841f2d62
 
@@ -122,10 +142,12 @@ First discovered is the date this monitor first recorded the listing (Europe/Ber
 
 **First discovered: 2026-12-04**
 
-- Type: Houses
+- Type: Detached house · Category: Houses
 - Rooms: 5 · Living area: 100 m²
 - Rent: €800/month (cold rent) · €8.00/m²
 - Year built: Not specified
+- Sources: year — Not yet verified; type — Earlier verified search record
+- Detail check: Not yet checked automatically
 - Energy: Not specified · Availability at discovery: Not specified
 - [Open listing](https://www.immowelt.de/expose/8f13b6c7-7488-4384-99b8-c2de0497dbf2) · ID: 8f13b6c7-7488-4384-99b8-c2de0497dbf2
 
@@ -133,10 +155,12 @@ First discovered is the date this monitor first recorded the listing (Europe/Ber
 
 **First discovered: 2026-12-04**
 
-- Type: Houses
+- Type: Semi-detached house · Category: Houses
 - Rooms: 4 · Living area: 122 m²
 - Rent: €915/month (cold rent) · €7.50/m²
 - Year built: 2009
+- Sources: year — Earlier verified search record; type — Earlier verified search record
+- Detail check: Not yet checked automatically
 - Energy: Not specified · Availability at discovery: 2027-03-01
 - [Open listing](https://www.immowelt.de/expose/9a5d92ee-f010-4b58-bb15-fc32b55bc4dc) · ID: 9a5d92ee-f010-4b58-bb15-fc32b55bc4dc
 
@@ -144,10 +168,12 @@ First discovered is the date this monitor first recorded the listing (Europe/Ber
 
 **First discovered: 2026-12-04**
 
-- Type: Houses
+- Type: Detached house · Category: Houses
 - Rooms: 5 · Living area: 200 m²
 - Rent: €1490/month (cold rent) · €7.45/m²
 - Year built: Not specified
+- Sources: year — Not yet verified; type — Earlier verified search record
+- Detail check: Not yet checked automatically
 - Energy: Not specified · Availability at discovery: Immediately
 - [Open listing](https://www.immowelt.de/expose/be6a2326-ea4a-4dac-9e9d-28b4499ec41f) · ID: be6a2326-ea4a-4dac-9e9d-28b4499ec41f
 
@@ -155,10 +181,12 @@ First discovered is the date this monitor first recorded the listing (Europe/Ber
 
 **First discovered: 2026-12-04**
 
-- Type: Houses
+- Type: Semi-detached house · Category: Houses
 - Rooms: 4 · Living area: 125 m²
 - Rent: €1660/month (cold rent) · €13.28/m²
 - Year built: Not verified
+- Sources: year — Not yet verified; type — Earlier verified search record
+- Detail check: Not yet checked automatically
 - Energy: Not specified · Availability at discovery: Not specified
 - [Open listing](https://www.immowelt.de/expose/e9e17efe-e813-4c67-9abb-359056531dbc) · ID: e9e17efe-e813-4c67-9abb-359056531dbc
 
@@ -168,10 +196,12 @@ First discovered is the date this monitor first recorded the listing (Europe/Ber
 
 **First discovered: 2026-12-04**
 
-- Type: Apartments
+- Type: Not yet verified · Category: Apartments
 - Rooms: 4 · Living area: 103 m²
 - Rent: €1220/month (cold rent) · €11.84/m²
 - Year built: 2011
+- Sources: year — Earlier verified search record; type — Not yet verified
+- Detail check: Not yet checked automatically
 - Energy: A · Availability at discovery: Immediately
 - [Open listing](https://www.immowelt.de/expose/0de04586-ad2c-4b89-acce-1d7019a4ff42) · ID: 0de04586-ad2c-4b89-acce-1d7019a4ff42
 
@@ -179,10 +209,12 @@ First discovered is the date this monitor first recorded the listing (Europe/Ber
 
 **First discovered: 2026-12-04**
 
-- Type: Apartments
+- Type: Not yet verified · Category: Apartments
 - Rooms: 4 · Living area: 95 m²
 - Rent: €945/month (cold rent) · €9.95/m²
 - Year built: Not specified
+- Sources: year — Not yet verified; type — Not yet verified
+- Detail check: Not yet checked automatically
 - Energy: Not specified · Availability at discovery: Immediately
 - [Open listing](https://www.immowelt.de/expose/23ejsdnl6jtq) · ID: 23ejsdnl6jtq
 
@@ -190,10 +222,12 @@ First discovered is the date this monitor first recorded the listing (Europe/Ber
 
 **First discovered: 2026-12-04**
 
-- Type: Apartments
+- Type: Not yet verified · Category: Apartments
 - Rooms: 4.5 · Living area: 136 m²
 - Rent: €1130/month (cold rent) · €8.31/m²
 - Year built: 1993
+- Sources: year — Earlier verified search record; type — Not yet verified
+- Detail check: Not yet checked automatically
 - Energy: Not specified · Availability at discovery: 2027-02-01
 - [Open listing](https://www.immowelt.de/expose/261rapfkkglu) · ID: 261rapfkkglu
 
@@ -201,10 +235,12 @@ First discovered is the date this monitor first recorded the listing (Europe/Ber
 
 **First discovered: 2026-12-04**
 
-- Type: Apartments
+- Type: Not yet verified · Category: Apartments
 - Rooms: 4 · Living area: 151 m²
 - Rent: €1250/month (cold rent) · €8.28/m²
 - Year built: 1998
+- Sources: year — Earlier verified search record; type — Not yet verified
+- Detail check: Not yet checked automatically
 - Energy: Not specified · Availability at discovery: 2027-01-01
 - [Open listing](https://www.immowelt.de/expose/263adj72vb2v) · ID: 263adj72vb2v
 
@@ -212,10 +248,12 @@ First discovered is the date this monitor first recorded the listing (Europe/Ber
 
 **First discovered: 2026-12-04**
 
-- Type: Apartments
+- Type: Not yet verified · Category: Apartments
 - Rooms: 4 · Living area: 153 m²
 - Rent: €1695/month (cold rent) · €11.08/m²
 - Year built: 2024
+- Sources: year — Earlier verified search record; type — Not yet verified
+- Detail check: Not yet checked automatically
 - Energy: B · Availability at discovery: Immediately
 - [Open listing](https://www.immowelt.de/expose/26cccdd5-78be-4fa7-99c9-49128e4d8e23) · ID: 26cccdd5-78be-4fa7-99c9-49128e4d8e23
 
@@ -223,10 +261,12 @@ First discovered is the date this monitor first recorded the listing (Europe/Ber
 
 **First discovered: 2026-12-04**
 
-- Type: Apartments
+- Type: Not yet verified · Category: Apartments
 - Rooms: 4 · Living area: 110 m²
 - Rent: €979/month (cold rent) · €8.90/m²
 - Year built: Not specified
+- Sources: year — Not yet verified; type — Not yet verified
+- Detail check: Not yet checked automatically
 - Energy: Not specified · Availability at discovery: 2027-03-01
 - [Open listing](https://www.immowelt.de/expose/26cinyn7j4ld) · ID: 26cinyn7j4ld
 
@@ -234,10 +274,12 @@ First discovered is the date this monitor first recorded the listing (Europe/Ber
 
 **First discovered: 2026-12-04**
 
-- Type: Apartments
+- Type: Not yet verified · Category: Apartments
 - Rooms: 4 · Living area: 94 m²
 - Rent: €850/month (cold rent) · €9.04/m²
 - Year built: 1994
+- Sources: year — Earlier verified search record; type — Not yet verified
+- Detail check: Not yet checked automatically
 - Energy: Not specified · Availability at discovery: 2027-03-01
 - [Open listing](https://www.immowelt.de/expose/26frj3eq95u7) · ID: 26frj3eq95u7
 
@@ -245,10 +287,12 @@ First discovered is the date this monitor first recorded the listing (Europe/Ber
 
 **First discovered: 2026-12-04**
 
-- Type: Apartments
+- Type: Not yet verified · Category: Apartments
 - Rooms: 4 · Living area: 123 m²
 - Rent: €1420/month (cold rent) · €11.54/m²
 - Year built: 2026
+- Sources: year — Earlier verified search record; type — Not yet verified
+- Detail check: Not yet checked automatically
 - Energy: Not specified · Availability at discovery: 2027-04-01
 - [Open listing](https://www.immowelt.de/expose/26n9h73iujik) · ID: 26n9h73iujik
 
@@ -256,10 +300,12 @@ First discovered is the date this monitor first recorded the listing (Europe/Ber
 
 **First discovered: 2026-12-04**
 
-- Type: Apartments
+- Type: Not yet verified · Category: Apartments
 - Rooms: 4 · Living area: 243 m²
 - Rent: €1800/month (cold rent) · €7.41/m²
 - Year built: 1995
+- Sources: year — Earlier verified search record; type — Not yet verified
+- Detail check: Not yet checked automatically
 - Energy: D · Availability at discovery: Immediately
 - [Open listing](https://www.immowelt.de/expose/28496379-83ba-467e-8b12-74f92202d702) · ID: 28496379-83ba-467e-8b12-74f92202d702
 
@@ -267,10 +313,12 @@ First discovered is the date this monitor first recorded the listing (Europe/Ber
 
 **First discovered: 2026-12-04**
 
-- Type: Apartments
+- Type: Not yet verified · Category: Apartments
 - Rooms: 4 · Living area: 98 m²
 - Rent: €900/month (cold rent) · €9.18/m²
 - Year built: Not specified
+- Sources: year — Not yet verified; type — Not yet verified
+- Detail check: Not yet checked automatically
 - Energy: Not specified · Availability at discovery: Immediately
 - [Open listing](https://www.immowelt.de/expose/2cc10674-3754-4112-80db-1c75264d094b) · ID: 2cc10674-3754-4112-80db-1c75264d094b
 
@@ -278,10 +326,12 @@ First discovered is the date this monitor first recorded the listing (Europe/Ber
 
 **First discovered: 2026-12-04**
 
-- Type: Apartments
+- Type: Not yet verified · Category: Apartments
 - Rooms: 8 · Living area: 280 m²
 - Rent: €1400/month (cold rent) · €5.00/m²
 - Year built: 1978
+- Sources: year — Earlier verified search record; type — Not yet verified
+- Detail check: Not yet checked automatically
 - Energy: Not specified · Availability at discovery: Immediately
 - [Open listing](https://www.immowelt.de/expose/3420e456-076e-4e97-a580-d6bd64645be9) · ID: 3420e456-076e-4e97-a580-d6bd64645be9
 
@@ -289,10 +339,12 @@ First discovered is the date this monitor first recorded the listing (Europe/Ber
 
 **First discovered: 2026-12-04**
 
-- Type: Apartments
+- Type: Not yet verified · Category: Apartments
 - Rooms: 5 · Living area: 200 m²
 - Rent: €1490/month (cold rent) · €7.45/m²
 - Year built: Not specified
+- Sources: year — Not yet verified; type — Not yet verified
+- Detail check: Not yet checked automatically
 - Energy: Not specified · Availability at discovery: Not specified
 - [Open listing](https://www.immowelt.de/expose/521bbad1-1ef2-4717-990b-dab748bca816) · ID: 521bbad1-1ef2-4717-990b-dab748bca816
 
@@ -300,10 +352,12 @@ First discovered is the date this monitor first recorded the listing (Europe/Ber
 
 **First discovered: 2026-12-04**
 
-- Type: Apartments
+- Type: Not yet verified · Category: Apartments
 - Rooms: 4 · Living area: 96.19 m²
 - Rent: €558.86/month (cold rent) · €5.81/m²
 - Year built: 1996
+- Sources: year — Earlier verified search record; type — Not yet verified
+- Detail check: Not yet checked automatically
 - Energy: C · Availability at discovery: Immediately
 - [Open listing](https://www.immowelt.de/expose/5a9b2e3a-a136-4771-b952-883b682cee20) · ID: 5a9b2e3a-a136-4771-b952-883b682cee20
 
@@ -311,10 +365,12 @@ First discovered is the date this monitor first recorded the listing (Europe/Ber
 
 **First discovered: 2026-12-04**
 
-- Type: Apartments
+- Type: Not yet verified · Category: Apartments
 - Rooms: 4.5 · Living area: 133 m²
 - Rent: €1290/month (cold rent) · €9.70/m²
 - Year built: Not specified
+- Sources: year — Not yet verified; type — Not yet verified
+- Detail check: Not yet checked automatically
 - Energy: Not specified · Availability at discovery: Immediately
 - [Open listing](https://www.immowelt.de/expose/72a696d1-ee85-489b-9352-1f6f2cccdc71) · ID: 72a696d1-ee85-489b-9352-1f6f2cccdc71
 
@@ -322,10 +378,12 @@ First discovered is the date this monitor first recorded the listing (Europe/Ber
 
 **First discovered: 2026-12-04**
 
-- Type: Apartments
+- Type: Not yet verified · Category: Apartments
 - Rooms: 4 · Living area: 152.14 m²
 - Rent: €1293.20/month (cold rent) · €8.50/m²
 - Year built: 1895
+- Sources: year — Earlier verified search record; type — Not yet verified
+- Detail check: Not yet checked automatically
 - Energy: E · Availability at discovery: Not specified
 - [Open listing](https://www.immowelt.de/expose/7fc2d282-bac5-429c-a671-c5fa7735309b) · ID: 7fc2d282-bac5-429c-a671-c5fa7735309b
 
@@ -333,10 +391,12 @@ First discovered is the date this monitor first recorded the listing (Europe/Ber
 
 **First discovered: 2026-12-04**
 
-- Type: Apartments
+- Type: Not yet verified · Category: Apartments
 - Rooms: 4 · Living area: 135 m²
 - Rent: €1420/month (cold rent) · €10.52/m²
 - Year built: 1904
+- Sources: year — Earlier verified search record; type — Not yet verified
+- Detail check: Not yet checked automatically
 - Energy: E · Availability at discovery: Not specified
 - [Open listing](https://www.immowelt.de/expose/8cc7610a-afdc-42f0-bcff-ccb65483e89e) · ID: 8cc7610a-afdc-42f0-bcff-ccb65483e89e
 
@@ -344,10 +404,12 @@ First discovered is the date this monitor first recorded the listing (Europe/Ber
 
 **First discovered: 2026-12-04**
 
-- Type: Apartments
+- Type: Not yet verified · Category: Apartments
 - Rooms: 4 · Living area: 103.68 m²
 - Rent: €880/month (cold rent) · €8.49/m²
 - Year built: 1997
+- Sources: year — Earlier verified search record; type — Not yet verified
+- Detail check: Not yet checked automatically
 - Energy: Not specified · Availability at discovery: Immediately
 - [Open listing](https://www.immowelt.de/expose/987b8162-102a-4fd9-8596-e82824b76d3e) · ID: 987b8162-102a-4fd9-8596-e82824b76d3e
 
@@ -355,10 +417,12 @@ First discovered is the date this monitor first recorded the listing (Europe/Ber
 
 **First discovered: 2026-12-04**
 
-- Type: Apartments
+- Type: Not yet verified · Category: Apartments
 - Rooms: 5 · Living area: 130 m²
 - Rent: €1100/month (cold rent) · €8.46/m²
 - Year built: Not specified
+- Sources: year — Not yet verified; type — Not yet verified
+- Detail check: Not yet checked automatically
 - Energy: G · Availability at discovery: Immediately
 - [Open listing](https://www.immowelt.de/expose/b4805420-df54-4c21-8ef2-99b21260ed3d) · ID: b4805420-df54-4c21-8ef2-99b21260ed3d
 
@@ -366,10 +430,12 @@ First discovered is the date this monitor first recorded the listing (Europe/Ber
 
 **First discovered: 2026-12-04**
 
-- Type: Apartments
+- Type: Not yet verified · Category: Apartments
 - Rooms: 4 · Living area: 91 m²
 - Rent: €850/month (cold rent) · €9.34/m²
 - Year built: 1972
+- Sources: year — Earlier verified search record; type — Not yet verified
+- Detail check: Not yet checked automatically
 - Energy: F · Availability at discovery: Not specified
 - [Open listing](https://www.immowelt.de/expose/b4a0fa40-6c26-42c3-b672-485c02516b5a) · ID: b4a0fa40-6c26-42c3-b672-485c02516b5a
 
@@ -377,10 +443,12 @@ First discovered is the date this monitor first recorded the listing (Europe/Ber
 
 **First discovered: 2026-12-04**
 
-- Type: Apartments
+- Type: Not yet verified · Category: Apartments
 - Rooms: 4 · Living area: 91 m²
 - Rent: €850/month (cold rent) · €9.34/m²
 - Year built: 1972
+- Sources: year — Earlier verified search record; type — Not yet verified
+- Detail check: Not yet checked automatically
 - Energy: F · Availability at discovery: Not specified
 - [Open listing](https://www.immowelt.de/expose/d8c1a179-a56d-4438-9e3b-fa609ea46848) · ID: d8c1a179-a56d-4438-9e3b-fa609ea46848
 
@@ -388,10 +456,12 @@ First discovered is the date this monitor first recorded the listing (Europe/Ber
 
 **First discovered: 2026-12-04**
 
-- Type: Apartments
+- Type: Not yet verified · Category: Apartments
 - Rooms: 4 · Living area: 100 m²
 - Rent: €600/month (cold rent) · €6.00/m²
 - Year built: 1969
+- Sources: year — Earlier verified search record; type — Not yet verified
+- Detail check: Not yet checked automatically
 - Energy: H · Availability at discovery: Immediately
 - [Open listing](https://www.immowelt.de/expose/eccafc1a-5016-4aa8-8618-2b9b7492b722) · ID: eccafc1a-5016-4aa8-8618-2b9b7492b722
 
@@ -399,10 +469,12 @@ First discovered is the date this monitor first recorded the listing (Europe/Ber
 
 **First discovered: 2026-12-04**
 
-- Type: Apartments
+- Type: Not yet verified · Category: Apartments
 - Rooms: 4 · Living area: 155 m²
 - Rent: €1400/month (cold rent) · €9.03/m²
 - Year built: Not specified
+- Sources: year — Not yet verified; type — Not yet verified
+- Detail check: Not yet checked automatically
 - Energy: Not specified · Availability at discovery: Immediately
 - [Open listing](https://www.immowelt.de/expose/ff7087d0-403f-4034-8ab5-5cf2d4b2fb3d) · ID: ff7087d0-403f-4034-8ab5-5cf2d4b2fb3d
 
