@@ -1,6 +1,8 @@
 import json
 import tempfile
 import unittest
+from datetime import datetime
+from zoneinfo import ZoneInfo
 from email.message import EmailMessage
 from pathlib import Path
 from unittest.mock import patch
@@ -95,19 +97,19 @@ class DeliveryTests(unittest.TestCase):
     def test_smtp_failure_does_not_advance(self):
         with patch.object(digest, 'send_mail', side_effect=RuntimeError('test failure')):
             with self.assertRaises(RuntimeError):
-                digest.run(send=True, messages=[confirmation(), confirmation('Wohnung'), alert()])
+                digest.run(send=True, force=True, messages=[confirmation(), confirmation('Wohnung'), alert()])
         self.assertEqual(json.loads(self.path.read_text()), self.initial)
 
     def test_only_sent_ids_persist_no_mail_contents(self):
         with patch.object(digest, 'send_mail'):
-            digest.run(send=True, messages=[confirmation(), confirmation('Wohnung'), alert()])
+            digest.run(send=True, force=True, messages=[confirmation(), confirmation('Wohnung'), alert()])
         state = json.loads(self.path.read_text())
         self.assertEqual(state['listing_ids'], ['test-123'])
         self.assertNotIn('tracking', self.path.read_text())
         self.assertNotIn('@', self.path.read_text())
         with patch.object(digest, 'send_mail'):
-            subject, text, _ = digest.run(send=True, messages=[confirmation(), confirmation('Wohnung'), alert()])
-        self.assertIn('0 new matching', subject)
+            subject, text, _ = digest.run(send=True, force=True, messages=[confirmation(), confirmation('Wohnung'), alert()])
+        self.assertIn('no new alerts', subject)
         self.assertIn('zero-alert digest does not mean no properties', text)
 
     def test_missing_subscription_confirmation_fails(self):
@@ -117,8 +119,46 @@ class DeliveryTests(unittest.TestCase):
     def test_parsing_failure_sends_diagnostic_and_fails_run(self):
         with patch.object(digest, 'send_mail') as send:
             with self.assertRaises(RuntimeError):
-                digest.run(send=True, messages=[confirmation(), confirmation('Wohnung'), message('<p>Grettstadt: changed layout</p>')])
+                digest.run(send=True, force=True, messages=[confirmation(), confirmation('Wohnung'), message('<p>Grettstadt: changed layout</p>')])
         self.assertIn('CHECK REQUIRED', send.call_args.args[0])
+        self.assertNotIn('last_successful_digest_date', json.loads(self.path.read_text()))
+
+    def test_scheduled_retries_send_only_once_per_berlin_day(self):
+        now = datetime(2026, 12, 5, 9, 17, tzinfo=ZoneInfo('Europe/Berlin'))
+        source = [confirmation(), confirmation('Wohnung'), alert()]
+        with patch.object(digest, 'send_mail') as send:
+            digest.run(send=True, now=now, messages=source)
+            digest.run(send=True, now=now.replace(hour=10), messages=source)
+            self.assertEqual(send.call_count, 1)
+        self.assertEqual(json.loads(self.path.read_text())['last_successful_digest_date'], '2026-12-05')
+
+    def test_before_nine_does_not_read_mail_or_send(self):
+        now = datetime(2026, 12, 5, 8, 59, tzinfo=ZoneInfo('Europe/Berlin'))
+        with patch.object(digest, 'fetch_mail') as fetch, patch.object(digest, 'send_mail') as send:
+            self.assertIsNone(digest.run(send=True, now=now))
+        fetch.assert_not_called()
+        send.assert_not_called()
+
+    def test_next_day_runs_after_previous_success(self):
+        self.path.write_text(json.dumps({**self.initial, 'last_successful_digest_date': '2026-12-04'}))
+        now = datetime(2026, 12, 5, 15, 20, tzinfo=ZoneInfo('Europe/Berlin'))
+        with patch.object(digest, 'send_mail') as send:
+            digest.run(send=True, now=now, messages=[confirmation(), confirmation('Wohnung')])
+        send.assert_called_once()
+
+    def test_failure_leaves_retry_eligible(self):
+        now = datetime(2026, 12, 5, 9, 17, tzinfo=ZoneInfo('Europe/Berlin'))
+        source = [confirmation(), confirmation('Wohnung')]
+        with patch.object(digest, 'send_mail', side_effect=RuntimeError('SMTP')):
+            with self.assertRaises(RuntimeError):
+                digest.run(send=True, now=now, messages=source)
+        self.assertTrue(digest.delivery_due(json.loads(self.path.read_text()), now.replace(minute=47)))
+
+    def test_dst_uses_berlin_local_time(self):
+        utc = ZoneInfo('UTC')
+        self.assertTrue(digest.delivery_due(self.initial, datetime(2026, 7, 5, 7, 0, tzinfo=utc)))
+        self.assertFalse(digest.delivery_due(self.initial, datetime(2026, 12, 5, 7, 0, tzinfo=utc)))
+        self.assertTrue(digest.delivery_due(self.initial, datetime(2026, 12, 5, 8, 0, tzinfo=utc)))
 
 
 if __name__ == '__main__':

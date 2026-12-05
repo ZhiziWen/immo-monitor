@@ -4,6 +4,26 @@ GitHub Actions runs `cloud_rental_digest.py --send` daily at **09:00 Europe/Berl
 GitHub handles daylight-saving changes; scheduled jobs can start late under load.
 The Mac and Codex app are not needed for scheduled runs.
 
+## Catch-up and daily delivery guard
+
+The 2026-12-05 09:00 schedule produced no GitHub run. Push-based delivery had been
+verified, but the first scheduled invocation was not observed. GitHub does not
+expose a cause for a schedule that never creates a run; its documented schedule
+delivery is best effort, including possible drops at high load.
+
+The primary 09:00 Berlin trigger is retained. Additional triggers at :17 and :47
+from 09:00 through 22:00 Berlin time retry missing daily delivery. Completion of
+the established Grettstadt Rental or Dawonia workflow provides another catch-up
+trigger. These are all GitHub-hosted and do not depend on the Mac.
+
+The Python guard checks Europe/Berlin time and the persisted successful-delivery
+date before accessing mail: nothing is sent before 09:00 and successful delivery
+suppresses later attempts for that local date. SMTP or parsing failures do not
+complete the day's delivery. A manual `force_resend` is available for intentional
+extra sends. Serialized runs check out the latest main branch so queued retries
+see state written by preceding runs. This improves recovery from missing triggers
+but is not a guarantee of exact-to-the-minute email delivery.
+
 ## Source and coverage
 
 Two native Immowelt searches deliver alerts to the Gmail account configured by

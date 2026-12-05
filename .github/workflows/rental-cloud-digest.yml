@@ -4,6 +4,14 @@ on:
   schedule:
     - cron: '0 9 * * *'
       timezone: Europe/Berlin
+    # Off-hour catch-up attempts: the script sends at most once per Berlin day.
+    - cron: '17,47 9-22 * * *'
+      timezone: Europe/Berlin
+  # Independent catch-up when other established cloud monitors finish.
+  workflow_run:
+    workflows: [Grettstadt Rental, Dawonia]
+    types: [completed]
+    branches: [main]
   push:
     branches: [main]
     paths:
@@ -23,9 +31,13 @@ on:
         description: Send the digest (otherwise verify sources without sending)
         type: boolean
         default: false
+      force_resend:
+        description: Intentionally resend even if today was already delivered
+        type: boolean
+        default: false
 
 concurrency:
-  group: grettstadt-cloud-digest-${{ github.ref }}
+  group: grettstadt-cloud-digest
   cancel-in-progress: false
 
 jobs:
@@ -38,6 +50,9 @@ jobs:
       FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: true
     steps:
       - uses: actions/checkout@v4
+        with:
+          # Queued retries must see the latest successful-delivery state.
+          ref: ${{ github.event_name == 'pull_request' && github.ref || 'main' }}
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
@@ -53,11 +68,16 @@ jobs:
           GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
           NOTIFY_EMAIL: ${{ secrets.NOTIFY_EMAIL }}
           DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && !inputs.send_email }}
+          FORCE_RESEND: ${{ github.event_name == 'workflow_dispatch' && inputs.force_resend }}
         run: |
           if [ "$DRY_RUN" = "true" ]; then
             python cloud_rental_digest.py
           else
-            python cloud_rental_digest.py --send
+            if [ "$FORCE_RESEND" = "true" ]; then
+              python cloud_rental_digest.py --send --force
+            else
+              python cloud_rental_digest.py --send
+            fi
           fi
       - name: Save successfully delivered public listing IDs
         if: ${{ always() && (steps.monitor.outcome == 'success' || steps.monitor.outcome == 'failure') }}

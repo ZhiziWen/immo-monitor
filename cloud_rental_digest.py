@@ -202,9 +202,21 @@ def send_mail(subject, text, html):
             raise RuntimeError('At least one recipient was refused; state has not advanced')
 
 
-def run(send=False, messages=None):
-    now = datetime.now(ZoneInfo('Europe/Berlin'))
+def delivery_due(state, now):
+    local = now.astimezone(ZoneInfo('Europe/Berlin'))
+    return local.hour >= 9 and state.get('last_successful_digest_date') != local.date().isoformat()
+
+
+def run(send=False, messages=None, now=None, force=False):
+    now = (now or datetime.now(ZoneInfo('Europe/Berlin'))).astimezone(ZoneInfo('Europe/Berlin'))
     state = json.loads(STATE.read_text())
+    if send and not force and not delivery_due(state, now):
+        summary = 'Skipped: before 09:00 Berlin time or the daily digest was already sent successfully.'
+        print(summary)
+        if os.environ.get('GITHUB_STEP_SUMMARY'):
+            with open(os.environ['GITHUB_STEP_SUMMARY'], 'a') as f:
+                f.write('# Grettstadt cloud digest\n\n' + summary + '\n')
+        return None
     seen = set(state['listing_ids'])
     sources = set(state.get('sources_confirmed', []))
     new = {}
@@ -224,6 +236,8 @@ def run(send=False, messages=None):
     rows = list(new.values())
     exact = sum(r['exact_grettstadt'] for r in rows)
     subject = (f'[Grettstadt Rental] NEW in Grettstadt: {exact} listing(s)' if exact else f'[Grettstadt Rental] Daily digest: {len(rows)} new matching alert listing(s)')
+    if not rows:
+        subject = '[Grettstadt Rental] Daily update: no new alerts - monitoring checked'
     if failures:
         subject = '[Grettstadt Rental] CHECK REQUIRED - some provider alerts could not be parsed'
     intro = [
@@ -246,7 +260,13 @@ def run(send=False, messages=None):
             text += f"\n{'[GRETTSTADT - NEW] ' if r['exact_grettstadt'] else ''}{r['location']}\nRooms: {r['rooms']:g}; living area: {r['area_m2']} m²; year built: {r['year_built_display']}\nEUR {r['cold_rent_eur']}/month ({r['rent_label']}); EUR {r['cold_rent_per_m2_eur']}/m²\n{r['url']}\n"
     if send:
         send_mail(subject, text, html)
-        updated = {'listing_ids': sorted(seen | set(new)), 'sources_confirmed': sorted(sources)}
+        updated = {'listing_ids': sorted(seen | set(new)), 'sources_confirmed': sorted(sources),
+                   'last_successful_digest_date': now.date().isoformat(),
+                   'last_successful_digest_at': now.isoformat()}
+        # A partial/diagnostic send must not suppress a later successful retry.
+        if failures:
+            updated.pop('last_successful_digest_date')
+            updated.pop('last_successful_digest_at')
         temporary = STATE.with_suffix('.tmp')
         temporary.write_text(json.dumps(updated, indent=2) + '\n')
         temporary.replace(STATE)
@@ -263,9 +283,10 @@ def run(send=False, messages=None):
 if __name__ == '__main__':
     parser = argparse.ArgumentParser()
     parser.add_argument('--send', action='store_true')
+    parser.add_argument('--force', action='store_true', help='Intentionally resend even if today was already delivered')
     args = parser.parse_args()
     try:
-        run(send=args.send)
+        run(send=args.send, force=args.force)
     except Exception as exc:
         # Avoid exception URLs/messages that could contain mailbox or tracking tokens.
         print('Cloud digest failed:', type(exc).__name__)
