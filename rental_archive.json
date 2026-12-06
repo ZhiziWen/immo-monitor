@@ -340,8 +340,8 @@
           "source": "Initial saved monitor record"
         }
       ],
-      "last_price_observed_at": "2026-12-04",
-      "last_active_observed_at": "2026-12-04",
+      "last_price_observed_at": "2026-12-06T11:16:13+01:00",
+      "last_active_observed_at": "2026-12-06T11:16:13+01:00",
       "availability_history": [
         {
           "observed_at": "2026-12-05T17:14:07.470469+01:00",
@@ -352,15 +352,23 @@
           "observed_at": "2026-12-06T10:46:45.228526+01:00",
           "result": "blocked",
           "source": "Public listing detail"
+        },
+        {
+          "observed_at": "2026-12-06T11:16:13+01:00",
+          "result": "active",
+          "source": "Provider alert"
         }
       ],
       "latest_availability_check": {
-        "observed_at": "2026-12-06T10:46:45.228526+01:00",
-        "result": "blocked",
-        "source": "Public listing detail"
+        "observed_at": "2026-12-06T11:16:13+01:00",
+        "result": "active",
+        "source": "Provider alert"
       },
       "detail_status": "blocked",
-      "detail_checked_at": "2026-12-06T10:46:45.228526+01:00"
+      "detail_checked_at": "2026-12-06T10:46:45.228526+01:00",
+      "latest_observed_rent_eur": "1695",
+      "latest_observed_rent_basis": "cold rent",
+      "latest_observed_area_m2": "153"
     },
     {
       "id": "26cinyn7j4ld",
@@ -586,15 +594,20 @@
           "observed_at": "2026-12-05T17:47:59.112364+01:00",
           "result": "blocked",
           "source": "Public listing detail"
+        },
+        {
+          "observed_at": "2026-12-06T13:55:52.438774+01:00",
+          "result": "blocked",
+          "source": "Public listing detail"
         }
       ],
       "latest_availability_check": {
-        "observed_at": "2026-12-05T17:47:59.112364+01:00",
+        "observed_at": "2026-12-06T13:55:52.438774+01:00",
         "result": "blocked",
         "source": "Public listing detail"
       },
       "detail_status": "blocked",
-      "detail_checked_at": "2026-12-05T17:47:59.112364+01:00"
+      "detail_checked_at": "2026-12-06T13:55:52.438774+01:00"
     },
     {
       "id": "28496379-83ba-467e-8b12-74f92202d702",
@@ -628,15 +641,20 @@
           "observed_at": "2026-12-05T17:47:59.112364+01:00",
           "result": "blocked",
           "source": "Public listing detail"
+        },
+        {
+          "observed_at": "2026-12-06T13:55:52.438774+01:00",
+          "result": "blocked",
+          "source": "Public listing detail"
         }
       ],
       "latest_availability_check": {
-        "observed_at": "2026-12-05T17:47:59.112364+01:00",
+        "observed_at": "2026-12-06T13:55:52.438774+01:00",
         "result": "blocked",
         "source": "Public listing detail"
       },
       "detail_status": "blocked",
-      "detail_checked_at": "2026-12-05T17:47:59.112364+01:00"
+      "detail_checked_at": "2026-12-06T13:55:52.438774+01:00"
     },
     {
       "id": "2cc10674-3754-4112-80db-1c75264d094b",
@@ -670,15 +688,20 @@
           "observed_at": "2026-12-05T17:47:59.112364+01:00",
           "result": "blocked",
           "source": "Public listing detail"
+        },
+        {
+          "observed_at": "2026-12-06T13:55:52.438774+01:00",
+          "result": "blocked",
+          "source": "Public listing detail"
         }
       ],
       "latest_availability_check": {
-        "observed_at": "2026-12-05T17:47:59.112364+01:00",
+        "observed_at": "2026-12-06T13:55:52.438774+01:00",
         "result": "blocked",
         "source": "Public listing detail"
       },
       "detail_status": "blocked",
-      "detail_checked_at": "2026-12-05T17:47:59.112364+01:00"
+      "detail_checked_at": "2026-12-06T13:55:52.438774+01:00"
     },
     {
       "id": "3420e456-076e-4e97-a580-d6bd64645be9",
@@ -712,15 +735,20 @@
           "observed_at": "2026-12-05T17:47:59.112364+01:00",
           "result": "blocked",
           "source": "Public listing detail"
+        },
+        {
+          "observed_at": "2026-12-06T13:55:52.438774+01:00",
+          "result": "blocked",
+          "source": "Public listing detail"
         }
       ],
       "latest_availability_check": {
-        "observed_at": "2026-12-05T17:47:59.112364+01:00",
+        "observed_at": "2026-12-06T13:55:52.438774+01:00",
         "result": "blocked",
         "source": "Public listing detail"
       },
       "detail_status": "blocked",
-      "detail_checked_at": "2026-12-05T17:47:59.112364+01:00"
+      "detail_checked_at": "2026-12-06T13:55:52.438774+01:00"
     },
     {
       "id": "3d29705e-057a-4057-bfee-88a28d4de0fb",
@@ -756,15 +784,20 @@
           "observed_at": "2026-12-05T17:47:59.112364+01:00",
           "result": "blocked",
           "source": "Public listing detail"
+        },
+        {
+          "observed_at": "2026-12-06T13:55:52.438774+01:00",
+          "result": "blocked",
+          "source": "Public listing detail"
         }
       ],
       "latest_availability_check": {
-        "observed_at": "2026-12-05T17:47:59.112364+01:00",
+        "observed_at": "2026-12-06T13:55:52.438774+01:00",
         "result": "blocked",
         "source": "Public listing detail"
       },
       "detail_status": "blocked",
-      "detail_checked_at": "2026-12-05T17:47:59.112364+01:00"
+      "detail_checked_at": "2026-12-06T13:55:52.438774+01:00"
     },
     {
       "id": "438eab46-7d22-426b-bbcc-b1cf50f60812",
@@ -800,15 +833,20 @@
           "observed_at": "2026-12-05T17:47:59.112364+01:00",
           "result": "blocked",
           "source": "Public listing detail"
+        },
+        {
+          "observed_at": "2026-12-06T13:55:52.438774+01:00",
+          "result": "blocked",
+          "source": "Public listing detail"
         }
       ],
       "latest_availability_check": {
-        "observed_at": "2026-12-05T17:47:59.112364+01:00",
+        "observed_at": "2026-12-06T13:55:52.438774+01:00",
         "result": "blocked",
         "source": "Public listing detail"
       },
       "detail_status": "blocked",
-      "detail_checked_at": "2026-12-05T17:47:59.112364+01:00"
+      "detail_checked_at": "2026-12-06T13:55:52.438774+01:00"
     },
     {
       "id": "446c535a-16d4-4b2e-ab07-4739dd414482",
