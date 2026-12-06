@@ -1261,7 +1261,20 @@
       ],
       "last_price_observed_at": "2026-12-04",
       "last_active_observed_at": "2026-12-04",
-      "availability_history": []
+      "availability_history": [
+        {
+          "observed_at": "2026-12-06T02:25:12.813237+01:00",
+          "result": "blocked",
+          "source": "Public listing detail"
+        }
+      ],
+      "latest_availability_check": {
+        "observed_at": "2026-12-06T02:25:12.813237+01:00",
+        "result": "blocked",
+        "source": "Public listing detail"
+      },
+      "detail_status": "blocked",
+      "detail_checked_at": "2026-12-06T02:25:12.813237+01:00"
     },
     {
       "id": "be6a2326-ea4a-4dac-9e9d-28b4499ec41f",
@@ -1271,7 +1284,7 @@
       "area_m2": "200",
       "cold_rent_eur": "1490",
       "cold_rent_per_m2_eur": "7.45",
-      "year_built_display": "Not specified",
+      "year_built_display": "Not verified - detail page unavailable",
       "energy": "Not specified",
       "available": "Immediately",
       "exact_grettstadt": false,
@@ -1292,7 +1305,20 @@
       ],
       "last_price_observed_at": "2026-12-04",
       "last_active_observed_at": "2026-12-04",
-      "availability_history": []
+      "availability_history": [
+        {
+          "observed_at": "2026-12-06T02:25:12.813237+01:00",
+          "result": "blocked",
+          "source": "Public listing detail"
+        }
+      ],
+      "latest_availability_check": {
+        "observed_at": "2026-12-06T02:25:12.813237+01:00",
+        "result": "blocked",
+        "source": "Public listing detail"
+      },
+      "detail_status": "blocked",
+      "detail_checked_at": "2026-12-06T02:25:12.813237+01:00"
     },
     {
       "id": "d8c1a179-a56d-4438-9e3b-fa609ea46848",
@@ -1321,7 +1347,20 @@
       ],
       "last_price_observed_at": "2026-12-04",
       "last_active_observed_at": "2026-12-04",
-      "availability_history": []
+      "availability_history": [
+        {
+          "observed_at": "2026-12-06T02:25:12.813237+01:00",
+          "result": "blocked",
+          "source": "Public listing detail"
+        }
+      ],
+      "latest_availability_check": {
+        "observed_at": "2026-12-06T02:25:12.813237+01:00",
+        "result": "blocked",
+        "source": "Public listing detail"
+      },
+      "detail_status": "blocked",
+      "detail_checked_at": "2026-12-06T02:25:12.813237+01:00"
     },
     {
       "id": "e9e17efe-e813-4c67-9abb-359056531dbc",
@@ -1331,7 +1370,7 @@
       "area_m2": "125",
       "cold_rent_eur": "1660",
       "cold_rent_per_m2_eur": "13.28",
-      "year_built_display": "Not verified",
+      "year_built_display": "Not verified - detail page unavailable",
       "energy": "Not specified",
       "available": "Not specified",
       "exact_grettstadt": false,
@@ -1352,7 +1391,20 @@
       ],
       "last_price_observed_at": "2026-12-04",
       "last_active_observed_at": "2026-12-04",
-      "availability_history": []
+      "availability_history": [
+        {
+          "observed_at": "2026-12-06T02:25:12.813237+01:00",
+          "result": "blocked",
+          "source": "Public listing detail"
+        }
+      ],
+      "latest_availability_check": {
+        "observed_at": "2026-12-06T02:25:12.813237+01:00",
+        "result": "blocked",
+        "source": "Public listing detail"
+      },
+      "detail_status": "blocked",
+      "detail_checked_at": "2026-12-06T02:25:12.813237+01:00"
     },
     {
       "id": "eccafc1a-5016-4aa8-8618-2b9b7492b722",
@@ -1381,7 +1433,20 @@
       ],
       "last_price_observed_at": "2026-12-04",
       "last_active_observed_at": "2026-12-04",
-      "availability_history": []
+      "availability_history": [
+        {
+          "observed_at": "2026-12-06T02:25:12.813237+01:00",
+          "result": "blocked",
+          "source": "Public listing detail"
+        }
+      ],
+      "latest_availability_check": {
+        "observed_at": "2026-12-06T02:25:12.813237+01:00",
+        "result": "blocked",
+        "source": "Public listing detail"
+      },
+      "detail_status": "blocked",
+      "detail_checked_at": "2026-12-06T02:25:12.813237+01:00"
     },
     {
       "id": "ff7087d0-403f-4034-8ab5-5cf2d4b2fb3d",
@@ -1391,7 +1456,7 @@
       "area_m2": "155",
       "cold_rent_eur": "1400",
       "cold_rent_per_m2_eur": "9.03",
-      "year_built_display": "Not specified",
+      "year_built_display": "Not verified - detail page unavailable",
       "energy": "Not specified",
       "available": "Immediately",
       "exact_grettstadt": false,
@@ -1410,7 +1475,20 @@
       ],
       "last_price_observed_at": "2026-12-04",
       "last_active_observed_at": "2026-12-04",
-      "availability_history": []
+      "availability_history": [
+        {
+          "observed_at": "2026-12-06T02:25:12.813237+01:00",
+          "result": "blocked",
+          "source": "Public listing detail"
+        }
+      ],
+      "latest_availability_check": {
+        "observed_at": "2026-12-06T02:25:12.813237+01:00",
+        "result": "blocked",
+        "source": "Public listing detail"
+      },
+      "detail_status": "blocked",
+      "detail_checked_at": "2026-12-06T02:25:12.813237+01:00"
     }
   ]
 }
