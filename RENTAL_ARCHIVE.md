@@ -2,13 +2,34 @@
 
 Search: Grettstadt +20 km · 4+ rooms · 90+ m².
 
-**36 recorded listings.** Houses appear before apartments.
+**37 recorded listings.** Houses appear before apartments.
 
 First discovered is the date this monitor first recorded the listing (Europe/Berlin), not its publication date. Historical entries use the earliest saved search record. Listings remain here even if removed by the provider. Different listing IDs may advertise the same home.
 
 Price histories contain observed asking prices only. First discovery is not the publication date; removal is not proof of a lease. Failed or blocked checks leave current availability unknown. Historical price changes before our first observation cannot be reconstructed. A relisted home with a new ID is not automatically linked.
 
-## Houses (14)
+## Houses (15)
+
+### Geldersheim
+
+**First discovered: 2026-12-06**
+
+- Type: Single-family house (detachment not specified) · Category: Houses
+- Rooms: 5.5 · Living area: 170 m²
+- Rent: €1700/month (cold rent) · €10.00/m²
+- Year built: Not verified - detail page unavailable
+- Sources: year — Not yet verified; type — Provider alert
+- Detail check: blocked · 2026-12-06
+- Energy: Not specified · Availability at discovery: See listing
+- Time since first discovery: 0 days (not verified days on market)
+- Asking-price observations (not completed-lease prices):
+  - 2026-12-06: €1700/month (cold rent); 170 m² · Initial saved monitor record
+- Latest recorded quote: €1700/month (cold rent); last price observation 2026-12-06
+- Last observed active: 2026-12-06
+- Availability check: 2026-12-06 · Unknown — check failed: blocked
+- Listing seen active: 2026-12-06
+- Achieved rent / completed lease date: not publicly verified
+- [Open listing](https://www.immowelt.de/expose/4bdb0701-7390-46ad-827f-dd2334ee63af) · ID: 4bdb0701-7390-46ad-827f-dd2334ee63af
 
 ### Gerolzhofen
 
