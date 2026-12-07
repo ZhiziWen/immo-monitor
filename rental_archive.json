@@ -1593,15 +1593,20 @@
           "observed_at": "2026-12-06T18:13:15.544689+01:00",
           "result": "blocked",
           "source": "Public listing detail"
+        },
+        {
+          "observed_at": "2026-12-07T15:45:55.739275+01:00",
+          "result": "blocked",
+          "source": "Public listing detail"
         }
       ],
       "latest_availability_check": {
-        "observed_at": "2026-12-06T18:13:15.544689+01:00",
+        "observed_at": "2026-12-07T15:45:55.739275+01:00",
         "result": "blocked",
         "source": "Public listing detail"
       },
       "detail_status": "blocked",
-      "detail_checked_at": "2026-12-06T18:13:15.544689+01:00"
+      "detail_checked_at": "2026-12-07T15:45:55.739275+01:00"
     },
     {
       "id": "b4a0fa40-6c26-42c3-b672-485c02516b5a",
@@ -1635,15 +1640,20 @@
           "observed_at": "2026-12-06T19:27:43.092791+01:00",
           "result": "blocked",
           "source": "Public listing detail"
+        },
+        {
+          "observed_at": "2026-12-07T15:45:55.739275+01:00",
+          "result": "blocked",
+          "source": "Public listing detail"
         }
       ],
       "latest_availability_check": {
-        "observed_at": "2026-12-06T19:27:43.092791+01:00",
+        "observed_at": "2026-12-07T15:45:55.739275+01:00",
         "result": "blocked",
         "source": "Public listing detail"
       },
       "detail_status": "blocked",
-      "detail_checked_at": "2026-12-06T19:27:43.092791+01:00"
+      "detail_checked_at": "2026-12-07T15:45:55.739275+01:00"
     },
     {
       "id": "be6a2326-ea4a-4dac-9e9d-28b4499ec41f",
@@ -1679,15 +1689,73 @@
           "observed_at": "2026-12-06T19:27:43.092791+01:00",
           "result": "blocked",
           "source": "Public listing detail"
+        },
+        {
+          "observed_at": "2026-12-07T15:45:55.739275+01:00",
+          "result": "blocked",
+          "source": "Public listing detail"
         }
       ],
       "latest_availability_check": {
-        "observed_at": "2026-12-06T19:27:43.092791+01:00",
+        "observed_at": "2026-12-07T15:45:55.739275+01:00",
         "result": "blocked",
         "source": "Public listing detail"
       },
       "detail_status": "blocked",
-      "detail_checked_at": "2026-12-06T19:27:43.092791+01:00"
+      "detail_checked_at": "2026-12-07T15:45:55.739275+01:00"
+    },
+    {
+      "id": "bedff3b8-983c-4f31-a233-dc09c608f3a3",
+      "category": "Apartments",
+      "location": "Schweinfurt",
+      "rooms": 4.0,
+      "area_m2": "99",
+      "cold_rent_eur": "980",
+      "cold_rent_per_m2_eur": "9.90",
+      "year_built_display": "Not verified - detail page unavailable",
+      "energy": "Not specified",
+      "available": "See listing",
+      "rent_label": "cold rent",
+      "exact_grettstadt": false,
+      "property_type": "Not specified in alert",
+      "property_type_source": "Not yet verified",
+      "year_built_source": "Not yet verified",
+      "url": "https://www.immowelt.de/expose/bedff3b8-983c-4f31-a233-dc09c608f3a3",
+      "first_discovered_date": "2026-12-07",
+      "discovery_date_basis": "First parsed by cloud monitor",
+      "price_history": [
+        {
+          "observed_at": "2026-12-07",
+          "rent_eur": "980",
+          "area_m2": "99",
+          "rent_basis": "cold rent",
+          "source": "Initial saved monitor record"
+        }
+      ],
+      "last_price_observed_at": "2026-12-07T10:47:16+01:00",
+      "last_active_observed_at": "2026-12-07T10:47:16+01:00",
+      "availability_history": [
+        {
+          "observed_at": "2026-12-07T10:47:16+01:00",
+          "result": "active",
+          "source": "Provider alert"
+        },
+        {
+          "observed_at": "2026-12-07T15:45:55.739275+01:00",
+          "result": "blocked",
+          "source": "Public listing detail"
+        }
+      ],
+      "latest_observed_rent_eur": "980",
+      "latest_observed_rent_basis": "cold rent",
+      "latest_observed_area_m2": "99",
+      "latest_availability_check": {
+        "observed_at": "2026-12-07T15:45:55.739275+01:00",
+        "result": "blocked",
+        "source": "Public listing detail"
+      },
+      "detail_status": "blocked",
+      "detail_checked_at": "2026-12-07T15:45:55.739275+01:00"
     },
     {
       "id": "d8c1a179-a56d-4438-9e3b-fa609ea46848",
@@ -1721,15 +1789,20 @@
           "observed_at": "2026-12-06T19:27:43.092791+01:00",
           "result": "blocked",
           "source": "Public listing detail"
+        },
+        {
+          "observed_at": "2026-12-07T15:45:55.739275+01:00",
+          "result": "blocked",
+          "source": "Public listing detail"
         }
       ],
       "latest_availability_check": {
-        "observed_at": "2026-12-06T19:27:43.092791+01:00",
+        "observed_at": "2026-12-07T15:45:55.739275+01:00",
         "result": "blocked",
         "source": "Public listing detail"
       },
       "detail_status": "blocked",
-      "detail_checked_at": "2026-12-06T19:27:43.092791+01:00"
+      "detail_checked_at": "2026-12-07T15:45:55.739275+01:00"
     },
     {
       "id": "e9e17efe-e813-4c67-9abb-359056531dbc",
@@ -1765,15 +1838,20 @@
           "observed_at": "2026-12-06T19:27:43.092791+01:00",
           "result": "blocked",
           "source": "Public listing detail"
+        },
+        {
+          "observed_at": "2026-12-07T15:45:55.739275+01:00",
+          "result": "blocked",
+          "source": "Public listing detail"
         }
       ],
       "latest_availability_check": {
-        "observed_at": "2026-12-06T19:27:43.092791+01:00",
+        "observed_at": "2026-12-07T15:45:55.739275+01:00",
         "result": "blocked",
         "source": "Public listing detail"
       },
       "detail_status": "blocked",
-      "detail_checked_at": "2026-12-06T19:27:43.092791+01:00"
+      "detail_checked_at": "2026-12-07T15:45:55.739275+01:00"
     },
     {
       "id": "eccafc1a-5016-4aa8-8618-2b9b7492b722",
