@@ -1743,6 +1743,59 @@
       "detail_checked_at": "2026-12-08T16:24:21.705372+01:00"
     },
     {
+      "id": "9797003b-f3ba-4c2f-9596-ec6b27ea5e4f",
+      "category": "Apartments",
+      "location": "Röthlein",
+      "rooms": 4.0,
+      "area_m2": "125",
+      "cold_rent_eur": "1650",
+      "cold_rent_per_m2_eur": "13.20",
+      "year_built_display": "Not verified - detail page unavailable",
+      "energy": "Not specified",
+      "available": "See listing",
+      "rent_label": "cold rent",
+      "exact_grettstadt": false,
+      "property_type": "Not specified in alert",
+      "property_type_source": "Not yet verified",
+      "year_built_source": "Not yet verified",
+      "url": "https://www.immowelt.de/expose/9797003b-f3ba-4c2f-9596-ec6b27ea5e4f",
+      "first_discovered_date": "2026-12-08",
+      "discovery_date_basis": "First parsed by cloud monitor",
+      "price_history": [
+        {
+          "observed_at": "2026-12-08",
+          "rent_eur": "1650",
+          "area_m2": "125",
+          "rent_basis": "cold rent",
+          "source": "Initial saved monitor record"
+        }
+      ],
+      "last_price_observed_at": "2026-12-08T18:48:36+01:00",
+      "last_active_observed_at": "2026-12-08T18:48:36+01:00",
+      "availability_history": [
+        {
+          "observed_at": "2026-12-08T18:48:36+01:00",
+          "result": "active",
+          "source": "Provider alert"
+        },
+        {
+          "observed_at": "2026-12-08T21:00:09.238919+01:00",
+          "result": "blocked",
+          "source": "Public listing detail"
+        }
+      ],
+      "latest_observed_rent_eur": "1650",
+      "latest_observed_rent_basis": "cold rent",
+      "latest_observed_area_m2": "125",
+      "latest_availability_check": {
+        "observed_at": "2026-12-08T21:00:09.238919+01:00",
+        "result": "blocked",
+        "source": "Public listing detail"
+      },
+      "detail_status": "blocked",
+      "detail_checked_at": "2026-12-08T21:00:09.238919+01:00"
+    },
+    {
       "id": "987b8162-102a-4fd9-8596-e82824b76d3e",
       "category": "Apartments",
       "location": "Matthias-Grünewald-Ring 28, Haardt, Schweinfurt",
@@ -1900,15 +1953,20 @@
           "observed_at": "2026-12-07T15:45:55.739275+01:00",
           "result": "blocked",
           "source": "Public listing detail"
+        },
+        {
+          "observed_at": "2026-12-08T21:00:09.238919+01:00",
+          "result": "blocked",
+          "source": "Public listing detail"
         }
       ],
       "latest_availability_check": {
-        "observed_at": "2026-12-07T15:45:55.739275+01:00",
+        "observed_at": "2026-12-08T21:00:09.238919+01:00",
         "result": "blocked",
         "source": "Public listing detail"
       },
       "detail_status": "blocked",
-      "detail_checked_at": "2026-12-07T15:45:55.739275+01:00"
+      "detail_checked_at": "2026-12-08T21:00:09.238919+01:00"
     },
     {
       "id": "b4a0fa40-6c26-42c3-b672-485c02516b5a",
@@ -1947,15 +2005,20 @@
           "observed_at": "2026-12-07T15:45:55.739275+01:00",
           "result": "blocked",
           "source": "Public listing detail"
+        },
+        {
+          "observed_at": "2026-12-08T21:00:09.238919+01:00",
+          "result": "blocked",
+          "source": "Public listing detail"
         }
       ],
       "latest_availability_check": {
-        "observed_at": "2026-12-07T15:45:55.739275+01:00",
+        "observed_at": "2026-12-08T21:00:09.238919+01:00",
         "result": "blocked",
         "source": "Public listing detail"
       },
       "detail_status": "blocked",
-      "detail_checked_at": "2026-12-07T15:45:55.739275+01:00"
+      "detail_checked_at": "2026-12-08T21:00:09.238919+01:00"
     },
     {
       "id": "be6a2326-ea4a-4dac-9e9d-28b4499ec41f",
@@ -1996,15 +2059,20 @@
           "observed_at": "2026-12-07T15:45:55.739275+01:00",
           "result": "blocked",
           "source": "Public listing detail"
+        },
+        {
+          "observed_at": "2026-12-08T21:00:09.238919+01:00",
+          "result": "blocked",
+          "source": "Public listing detail"
         }
       ],
       "latest_availability_check": {
-        "observed_at": "2026-12-07T15:45:55.739275+01:00",
+        "observed_at": "2026-12-08T21:00:09.238919+01:00",
         "result": "blocked",
         "source": "Public listing detail"
       },
       "detail_status": "blocked",
-      "detail_checked_at": "2026-12-07T15:45:55.739275+01:00"
+      "detail_checked_at": "2026-12-08T21:00:09.238919+01:00"
     },
     {
       "id": "bedff3b8-983c-4f31-a233-dc09c608f3a3",
@@ -2101,15 +2169,73 @@
           "observed_at": "2026-12-07T15:45:55.739275+01:00",
           "result": "blocked",
           "source": "Public listing detail"
+        },
+        {
+          "observed_at": "2026-12-08T21:00:09.238919+01:00",
+          "result": "blocked",
+          "source": "Public listing detail"
         }
       ],
       "latest_availability_check": {
-        "observed_at": "2026-12-07T15:45:55.739275+01:00",
+        "observed_at": "2026-12-08T21:00:09.238919+01:00",
         "result": "blocked",
         "source": "Public listing detail"
       },
       "detail_status": "blocked",
-      "detail_checked_at": "2026-12-07T15:45:55.739275+01:00"
+      "detail_checked_at": "2026-12-08T21:00:09.238919+01:00"
+    },
+    {
+      "id": "db56fe32-faa7-444a-99e7-68b3398b7c84",
+      "category": "Apartments",
+      "location": "Röthlein",
+      "rooms": 5.0,
+      "area_m2": "140",
+      "cold_rent_eur": "1260",
+      "cold_rent_per_m2_eur": "9.00",
+      "year_built_display": "Not verified - detail page unavailable",
+      "energy": "Not specified",
+      "available": "See listing",
+      "rent_label": "cold rent",
+      "exact_grettstadt": false,
+      "property_type": "Not specified in alert",
+      "property_type_source": "Not yet verified",
+      "year_built_source": "Not yet verified",
+      "url": "https://www.immowelt.de/expose/db56fe32-faa7-444a-99e7-68b3398b7c84",
+      "first_discovered_date": "2026-12-08",
+      "discovery_date_basis": "First parsed by cloud monitor",
+      "price_history": [
+        {
+          "observed_at": "2026-12-08",
+          "rent_eur": "1260",
+          "area_m2": "140",
+          "rent_basis": "cold rent",
+          "source": "Initial saved monitor record"
+        }
+      ],
+      "last_price_observed_at": "2026-12-08T18:48:36+01:00",
+      "last_active_observed_at": "2026-12-08T18:48:36+01:00",
+      "availability_history": [
+        {
+          "observed_at": "2026-12-08T18:48:36+01:00",
+          "result": "active",
+          "source": "Provider alert"
+        },
+        {
+          "observed_at": "2026-12-08T21:00:09.238919+01:00",
+          "result": "blocked",
+          "source": "Public listing detail"
+        }
+      ],
+      "latest_observed_rent_eur": "1260",
+      "latest_observed_rent_basis": "cold rent",
+      "latest_observed_area_m2": "140",
+      "latest_availability_check": {
+        "observed_at": "2026-12-08T21:00:09.238919+01:00",
+        "result": "blocked",
+        "source": "Public listing detail"
+      },
+      "detail_status": "blocked",
+      "detail_checked_at": "2026-12-08T21:00:09.238919+01:00"
     },
     {
       "id": "e9e17efe-e813-4c67-9abb-359056531dbc",
