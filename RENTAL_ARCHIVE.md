@@ -2,7 +2,7 @@
 
 Search: Grettstadt +20 km · 4+ rooms · 90+ m².
 
-**43 recorded listings.** Houses appear before apartments.
+**46 recorded listings.** Houses appear before apartments.
 
 First discovered is the date this monitor first recorded the listing (Europe/Berlin), not its publication date. Historical entries use the earliest saved search record. Listings remain here even if removed by the provider. Different listing IDs may advertise the same home.
 
@@ -127,9 +127,10 @@ Price histories contain observed asking prices only. First discovery is not the 
 - Time since first discovery: 5 days (not verified days on market)
 - Asking-price observations (not completed-lease prices):
   - 2026-12-04: €800/month (cold rent); 145 m² · Initial saved monitor record
-- Latest recorded quote: €800/month (cold rent); last price observation 2026-12-04
-- Last observed active: 2026-12-04
-- Availability check: 2026-12-09 · Unknown — check failed: blocked
+- Latest recorded quote: €800/month (cold rent); last price observation 2026-12-09
+- Last observed active: 2026-12-09
+- Availability check: 2026-12-09 · Active offer observed
+- Listing seen active: 2026-12-09
 - Achieved rent / completed lease date: not publicly verified
 - [Open listing](https://www.immowelt.de/expose/26rubjzd1ugj) · ID: 26rubjzd1ugj
 
@@ -223,14 +224,14 @@ Price histories contain observed asking prices only. First discovery is not the 
 - Rent: €1150/month (cold rent) · €9.58/m²
 - Year built: Not verified - detail page unavailable
 - Sources: year — Not yet verified; type — Earlier verified search record
-- Detail check: blocked · 2026-12-08
+- Detail check: blocked · 2026-12-09
 - Energy: Not specified · Availability at discovery: Not specified
 - Time since first discovery: 5 days (not verified days on market)
 - Asking-price observations (not completed-lease prices):
   - 2026-12-04: €1150/month (cold rent); 120 m² · Initial saved monitor record
 - Latest recorded quote: €1150/month (cold rent); last price observation 2026-12-04
 - Last observed active: 2026-12-04
-- Availability check: 2026-12-08 · Unknown — check failed: blocked
+- Availability check: 2026-12-09 · Unknown — check failed: blocked
 - Achieved rent / completed lease date: not publicly verified
 - [Open listing](https://www.immowelt.de/expose/7f3997fd-8a24-49a2-8a60-31dd841f2d62) · ID: 7f3997fd-8a24-49a2-8a60-31dd841f2d62
 
@@ -314,7 +315,7 @@ Price histories contain observed asking prices only. First discovery is not the 
 - Achieved rent / completed lease date: not publicly verified
 - [Open listing](https://www.immowelt.de/expose/e9e17efe-e813-4c67-9abb-359056531dbc) · ID: e9e17efe-e813-4c67-9abb-359056531dbc
 
-## Apartments (28)
+## Apartments (31)
 
 ### 🔴 GRETTSTADT · Grettstadt
 
@@ -336,6 +337,69 @@ Price histories contain observed asking prices only. First discovery is not the 
 - Listing seen active: 2026-12-08
 - Achieved rent / completed lease date: not publicly verified
 - [Open listing](https://www.immowelt.de/expose/2d43a41d-baa6-410d-ab9f-fc619684da5b) · ID: 2d43a41d-baa6-410d-ab9f-fc619684da5b
+
+### Kolitzheim
+
+**First discovered: 2026-12-09**
+
+- Type: Not specified in alert · Category: Apartments
+- Rooms: 4.0 · Living area: 120 m²
+- Rent: €1395/month (cold rent) · €11.62/m²
+- Year built: Not verified - detail page unavailable
+- Sources: year — Not yet verified; type — Not yet verified
+- Detail check: blocked · 2026-12-09
+- Energy: Not specified · Availability at discovery: See listing
+- Time since first discovery: 0 days (not verified days on market)
+- Asking-price observations (not completed-lease prices):
+  - 2026-12-09: €1395/month (cold rent); 120 m² · Initial saved monitor record
+- Latest recorded quote: €1395/month (cold rent); last price observation 2026-12-09
+- Last observed active: 2026-12-09
+- Availability check: 2026-12-09 · Unknown — check failed: blocked
+- Listing seen active: 2026-12-09
+- Achieved rent / completed lease date: not publicly verified
+- [Open listing](https://www.immowelt.de/expose/23b96efe-cdf2-4ed6-a563-06d1ac0bb719) · ID: 23b96efe-cdf2-4ed6-a563-06d1ac0bb719
+
+### Gochsheim
+
+**First discovered: 2026-12-09**
+
+- Type: Maisonette apartment · Category: Apartments
+- Rooms: 5.0 · Living area: 150 m²
+- Rent: €700/month (advertised rent) · €4.67/m²
+- Year built: Not verified - detail page unavailable
+- Sources: year — Not yet verified; type — Provider alert
+- Detail check: blocked · 2026-12-09
+- Energy: Not specified · Availability at discovery: See listing
+- Time since first discovery: 0 days (not verified days on market)
+- Asking-price observations (not completed-lease prices):
+  - 2026-12-09: €700/month (advertised rent); 150 m² · Initial saved monitor record
+- Latest recorded quote: €700/month (advertised rent); last price observation 2026-12-09
+- Last observed active: 2026-12-09
+- Availability check: 2026-12-09 · Unknown — check failed: blocked
+- Listing seen active: 2026-12-09
+- Achieved rent / completed lease date: not publicly verified
+- [Open listing](https://www.immowelt.de/expose/26mshbm2ewt9) · ID: 26mshbm2ewt9
+
+### Volkach
+
+**First discovered: 2026-12-09**
+
+- Type: Not specified in alert · Category: Apartments
+- Rooms: 4.0 · Living area: 120 m²
+- Rent: €1250/month (cold rent) · €10.42/m²
+- Year built: Not verified - detail page unavailable
+- Sources: year — Not yet verified; type — Not yet verified
+- Detail check: blocked · 2026-12-09
+- Energy: Not specified · Availability at discovery: See listing
+- Time since first discovery: 0 days (not verified days on market)
+- Asking-price observations (not completed-lease prices):
+  - 2026-12-09: €1250/month (cold rent); 120 m² · Initial saved monitor record
+- Latest recorded quote: €1250/month (cold rent); last price observation 2026-12-09
+- Last observed active: 2026-12-09
+- Availability check: 2026-12-09 · Unknown — check failed: blocked
+- Listing seen active: 2026-12-09
+- Achieved rent / completed lease date: not publicly verified
+- [Open listing](https://www.immowelt.de/expose/c896d1de-7424-4f9c-b5e6-3562c5d72eb8) · ID: c896d1de-7424-4f9c-b5e6-3562c5d72eb8
 
 ### Wiesentheid
 
@@ -430,14 +494,14 @@ Price histories contain observed asking prices only. First discovery is not the 
 - Rent: €980/month (cold rent) · €9.90/m²
 - Year built: Not verified - detail page unavailable
 - Sources: year — Not yet verified; type — Not yet verified
-- Detail check: blocked · 2026-12-08
+- Detail check: blocked · 2026-12-09
 - Energy: Not specified · Availability at discovery: See listing
 - Time since first discovery: 2 days (not verified days on market)
 - Asking-price observations (not completed-lease prices):
   - 2026-12-07: €980/month (cold rent); 99 m² · Initial saved monitor record
 - Latest recorded quote: €980/month (cold rent); last price observation 2026-12-07
 - Last observed active: 2026-12-07
-- Availability check: 2026-12-08 · Unknown — check failed: blocked
+- Availability check: 2026-12-09 · Unknown — check failed: blocked
 - Listing seen active: 2026-12-07
 - Achieved rent / completed lease date: not publicly verified
 - [Open listing](https://www.immowelt.de/expose/bedff3b8-983c-4f31-a233-dc09c608f3a3) · ID: bedff3b8-983c-4f31-a233-dc09c608f3a3
@@ -732,14 +796,14 @@ Price histories contain observed asking prices only. First discovery is not the 
 - Rent: €1293.20/month (cold rent) · €8.50/m²
 - Year built: 1895
 - Sources: year — Earlier verified search record; type — Not yet verified
-- Detail check: blocked · 2026-12-08
+- Detail check: blocked · 2026-12-09
 - Energy: E · Availability at discovery: Not specified
 - Time since first discovery: 5 days (not verified days on market)
 - Asking-price observations (not completed-lease prices):
   - 2026-12-04: €1293.20/month (cold rent); 152.14 m² · Initial saved monitor record
 - Latest recorded quote: €1293.20/month (cold rent); last price observation 2026-12-04
 - Last observed active: 2026-12-04
-- Availability check: 2026-12-08 · Unknown — check failed: blocked
+- Availability check: 2026-12-09 · Unknown — check failed: blocked
 - Achieved rent / completed lease date: not publicly verified
 - [Open listing](https://www.immowelt.de/expose/7fc2d282-bac5-429c-a671-c5fa7735309b) · ID: 7fc2d282-bac5-429c-a671-c5fa7735309b
 
@@ -877,9 +941,10 @@ Price histories contain observed asking prices only. First discovery is not the 
 - Time since first discovery: 5 days (not verified days on market)
 - Asking-price observations (not completed-lease prices):
   - 2026-12-04: €1400/month (cold rent); 155 m² · Initial saved monitor record
-- Latest recorded quote: €1400/month (cold rent); last price observation 2026-12-04
-- Last observed active: 2026-12-04
-- Availability check: 2026-12-08 · Unknown — check failed: blocked
+- Latest recorded quote: €1400/month (cold rent); last price observation 2026-12-09
+- Last observed active: 2026-12-09
+- Availability check: 2026-12-09 · Active offer observed
+- Listing seen active: 2026-12-09
 - Achieved rent / completed lease date: not publicly verified
 - [Open listing](https://www.immowelt.de/expose/ff7087d0-403f-4034-8ab5-5cf2d4b2fb3d) · ID: ff7087d0-403f-4034-8ab5-5cf2d4b2fb3d
 
