@@ -33,6 +33,23 @@ def alert():
 
 
 class ParsingTests(unittest.TestCase):
+    def test_monthly_rent_in_native_card(self):
+        for price in ('980\xa0€/Monat', '980 € / Monat', '980 €/MONAT'):
+            raw = message(f'<a href="https://www.immowelt.de/expose/monthly">'
+                          f'{price} Kaltmiete Penthouse 4 Zimmer · 119 m² Schweinfurt (97421)</a>')
+            rows, _, failed = digest.parse_alert(raw)
+            self.assertFalse(failed)
+            self.assertEqual(len(rows), 1)
+            self.assertEqual(float(rows[0]['cold_rent_eur']), 980)
+            self.assertEqual(rows[0]['cold_rent_per_m2_eur'], '8.24')
+            self.assertEqual(rows[0]['rent_label'], 'cold rent')
+
+    def test_rates_are_not_monthly_totals(self):
+        for rate in ('8,24 €/m²', '100 € / Woche', '10 €/Monat/m²'):
+            raw = message(f'<a href="https://www.immowelt.de/expose/rate">'
+                          f'{rate} 4 Zimmer · 119 m² Schweinfurt (97421)</a>')
+            self.assertTrue(digest.parse_alert(raw)[2])
+
     def test_confirmations_not_listings(self):
         rows, category, failed = digest.parse_alert(confirmation())
         self.assertEqual((rows, category, failed), ([], 'Houses', False))

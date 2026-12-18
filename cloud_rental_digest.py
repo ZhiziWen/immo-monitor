@@ -75,7 +75,8 @@ def exact_grettstadt(location):
 def parse_card(text, url, category, min_rooms=4, min_area=90):
     rooms = re.search(r'(\d+(?:[,.]\d+)?)\s*(?:Zimmer|Zi\.?)(?!\w)', text, re.I)
     area = re.search(r'([\d.,]+)\s*m[²2](?!\w|\s*Grund)', text, re.I)
-    rent = re.search(r'(?<![\d.,])([\d.,]+)\s*€(?!\s*/)', text)
+    # Monthly totals may include /Monat. Keep unit and other rates out.
+    rent = re.search(r'(?<![\d.,])(\d[\d.,]*)\s*€(?:\s*/\s*Monat\b)?(?!\s*/)', text, re.I)
     if not rooms or not area or not rent:
         return None
     room_count = float(rooms.group(1).replace(',', '.'))
