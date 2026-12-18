@@ -2,7 +2,7 @@
 
 Search: Grettstadt +20 km · 4+ rooms · 90+ m².
 
-**47 recorded listings.** Houses appear before apartments.
+**48 recorded listings.** Houses appear before apartments.
 
 First discovered is the date this monitor first recorded the listing (Europe/Berlin), not its publication date. Historical entries use the earliest saved search record. Listings remain here even if removed by the provider. Different listing IDs may advertise the same home.
 
@@ -317,7 +317,7 @@ Price histories contain observed asking prices only. First discovery is not the 
 - Achieved rent / completed lease date: not publicly verified
 - [Open listing](https://www.immowelt.de/expose/e9e17efe-e813-4c67-9abb-359056531dbc) · ID: e9e17efe-e813-4c67-9abb-359056531dbc
 
-## Apartments (32)
+## Apartments (33)
 
 ### 🔴 GRETTSTADT · Grettstadt
 
@@ -339,6 +339,27 @@ Price histories contain observed asking prices only. First discovery is not the 
 - Listing seen active: 2026-12-08
 - Achieved rent / completed lease date: not publicly verified
 - [Open listing](https://www.immowelt.de/expose/2d43a41d-baa6-410d-ab9f-fc619684da5b) · ID: 2d43a41d-baa6-410d-ab9f-fc619684da5b
+
+### Schonungen
+
+**First discovered: 2026-12-18**
+
+- Type: Penthouse apartment · Category: Apartments
+- Rooms: 4.5 · Living area: 128.93 m²
+- Rent: €1550/month (cold rent) · €12.02/m²
+- Year built: Not specified in alert
+- Sources: year — Not yet verified; type — Provider alert
+- Detail check: Not yet checked automatically
+- Energy: Not specified · Availability at discovery: See listing
+- Time since first discovery: 0 days (not verified days on market)
+- Asking-price observations (not completed-lease prices):
+  - 2026-12-18: €1550/month (cold rent); 128.93 m² · Initial saved monitor record
+- Latest recorded quote: €1550/month (cold rent); last price observation 2026-12-18
+- Last observed active: 2026-12-18
+- Availability check: 2026-12-18 · Active offer observed
+- Listing seen active: 2026-12-18
+- Achieved rent / completed lease date: not publicly verified
+- [Open listing](https://www.immowelt.de/expose/c1d2cd80-d2ba-445f-a2df-f3063b1d8f6f) · ID: c1d2cd80-d2ba-445f-a2df-f3063b1d8f6f
 
 ### Bergrheinfeld
 

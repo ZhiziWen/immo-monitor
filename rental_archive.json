@@ -3859,6 +3859,52 @@
       "detail_checked_at": "2026-12-18T02:16:00.908873+01:00"
     },
     {
+      "id": "c1d2cd80-d2ba-445f-a2df-f3063b1d8f6f",
+      "category": "Apartments",
+      "location": "Schonungen",
+      "rooms": 4.5,
+      "area_m2": "128.93",
+      "cold_rent_eur": "1550",
+      "cold_rent_per_m2_eur": "12.02",
+      "year_built_display": "Not specified in alert",
+      "energy": "Not specified",
+      "available": "See listing",
+      "rent_label": "cold rent",
+      "exact_grettstadt": false,
+      "property_type": "Penthouse apartment",
+      "property_type_source": "Provider alert",
+      "year_built_source": "Not yet verified",
+      "url": "https://www.immowelt.de/expose/c1d2cd80-d2ba-445f-a2df-f3063b1d8f6f",
+      "first_discovered_date": "2026-12-18",
+      "discovery_date_basis": "First parsed by cloud monitor",
+      "price_history": [
+        {
+          "observed_at": "2026-12-18",
+          "rent_eur": "1550",
+          "area_m2": "128.93",
+          "rent_basis": "cold rent",
+          "source": "Initial saved monitor record"
+        }
+      ],
+      "last_price_observed_at": "2026-12-18T08:55:15+01:00",
+      "last_active_observed_at": "2026-12-18T08:55:15+01:00",
+      "availability_history": [
+        {
+          "observed_at": "2026-12-18T08:55:15+01:00",
+          "result": "active",
+          "source": "Provider alert"
+        }
+      ],
+      "latest_observed_rent_eur": "1550",
+      "latest_observed_rent_basis": "cold rent",
+      "latest_observed_area_m2": "128.93",
+      "latest_availability_check": {
+        "observed_at": "2026-12-18T08:55:15+01:00",
+        "result": "active",
+        "source": "Provider alert"
+      }
+    },
+    {
       "id": "c896d1de-7424-4f9c-b5e6-3562c5d72eb8",
       "category": "Apartments",
       "location": "Volkach",
