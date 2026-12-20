@@ -124,14 +124,14 @@ Price histories contain observed asking prices only. First discovery is not the 
 - Rent: €800/month (cold rent) · €5.52/m²
 - Year built: 1975
 - Sources: year — Earlier verified search record; type — Earlier verified search record
-- Detail check: blocked · 2026-12-19
+- Detail check: blocked · 2026-12-20
 - Energy: Not specified · Availability at discovery: Immediately
 - Time since first discovery: 16 days (not verified days on market)
 - Asking-price observations (not completed-lease prices):
   - 2026-12-04: €800/month (cold rent); 145 m² · Initial saved monitor record
 - Latest recorded quote: €800/month (cold rent); last price observation 2026-12-09
 - Last observed active: 2026-12-09
-- Availability check: 2026-12-19 · Unknown — check failed: blocked
+- Availability check: 2026-12-20 · Unknown — check failed: blocked
 - Listing seen active: 2026-12-09
 - Achieved rent / completed lease date: not publicly verified
 - [Open listing](https://www.immowelt.de/expose/26rubjzd1ugj) · ID: 26rubjzd1ugj
@@ -306,14 +306,14 @@ Price histories contain observed asking prices only. First discovery is not the 
 - Rent: €1660/month (cold rent) · €13.28/m²
 - Year built: Not verified - detail page unavailable
 - Sources: year — Not yet verified; type — Earlier verified search record
-- Detail check: blocked · 2026-12-19
+- Detail check: blocked · 2026-12-20
 - Energy: Not specified · Availability at discovery: Not specified
 - Time since first discovery: 16 days (not verified days on market)
 - Asking-price observations (not completed-lease prices):
   - 2026-12-04: €1660/month (cold rent); 125 m² · Initial saved monitor record
 - Latest recorded quote: €1660/month (cold rent); last price observation 2026-12-04
 - Last observed active: 2026-12-04
-- Availability check: 2026-12-19 · Unknown — check failed: blocked
+- Availability check: 2026-12-20 · Unknown — check failed: blocked
 - Achieved rent / completed lease date: not publicly verified
 - [Open listing](https://www.immowelt.de/expose/e9e17efe-e813-4c67-9abb-359056531dbc) · ID: e9e17efe-e813-4c67-9abb-359056531dbc
 
@@ -328,14 +328,14 @@ Price histories contain observed asking prices only. First discovery is not the 
 - Rent: €780/month (cold rent) · €7.43/m²
 - Year built: Not verified - detail page unavailable
 - Sources: year — Not yet verified; type — Not yet verified
-- Detail check: blocked · 2026-12-19
+- Detail check: blocked · 2026-12-20
 - Energy: Not specified · Availability at discovery: See listing
 - Time since first discovery: 12 days (not verified days on market)
 - Asking-price observations (not completed-lease prices):
   - 2026-12-08: €780/month (cold rent); 105 m² · Initial saved monitor record
 - Latest recorded quote: €780/month (cold rent); last price observation 2026-12-08
 - Last observed active: 2026-12-08
-- Availability check: 2026-12-19 · Unknown — check failed: blocked
+- Availability check: 2026-12-20 · Unknown — check failed: blocked
 - Listing seen active: 2026-12-08
 - Achieved rent / completed lease date: not publicly verified
 - [Open listing](https://www.immowelt.de/expose/2d43a41d-baa6-410d-ab9f-fc619684da5b) · ID: 2d43a41d-baa6-410d-ab9f-fc619684da5b
@@ -496,14 +496,14 @@ Price histories contain observed asking prices only. First discovery is not the 
 - Rent: €1650/month (cold rent) · €13.20/m²
 - Year built: Not verified - detail page unavailable
 - Sources: year — Not yet verified; type — Not yet verified
-- Detail check: blocked · 2026-12-19
+- Detail check: blocked · 2026-12-20
 - Energy: Not specified · Availability at discovery: See listing
 - Time since first discovery: 12 days (not verified days on market)
 - Asking-price observations (not completed-lease prices):
   - 2026-12-08: €1650/month (cold rent); 125 m² · Initial saved monitor record
 - Latest recorded quote: €1650/month (cold rent); last price observation 2026-12-08
 - Last observed active: 2026-12-08
-- Availability check: 2026-12-19 · Unknown — check failed: blocked
+- Availability check: 2026-12-20 · Unknown — check failed: blocked
 - Listing seen active: 2026-12-08
 - Achieved rent / completed lease date: not publicly verified
 - [Open listing](https://www.immowelt.de/expose/9797003b-f3ba-4c2f-9596-ec6b27ea5e4f) · ID: 9797003b-f3ba-4c2f-9596-ec6b27ea5e4f
@@ -721,14 +721,14 @@ Price histories contain observed asking prices only. First discovery is not the 
 - Rent: €1420/month (cold rent) · €11.54/m²
 - Year built: 2026
 - Sources: year — Earlier verified search record; type — Not yet verified
-- Detail check: blocked · 2026-12-19
+- Detail check: blocked · 2026-12-20
 - Energy: Not specified · Availability at discovery: 2027-04-01
 - Time since first discovery: 16 days (not verified days on market)
 - Asking-price observations (not completed-lease prices):
   - 2026-12-04: €1420/month (cold rent); 123 m² · Initial saved monitor record
 - Latest recorded quote: €1420/month (cold rent); last price observation 2026-12-15
 - Last observed active: 2026-12-15
-- Availability check: 2026-12-19 · Unknown — check failed: blocked
+- Availability check: 2026-12-20 · Unknown — check failed: blocked
 - Listing seen active: 2026-12-15
 - Achieved rent / completed lease date: not publicly verified
 - [Open listing](https://www.immowelt.de/expose/26n9h73iujik) · ID: 26n9h73iujik
@@ -742,14 +742,14 @@ Price histories contain observed asking prices only. First discovery is not the 
 - Rent: €1800/month (cold rent) · €7.41/m²
 - Year built: 1995
 - Sources: year — Earlier verified search record; type — Not yet verified
-- Detail check: blocked · 2026-12-19
+- Detail check: blocked · 2026-12-20
 - Energy: D · Availability at discovery: Immediately
 - Time since first discovery: 16 days (not verified days on market)
 - Asking-price observations (not completed-lease prices):
   - 2026-12-04: €1800/month (cold rent); 243 m² · Initial saved monitor record
 - Latest recorded quote: €1800/month (cold rent); last price observation 2026-12-04
 - Last observed active: 2026-12-04
-- Availability check: 2026-12-19 · Unknown — check failed: blocked
+- Availability check: 2026-12-20 · Unknown — check failed: blocked
 - Achieved rent / completed lease date: not publicly verified
 - [Open listing](https://www.immowelt.de/expose/28496379-83ba-467e-8b12-74f92202d702) · ID: 28496379-83ba-467e-8b12-74f92202d702
 
