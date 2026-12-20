@@ -2,7 +2,7 @@
 
 Search: Grettstadt +20 km · 4+ rooms · 90+ m².
 
-**50 recorded listings.** Houses appear before apartments.
+**51 recorded listings.** Houses appear before apartments.
 
 First discovered is the date this monitor first recorded the listing (Europe/Berlin), not its publication date. Historical entries use the earliest saved search record. Listings remain here even if removed by the provider. Different listing IDs may advertise the same home.
 
@@ -338,7 +338,7 @@ Price histories contain observed asking prices only. First discovery is not the 
 - Achieved rent / completed lease date: not publicly verified
 - [Open listing](https://www.immowelt.de/expose/e9e17efe-e813-4c67-9abb-359056531dbc) · ID: e9e17efe-e813-4c67-9abb-359056531dbc
 
-## Apartments (34)
+## Apartments (35)
 
 ### 🔴 GRETTSTADT · Grettstadt
 
@@ -360,6 +360,27 @@ Price histories contain observed asking prices only. First discovery is not the 
 - Listing seen active: 2026-12-08
 - Achieved rent / completed lease date: not publicly verified
 - [Open listing](https://www.immowelt.de/expose/2d43a41d-baa6-410d-ab9f-fc619684da5b) · ID: 2d43a41d-baa6-410d-ab9f-fc619684da5b
+
+### Grafenrheinfeld
+
+**First discovered: 2026-12-20**
+
+- Type: Not specified in alert · Category: Apartments
+- Rooms: 4.0 · Living area: 126 m²
+- Rent: €1000/month (cold rent) · €7.94/m²
+- Year built: Not verified - detail page unavailable
+- Sources: year — Not yet verified; type — Not yet verified
+- Detail check: blocked · 2026-12-20
+- Energy: Not specified · Availability at discovery: See listing
+- Time since first discovery: 0 days (not verified days on market)
+- Asking-price observations (not completed-lease prices):
+  - 2026-12-20: €1000/month (cold rent); 126 m² · Initial saved monitor record
+- Latest recorded quote: €1000/month (cold rent); last price observation 2026-12-20
+- Last observed active: 2026-12-20
+- Availability check: 2026-12-20 · Unknown — check failed: blocked
+- Listing seen active: 2026-12-20
+- Achieved rent / completed lease date: not publicly verified
+- [Open listing](https://www.immowelt.de/expose/fcfa2fcc-4abf-421b-9964-15e18ee14388) · ID: fcfa2fcc-4abf-421b-9964-15e18ee14388
 
 ### Schweinfurt
 
