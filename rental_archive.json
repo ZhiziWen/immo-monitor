@@ -2784,7 +2784,7 @@
           "source": "Public listing detail"
         },
         {
-          "observed_at": "2026-12-25T02:23:44.578845+01:00",
+          "observed_at": "2026-12-25T21:57:30.637443+01:00",
           "result": "blocked",
           "source": "Public listing detail"
         }
@@ -2793,12 +2793,12 @@
       "latest_observed_rent_basis": "cold rent",
       "latest_observed_area_m2": "105",
       "latest_availability_check": {
-        "observed_at": "2026-12-25T02:23:44.578845+01:00",
+        "observed_at": "2026-12-25T21:57:30.637443+01:00",
         "result": "blocked",
         "source": "Public listing detail"
       },
       "detail_status": "blocked",
-      "detail_checked_at": "2026-12-25T02:23:44.578845+01:00"
+      "detail_checked_at": "2026-12-25T21:57:30.637443+01:00"
     },
     {
       "id": "3420e456-076e-4e97-a580-d6bd64645be9",
@@ -4258,18 +4258,18 @@
           "source": "Public listing detail"
         },
         {
-          "observed_at": "2026-12-25T02:23:44.578845+01:00",
+          "observed_at": "2026-12-25T21:57:30.637443+01:00",
           "result": "blocked",
           "source": "Public listing detail"
         }
       ],
       "latest_availability_check": {
-        "observed_at": "2026-12-25T02:23:44.578845+01:00",
+        "observed_at": "2026-12-25T21:57:30.637443+01:00",
         "result": "blocked",
         "source": "Public listing detail"
       },
       "detail_status": "blocked",
-      "detail_checked_at": "2026-12-25T02:23:44.578845+01:00"
+      "detail_checked_at": "2026-12-25T21:57:30.637443+01:00"
     },
     {
       "id": "7fc2d282-bac5-429c-a671-c5fa7735309b",
@@ -4397,18 +4397,18 @@
           "source": "Public listing detail"
         },
         {
-          "observed_at": "2026-12-25T02:23:44.578845+01:00",
+          "observed_at": "2026-12-25T21:57:30.637443+01:00",
           "result": "blocked",
           "source": "Public listing detail"
         }
       ],
       "latest_availability_check": {
-        "observed_at": "2026-12-25T02:23:44.578845+01:00",
+        "observed_at": "2026-12-25T21:57:30.637443+01:00",
         "result": "blocked",
         "source": "Public listing detail"
       },
       "detail_status": "blocked",
-      "detail_checked_at": "2026-12-25T02:23:44.578845+01:00",
+      "detail_checked_at": "2026-12-25T21:57:30.637443+01:00",
       "latest_observed_rent_eur": "1293",
       "latest_observed_rent_basis": "cold rent",
       "latest_observed_area_m2": "152.14"
@@ -4532,18 +4532,18 @@
           "source": "Public listing detail"
         },
         {
-          "observed_at": "2026-12-25T02:23:44.578845+01:00",
+          "observed_at": "2026-12-25T21:57:30.637443+01:00",
           "result": "blocked",
           "source": "Public listing detail"
         }
       ],
       "latest_availability_check": {
-        "observed_at": "2026-12-25T02:23:44.578845+01:00",
+        "observed_at": "2026-12-25T21:57:30.637443+01:00",
         "result": "blocked",
         "source": "Public listing detail"
       },
       "detail_status": "blocked",
-      "detail_checked_at": "2026-12-25T02:23:44.578845+01:00",
+      "detail_checked_at": "2026-12-25T21:57:30.637443+01:00",
       "latest_observed_rent_eur": "1420",
       "latest_observed_rent_basis": "cold rent",
       "latest_observed_area_m2": "135"
@@ -5121,7 +5121,7 @@
           "source": "Public listing detail"
         },
         {
-          "observed_at": "2026-12-25T02:23:44.578845+01:00",
+          "observed_at": "2026-12-25T21:57:30.637443+01:00",
           "result": "blocked",
           "source": "Public listing detail"
         }
@@ -5130,12 +5130,12 @@
       "latest_observed_rent_basis": "cold rent",
       "latest_observed_area_m2": "94.66",
       "latest_availability_check": {
-        "observed_at": "2026-12-25T02:23:44.578845+01:00",
+        "observed_at": "2026-12-25T21:57:30.637443+01:00",
         "result": "blocked",
         "source": "Public listing detail"
       },
       "detail_status": "blocked",
-      "detail_checked_at": "2026-12-25T02:23:44.578845+01:00"
+      "detail_checked_at": "2026-12-25T21:57:30.637443+01:00"
     },
     {
       "id": "a348e358-bb78-469f-a67b-78b0af3a0509",
@@ -5922,7 +5922,7 @@
           "source": "Public listing detail"
         },
         {
-          "observed_at": "2026-12-25T02:23:44.578845+01:00",
+          "observed_at": "2026-12-25T21:57:30.637443+01:00",
           "result": "blocked",
           "source": "Public listing detail"
         }
@@ -5931,12 +5931,12 @@
       "latest_observed_rent_basis": "cold rent",
       "latest_observed_area_m2": "120",
       "latest_availability_check": {
-        "observed_at": "2026-12-25T02:23:44.578845+01:00",
+        "observed_at": "2026-12-25T21:57:30.637443+01:00",
         "result": "blocked",
         "source": "Public listing detail"
       },
       "detail_status": "blocked",
-      "detail_checked_at": "2026-12-25T02:23:44.578845+01:00"
+      "detail_checked_at": "2026-12-25T21:57:30.637443+01:00"
     },
     {
       "id": "d8c1a179-a56d-4438-9e3b-fa609ea46848",
