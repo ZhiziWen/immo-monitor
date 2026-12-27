@@ -920,7 +920,7 @@ Price histories contain observed asking prices only. First discovery is not the 
   - 2026-12-04: €1490/month (cold rent); 200 m² · Initial saved monitor record
 - Latest recorded quote: €1490/month (cold rent); last price observation 2026-12-27
 - Last observed active: 2026-12-27
-- Availability check: 2026-12-27 · Active offer observed
+- Availability check: 2026-12-27 · Unknown — check failed: blocked
 - Listing seen active: 2026-12-27
 - Achieved rent / completed lease date: not publicly verified
 - [Open listing](https://www.immowelt.de/expose/521bbad1-1ef2-4717-990b-dab748bca816) · ID: 521bbad1-1ef2-4717-990b-dab748bca816
