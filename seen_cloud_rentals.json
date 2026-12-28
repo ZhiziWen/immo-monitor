@@ -1,6 +1,7 @@
 {
   "listing_ids": [
     "0de04586-ad2c-4b89-acce-1d7019a4ff42",
+    "233cfx1r6ep3",
     "23b96efe-cdf2-4ed6-a563-06d1ac0bb719",
     "23ejsdnl6jtq",
     "250a3afb-e68c-4cc3-99fa-1a3dc8b2ec85",
@@ -59,6 +60,6 @@
     "Apartments",
     "Houses"
   ],
-  "last_successful_digest_date": "2026-12-27",
-  "last_successful_digest_at": "2026-12-27T09:18:46.558602+01:00"
+  "last_successful_digest_date": "2026-12-28",
+  "last_successful_digest_at": "2026-12-28T10:15:06.478817+01:00"
 }
