@@ -21,7 +21,7 @@ Price histories contain observed asking prices only. First discovery is not the 
 - Sources: year — Not yet verified; type — Provider alert
 - Detail check: blocked · 2026-12-29
 - Energy: Not specified · Availability at discovery: See listing
-- Time since first discovery: 9 days (not verified days on market)
+- Time since first discovery: 10 days (not verified days on market)
 - Asking-price observations (not completed-lease prices):
   - 2026-12-20: €2300/month (cold rent); 240 m² · Initial saved monitor record
 - Latest recorded quote: €2300/month (cold rent); last price observation 2026-12-20
@@ -42,7 +42,7 @@ Price histories contain observed asking prices only. First discovery is not the 
 - Sources: year — Not yet verified; type — Provider alert
 - Detail check: blocked · 2026-12-29
 - Energy: Not specified · Availability at discovery: See listing
-- Time since first discovery: 23 days (not verified days on market)
+- Time since first discovery: 24 days (not verified days on market)
 - Asking-price observations (not completed-lease prices):
   - 2026-12-06: €1700/month (cold rent); 170 m² · Initial saved monitor record
 - Latest recorded quote: €1700/month (cold rent); last price observation 2026-12-06
@@ -63,7 +63,7 @@ Price histories contain observed asking prices only. First discovery is not the 
 - Sources: year — User-verified listing detail; type — User-verified listing detail
 - Detail check: blocked · 2026-12-29
 - Energy: Not specified · Availability at discovery: See listing
-- Time since first discovery: 24 days (not verified days on market)
+- Time since first discovery: 25 days (not verified days on market)
 - Asking-price observations (not completed-lease prices):
   - 2026-12-05: €1050/month (cold rent); 100 m² · Initial saved monitor record
 - Latest recorded quote: €1050/month (cold rent); last price observation 2026-12-05
@@ -84,7 +84,7 @@ Price histories contain observed asking prices only. First discovery is not the 
 - Sources: year — Earlier verified search record; type — Earlier verified search record
 - Detail check: blocked · 2026-12-29
 - Energy: B · Availability at discovery: 2027-02-01
-- Time since first discovery: 25 days (not verified days on market)
+- Time since first discovery: 26 days (not verified days on market)
 - Asking-price observations (not completed-lease prices):
   - 2026-12-04: €1700/month (cold rent); 124.9 m² · Initial saved monitor record
 - Latest recorded quote: €1700/month (cold rent); last price observation 2026-12-08
@@ -103,14 +103,14 @@ Price histories contain observed asking prices only. First discovery is not the 
 - Rent: €1260/month (cold rent) · €7.12/m²
 - Year built: 1972
 - Sources: year — Earlier verified search record; type — Earlier verified search record
-- Detail check: blocked · 2026-12-29
+- Detail check: blocked · 2026-12-30
 - Energy: Not specified · Availability at discovery: Immediately
-- Time since first discovery: 25 days (not verified days on market)
+- Time since first discovery: 26 days (not verified days on market)
 - Asking-price observations (not completed-lease prices):
   - 2026-12-04: €1260/month (cold rent); 177 m² · Initial saved monitor record
 - Latest recorded quote: €1260/month (cold rent); last price observation 2026-12-14
 - Last observed active: 2026-12-14
-- Availability check: 2026-12-29 · Unknown — check failed: blocked
+- Availability check: 2026-12-30 · Unknown — check failed: blocked
 - Listing seen active: 2026-12-14
 - Achieved rent / completed lease date: not publicly verified
 - [Open listing](https://www.immowelt.de/expose/26345bp8ybmy) · ID: 26345bp8ybmy
@@ -126,7 +126,7 @@ Price histories contain observed asking prices only. First discovery is not the 
 - Sources: year — Earlier verified search record; type — Earlier verified search record
 - Detail check: blocked · 2026-12-29
 - Energy: E · Availability at discovery: 2027-01-01
-- Time since first discovery: 25 days (not verified days on market)
+- Time since first discovery: 26 days (not verified days on market)
 - Asking-price observations (not completed-lease prices):
   - 2026-12-04: €1950/month (cold rent); 230 m² · Initial saved monitor record
 - Latest recorded quote: €1950/month (cold rent); last price observation 2026-12-13
@@ -147,7 +147,7 @@ Price histories contain observed asking prices only. First discovery is not the 
 - Sources: year — Earlier verified search record; type — Earlier verified search record
 - Detail check: blocked · 2026-12-29
 - Energy: Not specified · Availability at discovery: Immediately
-- Time since first discovery: 25 days (not verified days on market)
+- Time since first discovery: 26 days (not verified days on market)
 - Asking-price observations (not completed-lease prices):
   - 2026-12-04: €800/month (cold rent); 145 m² · Initial saved monitor record
 - Latest recorded quote: €800/month (cold rent); last price observation 2026-12-09
@@ -168,7 +168,7 @@ Price histories contain observed asking prices only. First discovery is not the 
 - Sources: year — Earlier verified search record; type — Earlier verified search record
 - Detail check: blocked · 2026-12-29
 - Energy: G · Availability at discovery: Immediately
-- Time since first discovery: 25 days (not verified days on market)
+- Time since first discovery: 26 days (not verified days on market)
 - Asking-price observations (not completed-lease prices):
   - 2026-12-04: €1350/month (cold rent); 215 m² · Initial saved monitor record
 - Latest recorded quote: €1350/month (cold rent); last price observation 2026-12-06
@@ -189,7 +189,7 @@ Price histories contain observed asking prices only. First discovery is not the 
 - Sources: year — Earlier verified search record; type — Earlier verified search record
 - Detail check: blocked · 2026-12-29
 - Energy: C · Availability at discovery: 2027-02-01
-- Time since first discovery: 25 days (not verified days on market)
+- Time since first discovery: 26 days (not verified days on market)
 - Asking-price observations (not completed-lease prices):
   - 2026-12-04: €1100/month (cold rent); 135 m² · Initial saved monitor record
 - Latest recorded quote: €1100/month (cold rent); last price observation 2026-12-29
@@ -210,7 +210,7 @@ Price histories contain observed asking prices only. First discovery is not the 
 - Sources: year — Not yet verified; type — Earlier verified search record
 - Detail check: blocked · 2026-12-29
 - Energy: Not specified · Availability at discovery: Not specified
-- Time since first discovery: 25 days (not verified days on market)
+- Time since first discovery: 26 days (not verified days on market)
 - Asking-price observations (not completed-lease prices):
   - 2026-12-04: €1390/month (cold rent); 120 m² · Initial saved monitor record
 - Latest recorded quote: €1390/month (cold rent); last price observation 2026-12-04
@@ -230,7 +230,7 @@ Price histories contain observed asking prices only. First discovery is not the 
 - Sources: year — Not yet verified; type — Earlier verified search record
 - Detail check: blocked · 2026-12-29
 - Energy: Not specified · Availability at discovery: Not specified
-- Time since first discovery: 25 days (not verified days on market)
+- Time since first discovery: 26 days (not verified days on market)
 - Asking-price observations (not completed-lease prices):
   - 2026-12-04: €1250/month (cold rent); 140 m² · Initial saved monitor record
 - Latest recorded quote: €1250/month (cold rent); last price observation 2026-12-04
@@ -250,7 +250,7 @@ Price histories contain observed asking prices only. First discovery is not the 
 - Sources: year — Not yet verified; type — Earlier verified search record
 - Detail check: blocked · 2026-12-29
 - Energy: Not specified · Availability at discovery: Not specified
-- Time since first discovery: 25 days (not verified days on market)
+- Time since first discovery: 26 days (not verified days on market)
 - Asking-price observations (not completed-lease prices):
   - 2026-12-04: €1150/month (cold rent); 120 m² · Initial saved monitor record
 - Latest recorded quote: €1150/month (cold rent); last price observation 2026-12-04
@@ -270,7 +270,7 @@ Price histories contain observed asking prices only. First discovery is not the 
 - Sources: year — Not yet verified; type — Earlier verified search record
 - Detail check: blocked · 2026-12-29
 - Energy: Not specified · Availability at discovery: Not specified
-- Time since first discovery: 25 days (not verified days on market)
+- Time since first discovery: 26 days (not verified days on market)
 - Asking-price observations (not completed-lease prices):
   - 2026-12-04: €800/month (cold rent); 100 m² · Initial saved monitor record
 - Latest recorded quote: €800/month (cold rent); last price observation 2026-12-04
@@ -290,7 +290,7 @@ Price histories contain observed asking prices only. First discovery is not the 
 - Sources: year — Earlier verified search record; type — Earlier verified search record
 - Detail check: blocked · 2026-12-29
 - Energy: Not specified · Availability at discovery: 2027-03-01
-- Time since first discovery: 25 days (not verified days on market)
+- Time since first discovery: 26 days (not verified days on market)
 - Asking-price observations (not completed-lease prices):
   - 2026-12-04: €915/month (cold rent); 122 m² · Initial saved monitor record
 - Latest recorded quote: €915/month (cold rent); last price observation 2026-12-29
@@ -311,7 +311,7 @@ Price histories contain observed asking prices only. First discovery is not the 
 - Sources: year — Not yet verified; type — Earlier verified search record
 - Detail check: blocked · 2026-12-29
 - Energy: Not specified · Availability at discovery: Immediately
-- Time since first discovery: 25 days (not verified days on market)
+- Time since first discovery: 26 days (not verified days on market)
 - Asking-price observations (not completed-lease prices):
   - 2026-12-04: €1490/month (cold rent); 200 m² · Initial saved monitor record
 - Latest recorded quote: €1490/month (cold rent); last price observation 2026-12-27
@@ -332,7 +332,7 @@ Price histories contain observed asking prices only. First discovery is not the 
 - Sources: year — Not yet verified; type — Earlier verified search record
 - Detail check: blocked · 2026-12-29
 - Energy: Not specified · Availability at discovery: Not specified
-- Time since first discovery: 25 days (not verified days on market)
+- Time since first discovery: 26 days (not verified days on market)
 - Asking-price observations (not completed-lease prices):
   - 2026-12-04: €1660/month (cold rent); 125 m² · Initial saved monitor record
 - Latest recorded quote: €1660/month (cold rent); last price observation 2026-12-04
@@ -354,7 +354,7 @@ Price histories contain observed asking prices only. First discovery is not the 
 - Sources: year — Not yet verified; type — Not yet verified
 - Detail check: blocked · 2026-12-29
 - Energy: Not specified · Availability at discovery: See listing
-- Time since first discovery: 21 days (not verified days on market)
+- Time since first discovery: 22 days (not verified days on market)
 - Asking-price observations (not completed-lease prices):
   - 2026-12-08: €780/month (cold rent); 105 m² · Initial saved monitor record
 - Latest recorded quote: €780/month (cold rent); last price observation 2026-12-08
@@ -375,7 +375,7 @@ Price histories contain observed asking prices only. First discovery is not the 
 - Sources: year — Not yet verified; type — Not yet verified
 - Detail check: blocked · 2026-12-29
 - Energy: Not specified · Availability at discovery: See listing
-- Time since first discovery: 0 days (not verified days on market)
+- Time since first discovery: 1 days (not verified days on market)
 - Asking-price observations (not completed-lease prices):
   - 2026-12-29: €1840/month (cold rent); 160 m² · Initial saved monitor record
 - Latest recorded quote: €1840/month (cold rent); last price observation 2026-12-29
@@ -396,7 +396,7 @@ Price histories contain observed asking prices only. First discovery is not the 
 - Sources: year — Not yet verified; type — Provider alert
 - Detail check: blocked · 2026-12-29
 - Energy: Not specified · Availability at discovery: See listing
-- Time since first discovery: 0 days (not verified days on market)
+- Time since first discovery: 1 days (not verified days on market)
 - Asking-price observations (not completed-lease prices):
   - 2026-12-29: €990/month (cold rent); 110 m² · Initial saved monitor record
 - Latest recorded quote: €990/month (cold rent); last price observation 2026-12-29
@@ -417,7 +417,7 @@ Price histories contain observed asking prices only. First discovery is not the 
 - Sources: year — Not yet verified; type — Not yet verified
 - Detail check: blocked · 2026-12-29
 - Energy: Not specified · Availability at discovery: See listing
-- Time since first discovery: 1 days (not verified days on market)
+- Time since first discovery: 2 days (not verified days on market)
 - Asking-price observations (not completed-lease prices):
   - 2026-12-28: €1150/month (cold rent); 117 m² · Initial saved monitor record
 - Latest recorded quote: €1150/month (cold rent); last price observation 2026-12-28
@@ -438,7 +438,7 @@ Price histories contain observed asking prices only. First discovery is not the 
 - Sources: year — Not yet verified; type — Not yet verified
 - Detail check: blocked · 2026-12-29
 - Energy: Not specified · Availability at discovery: See listing
-- Time since first discovery: 1 days (not verified days on market)
+- Time since first discovery: 2 days (not verified days on market)
 - Asking-price observations (not completed-lease prices):
   - 2026-12-28: €1150/month (cold rent); 98.83 m² · Initial saved monitor record
 - Latest recorded quote: €1150/month (cold rent); last price observation 2026-12-28
@@ -459,7 +459,7 @@ Price histories contain observed asking prices only. First discovery is not the 
 - Sources: year — Not yet verified; type — Not yet verified
 - Detail check: blocked · 2026-12-29
 - Energy: Not specified · Availability at discovery: See listing
-- Time since first discovery: 4 days (not verified days on market)
+- Time since first discovery: 5 days (not verified days on market)
 - Asking-price observations (not completed-lease prices):
   - 2026-12-25: €1290/month (cold rent); 133 m² · Initial saved monitor record
 - Latest recorded quote: €1290/month (cold rent); last price observation 2026-12-25
@@ -480,7 +480,7 @@ Price histories contain observed asking prices only. First discovery is not the 
 - Sources: year — Not yet verified; type — Not yet verified
 - Detail check: blocked · 2026-12-29
 - Energy: Not specified · Availability at discovery: See listing
-- Time since first discovery: 8 days (not verified days on market)
+- Time since first discovery: 9 days (not verified days on market)
 - Asking-price observations (not completed-lease prices):
   - 2026-12-21: €1420/month (cold rent); 123 m² · Initial saved monitor record
 - Latest recorded quote: €1420/month (cold rent); last price observation 2026-12-21
@@ -501,7 +501,7 @@ Price histories contain observed asking prices only. First discovery is not the 
 - Sources: year — Not yet verified; type — Not yet verified
 - Detail check: blocked · 2026-12-29
 - Energy: Not specified · Availability at discovery: See listing
-- Time since first discovery: 8 days (not verified days on market)
+- Time since first discovery: 9 days (not verified days on market)
 - Asking-price observations (not completed-lease prices):
   - 2026-12-21: €1035/month (cold rent); 94.66 m² · Initial saved monitor record
 - Latest recorded quote: €1035/month (cold rent); last price observation 2026-12-21
@@ -522,7 +522,7 @@ Price histories contain observed asking prices only. First discovery is not the 
 - Sources: year — Not yet verified; type — Not yet verified
 - Detail check: blocked · 2026-12-29
 - Energy: Not specified · Availability at discovery: See listing
-- Time since first discovery: 9 days (not verified days on market)
+- Time since first discovery: 10 days (not verified days on market)
 - Asking-price observations (not completed-lease prices):
   - 2026-12-20: €1000/month (cold rent); 126 m² · Initial saved monitor record
 - Latest recorded quote: €1000/month (cold rent); last price observation 2026-12-20
@@ -543,7 +543,7 @@ Price histories contain observed asking prices only. First discovery is not the 
 - Sources: year — Not yet verified; type — Provider alert
 - Detail check: blocked · 2026-12-29
 - Energy: Not specified · Availability at discovery: See listing
-- Time since first discovery: 11 days (not verified days on market)
+- Time since first discovery: 12 days (not verified days on market)
 - Asking-price observations (not completed-lease prices):
   - 2026-12-18: €980/month (cold rent); 119 m² · Initial saved monitor record
 - Latest recorded quote: €980/month (cold rent); last price observation 2026-12-18
@@ -564,7 +564,7 @@ Price histories contain observed asking prices only. First discovery is not the 
 - Sources: year — Not yet verified; type — Provider alert
 - Detail check: blocked · 2026-12-29
 - Energy: Not specified · Availability at discovery: See listing
-- Time since first discovery: 11 days (not verified days on market)
+- Time since first discovery: 12 days (not verified days on market)
 - Asking-price observations (not completed-lease prices):
   - 2026-12-18: €1550/month (cold rent); 128.93 m² · Initial saved monitor record
 - Latest recorded quote: €1550/month (cold rent); last price observation 2026-12-18
@@ -583,14 +583,14 @@ Price histories contain observed asking prices only. First discovery is not the 
 - Rent: €1000/month (advertised rent) · €8.70/m²
 - Year built: Not verified - detail page unavailable
 - Sources: year — Not yet verified; type — Not yet verified
-- Detail check: blocked · 2026-12-29
+- Detail check: blocked · 2026-12-30
 - Energy: Not specified · Availability at discovery: See listing
-- Time since first discovery: 17 days (not verified days on market)
+- Time since first discovery: 18 days (not verified days on market)
 - Asking-price observations (not completed-lease prices):
   - 2026-12-12: €1000/month (advertised rent); 115 m² · Initial saved monitor record
 - Latest recorded quote: €1000/month (advertised rent); last price observation 2026-12-12
 - Last observed active: 2026-12-12
-- Availability check: 2026-12-29 · Unknown — check failed: blocked
+- Availability check: 2026-12-30 · Unknown — check failed: blocked
 - Listing seen active: 2026-12-12
 - Achieved rent / completed lease date: not publicly verified
 - [Open listing](https://www.immowelt.de/expose/26ms2helusfn) · ID: 26ms2helusfn
@@ -606,7 +606,7 @@ Price histories contain observed asking prices only. First discovery is not the 
 - Sources: year — Not yet verified; type — Not yet verified
 - Detail check: blocked · 2026-12-29
 - Energy: Not specified · Availability at discovery: See listing
-- Time since first discovery: 20 days (not verified days on market)
+- Time since first discovery: 21 days (not verified days on market)
 - Asking-price observations (not completed-lease prices):
   - 2026-12-09: €1395/month (cold rent); 120 m² · Initial saved monitor record
 - Latest recorded quote: €1395/month (cold rent); last price observation 2026-12-09
@@ -627,7 +627,7 @@ Price histories contain observed asking prices only. First discovery is not the 
 - Sources: year — Not yet verified; type — Provider alert
 - Detail check: blocked · 2026-12-29
 - Energy: Not specified · Availability at discovery: See listing
-- Time since first discovery: 20 days (not verified days on market)
+- Time since first discovery: 21 days (not verified days on market)
 - Asking-price observations (not completed-lease prices):
   - 2026-12-09: €700/month (advertised rent); 150 m² · Initial saved monitor record
 - Latest recorded quote: €700/month (advertised rent); last price observation 2026-12-09
@@ -648,7 +648,7 @@ Price histories contain observed asking prices only. First discovery is not the 
 - Sources: year — Not yet verified; type — Not yet verified
 - Detail check: blocked · 2026-12-29
 - Energy: Not specified · Availability at discovery: See listing
-- Time since first discovery: 20 days (not verified days on market)
+- Time since first discovery: 21 days (not verified days on market)
 - Asking-price observations (not completed-lease prices):
   - 2026-12-09: €1250/month (cold rent); 120 m² · Initial saved monitor record
 - Latest recorded quote: €1250/month (cold rent); last price observation 2026-12-09
@@ -669,7 +669,7 @@ Price histories contain observed asking prices only. First discovery is not the 
 - Sources: year — Not yet verified; type — Provider alert
 - Detail check: blocked · 2026-12-29
 - Energy: Not specified · Availability at discovery: See listing
-- Time since first discovery: 21 days (not verified days on market)
+- Time since first discovery: 22 days (not verified days on market)
 - Asking-price observations (not completed-lease prices):
   - 2026-12-08: €1500/month (cold rent); 133.75 m² · Initial saved monitor record
 - Latest recorded quote: €1500/month (cold rent); last price observation 2026-12-08
@@ -690,7 +690,7 @@ Price histories contain observed asking prices only. First discovery is not the 
 - Sources: year — Not yet verified; type — Not yet verified
 - Detail check: blocked · 2026-12-29
 - Energy: Not specified · Availability at discovery: See listing
-- Time since first discovery: 21 days (not verified days on market)
+- Time since first discovery: 22 days (not verified days on market)
 - Asking-price observations (not completed-lease prices):
   - 2026-12-08: €1650/month (cold rent); 125 m² · Initial saved monitor record
 - Latest recorded quote: €1650/month (cold rent); last price observation 2026-12-08
@@ -711,7 +711,7 @@ Price histories contain observed asking prices only. First discovery is not the 
 - Sources: year — Not yet verified; type — Not yet verified
 - Detail check: blocked · 2026-12-29
 - Energy: Not specified · Availability at discovery: See listing
-- Time since first discovery: 21 days (not verified days on market)
+- Time since first discovery: 22 days (not verified days on market)
 - Asking-price observations (not completed-lease prices):
   - 2026-12-08: €1260/month (cold rent); 140 m² · Initial saved monitor record
 - Latest recorded quote: €1260/month (cold rent); last price observation 2026-12-08
@@ -732,7 +732,7 @@ Price histories contain observed asking prices only. First discovery is not the 
 - Sources: year — Not yet verified; type — Not yet verified
 - Detail check: blocked · 2026-12-29
 - Energy: Not specified · Availability at discovery: See listing
-- Time since first discovery: 22 days (not verified days on market)
+- Time since first discovery: 23 days (not verified days on market)
 - Asking-price observations (not completed-lease prices):
   - 2026-12-07: €905/month (cold rent); 100.26 m² · Initial saved monitor record
 - Latest recorded quote: €905/month (cold rent); last price observation 2026-12-07
@@ -753,7 +753,7 @@ Price histories contain observed asking prices only. First discovery is not the 
 - Sources: year — Not yet verified; type — Not yet verified
 - Detail check: blocked · 2026-12-29
 - Energy: Not specified · Availability at discovery: See listing
-- Time since first discovery: 22 days (not verified days on market)
+- Time since first discovery: 23 days (not verified days on market)
 - Asking-price observations (not completed-lease prices):
   - 2026-12-07: €980/month (cold rent); 99 m² · Initial saved monitor record
 - Latest recorded quote: €980/month (cold rent); last price observation 2026-12-07
@@ -774,7 +774,7 @@ Price histories contain observed asking prices only. First discovery is not the 
 - Sources: year — Earlier verified search record; type — Not yet verified
 - Detail check: blocked · 2026-12-29
 - Energy: A · Availability at discovery: Immediately
-- Time since first discovery: 25 days (not verified days on market)
+- Time since first discovery: 26 days (not verified days on market)
 - Asking-price observations (not completed-lease prices):
   - 2026-12-04: €1220/month (cold rent); 103 m² · Initial saved monitor record
 - Latest recorded quote: €1220/month (cold rent); last price observation 2026-12-25
@@ -795,7 +795,7 @@ Price histories contain observed asking prices only. First discovery is not the 
 - Sources: year — Not yet verified; type — Not yet verified
 - Detail check: blocked · 2026-12-29
 - Energy: Not specified · Availability at discovery: Immediately
-- Time since first discovery: 25 days (not verified days on market)
+- Time since first discovery: 26 days (not verified days on market)
 - Asking-price observations (not completed-lease prices):
   - 2026-12-04: €945/month (cold rent); 95 m² · Initial saved monitor record
 - Latest recorded quote: €945/month (cold rent); last price observation 2026-12-04
@@ -813,16 +813,16 @@ Price histories contain observed asking prices only. First discovery is not the 
 - Rent: €995/month (cold rent) · €7.32/m²
 - Year built: 1993
 - Sources: year — Earlier verified search record; type — Not yet verified
-- Detail check: blocked · 2026-12-29
+- Detail check: blocked · 2026-12-30
 - Energy: Not specified · Availability at discovery: 2027-02-01
-- Time since first discovery: 25 days (not verified days on market)
+- Time since first discovery: 26 days (not verified days on market)
 - Asking-price observations (not completed-lease prices):
   - 2026-12-04: €1130/month (cold rent); 136 m² · Initial saved monitor record
   - 2026-12-29: €995/month (cold rent); 136 m² · Provider alert
 - Latest recorded quote: €995/month (cold rent); last price observation 2026-12-29
 - Observed quote change: €-135.00/month (-11.9%)
 - Last observed active: 2026-12-29
-- Availability check: 2026-12-29 · Active offer observed
+- Availability check: 2026-12-30 · Unknown — check failed: blocked
 - Listing seen active: 2026-12-29
 - Achieved rent / completed lease date: not publicly verified
 - [Open listing](https://www.immowelt.de/expose/261rapfkkglu) · ID: 261rapfkkglu
@@ -836,14 +836,14 @@ Price histories contain observed asking prices only. First discovery is not the 
 - Rent: €1250/month (cold rent) · €8.28/m²
 - Year built: 1998
 - Sources: year — Earlier verified search record; type — Not yet verified
-- Detail check: blocked · 2026-12-29
+- Detail check: blocked · 2026-12-30
 - Energy: Not specified · Availability at discovery: 2027-01-01
-- Time since first discovery: 25 days (not verified days on market)
+- Time since first discovery: 26 days (not verified days on market)
 - Asking-price observations (not completed-lease prices):
   - 2026-12-04: €1250/month (cold rent); 151 m² · Initial saved monitor record
 - Latest recorded quote: €1250/month (cold rent); last price observation 2026-12-27
 - Last observed active: 2026-12-27
-- Availability check: 2026-12-29 · Unknown — check failed: blocked
+- Availability check: 2026-12-30 · Unknown — check failed: blocked
 - Listing seen active: 2026-12-27
 - Achieved rent / completed lease date: not publicly verified
 - [Open listing](https://www.immowelt.de/expose/263adj72vb2v) · ID: 263adj72vb2v
@@ -859,7 +859,7 @@ Price histories contain observed asking prices only. First discovery is not the 
 - Sources: year — Earlier verified search record; type — Not yet verified
 - Detail check: blocked · 2026-12-29
 - Energy: B · Availability at discovery: Immediately
-- Time since first discovery: 25 days (not verified days on market)
+- Time since first discovery: 26 days (not verified days on market)
 - Asking-price observations (not completed-lease prices):
   - 2026-12-04: €1695/month (cold rent); 153 m² · Initial saved monitor record
 - Latest recorded quote: €1695/month (cold rent); last price observation 2026-12-06
@@ -880,7 +880,7 @@ Price histories contain observed asking prices only. First discovery is not the 
 - Sources: year — Not yet verified; type — Not yet verified
 - Detail check: blocked · 2026-12-29
 - Energy: Not specified · Availability at discovery: 2027-03-01
-- Time since first discovery: 25 days (not verified days on market)
+- Time since first discovery: 26 days (not verified days on market)
 - Asking-price observations (not completed-lease prices):
   - 2026-12-04: €979/month (cold rent); 110 m² · Initial saved monitor record
 - Latest recorded quote: €979/month (cold rent); last price observation 2026-12-04
@@ -900,7 +900,7 @@ Price histories contain observed asking prices only. First discovery is not the 
 - Sources: year — Earlier verified search record; type — Not yet verified
 - Detail check: blocked · 2026-12-29
 - Energy: Not specified · Availability at discovery: 2027-03-01
-- Time since first discovery: 25 days (not verified days on market)
+- Time since first discovery: 26 days (not verified days on market)
 - Asking-price observations (not completed-lease prices):
   - 2026-12-04: €850/month (cold rent); 94 m² · Initial saved monitor record
 - Latest recorded quote: €850/month (cold rent); last price observation 2026-12-04
@@ -920,7 +920,7 @@ Price histories contain observed asking prices only. First discovery is not the 
 - Sources: year — Earlier verified search record; type — Not yet verified
 - Detail check: blocked · 2026-12-29
 - Energy: Not specified · Availability at discovery: 2027-04-01
-- Time since first discovery: 25 days (not verified days on market)
+- Time since first discovery: 26 days (not verified days on market)
 - Asking-price observations (not completed-lease prices):
   - 2026-12-04: €1420/month (cold rent); 123 m² · Initial saved monitor record
 - Latest recorded quote: €1420/month (cold rent); last price observation 2026-12-15
@@ -941,7 +941,7 @@ Price histories contain observed asking prices only. First discovery is not the 
 - Sources: year — Earlier verified search record; type — Provider alert
 - Detail check: blocked · 2026-12-29
 - Energy: D · Availability at discovery: Immediately
-- Time since first discovery: 25 days (not verified days on market)
+- Time since first discovery: 26 days (not verified days on market)
 - Asking-price observations (not completed-lease prices):
   - 2026-12-04: €1800/month (cold rent); 243 m² · Initial saved monitor record
 - Latest recorded quote: €1800/month (cold rent); last price observation 2026-12-21
@@ -962,7 +962,7 @@ Price histories contain observed asking prices only. First discovery is not the 
 - Sources: year — Not yet verified; type — Not yet verified
 - Detail check: blocked · 2026-12-29
 - Energy: Not specified · Availability at discovery: Immediately
-- Time since first discovery: 25 days (not verified days on market)
+- Time since first discovery: 26 days (not verified days on market)
 - Asking-price observations (not completed-lease prices):
   - 2026-12-04: €900/month (cold rent); 98 m² · Initial saved monitor record
 - Latest recorded quote: €900/month (cold rent); last price observation 2026-12-16
@@ -983,7 +983,7 @@ Price histories contain observed asking prices only. First discovery is not the 
 - Sources: year — Earlier verified search record; type — Not yet verified
 - Detail check: blocked · 2026-12-29
 - Energy: Not specified · Availability at discovery: Immediately
-- Time since first discovery: 25 days (not verified days on market)
+- Time since first discovery: 26 days (not verified days on market)
 - Asking-price observations (not completed-lease prices):
   - 2026-12-04: €1400/month (cold rent); 280 m² · Initial saved monitor record
 - Latest recorded quote: €1400/month (cold rent); last price observation 2026-12-13
@@ -1004,7 +1004,7 @@ Price histories contain observed asking prices only. First discovery is not the 
 - Sources: year — Not yet verified; type — Not yet verified
 - Detail check: blocked · 2026-12-29
 - Energy: Not specified · Availability at discovery: Not specified
-- Time since first discovery: 25 days (not verified days on market)
+- Time since first discovery: 26 days (not verified days on market)
 - Asking-price observations (not completed-lease prices):
   - 2026-12-04: €1490/month (cold rent); 200 m² · Initial saved monitor record
 - Latest recorded quote: €1490/month (cold rent); last price observation 2026-12-27
@@ -1025,7 +1025,7 @@ Price histories contain observed asking prices only. First discovery is not the 
 - Sources: year — Earlier verified search record; type — Not yet verified
 - Detail check: blocked · 2026-12-29
 - Energy: C · Availability at discovery: Immediately
-- Time since first discovery: 25 days (not verified days on market)
+- Time since first discovery: 26 days (not verified days on market)
 - Asking-price observations (not completed-lease prices):
   - 2026-12-04: €558.86/month (cold rent); 96.19 m² · Initial saved monitor record
 - Latest recorded quote: €558.86/month (cold rent); last price observation 2026-12-04
@@ -1045,7 +1045,7 @@ Price histories contain observed asking prices only. First discovery is not the 
 - Sources: year — Not yet verified; type — Not yet verified
 - Detail check: blocked · 2026-12-29
 - Energy: Not specified · Availability at discovery: Immediately
-- Time since first discovery: 25 days (not verified days on market)
+- Time since first discovery: 26 days (not verified days on market)
 - Asking-price observations (not completed-lease prices):
   - 2026-12-04: €1290/month (cold rent); 133 m² · Initial saved monitor record
 - Latest recorded quote: €1290/month (cold rent); last price observation 2026-12-20
@@ -1064,16 +1064,16 @@ Price histories contain observed asking prices only. First discovery is not the 
 - Rent: €1293/month (cold rent) · €8.50/m²
 - Year built: 1895
 - Sources: year — Earlier verified search record; type — Not yet verified
-- Detail check: blocked · 2026-12-29
+- Detail check: blocked · 2026-12-30
 - Energy: E · Availability at discovery: Not specified
-- Time since first discovery: 25 days (not verified days on market)
+- Time since first discovery: 26 days (not verified days on market)
 - Asking-price observations (not completed-lease prices):
   - 2026-12-04: €1293.20/month (cold rent); 152.14 m² · Initial saved monitor record
   - 2026-12-10: €1293/month (cold rent); 152.14 m² · Provider alert
 - Latest recorded quote: €1293/month (cold rent); last price observation 2026-12-10
 - Observed quote change: €-0.20/month (-0.0%)
 - Last observed active: 2026-12-10
-- Availability check: 2026-12-29 · Unknown — check failed: blocked
+- Availability check: 2026-12-30 · Unknown — check failed: blocked
 - Listing seen active: 2026-12-10
 - Achieved rent / completed lease date: not publicly verified
 - [Open listing](https://www.immowelt.de/expose/7fc2d282-bac5-429c-a671-c5fa7735309b) · ID: 7fc2d282-bac5-429c-a671-c5fa7735309b
@@ -1087,14 +1087,14 @@ Price histories contain observed asking prices only. First discovery is not the 
 - Rent: €1420/month (cold rent) · €10.52/m²
 - Year built: 1904
 - Sources: year — Earlier verified search record; type — Not yet verified
-- Detail check: blocked · 2026-12-29
+- Detail check: blocked · 2026-12-30
 - Energy: E · Availability at discovery: Not specified
-- Time since first discovery: 25 days (not verified days on market)
+- Time since first discovery: 26 days (not verified days on market)
 - Asking-price observations (not completed-lease prices):
   - 2026-12-04: €1420/month (cold rent); 135 m² · Initial saved monitor record
 - Latest recorded quote: €1420/month (cold rent); last price observation 2026-12-09
 - Last observed active: 2026-12-09
-- Availability check: 2026-12-29 · Unknown — check failed: blocked
+- Availability check: 2026-12-30 · Unknown — check failed: blocked
 - Listing seen active: 2026-12-09
 - Achieved rent / completed lease date: not publicly verified
 - [Open listing](https://www.immowelt.de/expose/8cc7610a-afdc-42f0-bcff-ccb65483e89e) · ID: 8cc7610a-afdc-42f0-bcff-ccb65483e89e
@@ -1110,7 +1110,7 @@ Price histories contain observed asking prices only. First discovery is not the 
 - Sources: year — Earlier verified search record; type — Not yet verified
 - Detail check: blocked · 2026-12-29
 - Energy: Not specified · Availability at discovery: Immediately
-- Time since first discovery: 25 days (not verified days on market)
+- Time since first discovery: 26 days (not verified days on market)
 - Asking-price observations (not completed-lease prices):
   - 2026-12-04: €880/month (cold rent); 103.68 m² · Initial saved monitor record
 - Latest recorded quote: €880/month (cold rent); last price observation 2026-12-14
@@ -1131,7 +1131,7 @@ Price histories contain observed asking prices only. First discovery is not the 
 - Sources: year — Not yet verified; type — Not yet verified
 - Detail check: blocked · 2026-12-29
 - Energy: G · Availability at discovery: Immediately
-- Time since first discovery: 25 days (not verified days on market)
+- Time since first discovery: 26 days (not verified days on market)
 - Asking-price observations (not completed-lease prices):
   - 2026-12-04: €1100/month (cold rent); 130 m² · Initial saved monitor record
 - Latest recorded quote: €1100/month (cold rent); last price observation 2026-12-16
@@ -1152,7 +1152,7 @@ Price histories contain observed asking prices only. First discovery is not the 
 - Sources: year — Earlier verified search record; type — Not yet verified
 - Detail check: blocked · 2026-12-29
 - Energy: F · Availability at discovery: Not specified
-- Time since first discovery: 25 days (not verified days on market)
+- Time since first discovery: 26 days (not verified days on market)
 - Asking-price observations (not completed-lease prices):
   - 2026-12-04: €850/month (cold rent); 91 m² · Initial saved monitor record
 - Latest recorded quote: €850/month (cold rent); last price observation 2026-12-25
@@ -1173,7 +1173,7 @@ Price histories contain observed asking prices only. First discovery is not the 
 - Sources: year — Earlier verified search record; type — Not yet verified
 - Detail check: blocked · 2026-12-29
 - Energy: F · Availability at discovery: Not specified
-- Time since first discovery: 25 days (not verified days on market)
+- Time since first discovery: 26 days (not verified days on market)
 - Asking-price observations (not completed-lease prices):
   - 2026-12-04: €850/month (cold rent); 91 m² · Initial saved monitor record
 - Latest recorded quote: €850/month (cold rent); last price observation 2026-12-27
@@ -1194,7 +1194,7 @@ Price histories contain observed asking prices only. First discovery is not the 
 - Sources: year — Earlier verified search record; type — Not yet verified
 - Detail check: blocked · 2026-12-29
 - Energy: H · Availability at discovery: Immediately
-- Time since first discovery: 25 days (not verified days on market)
+- Time since first discovery: 26 days (not verified days on market)
 - Asking-price observations (not completed-lease prices):
   - 2026-12-04: €600/month (cold rent); 100 m² · Initial saved monitor record
 - Latest recorded quote: €600/month (cold rent); last price observation 2026-12-04
@@ -1214,7 +1214,7 @@ Price histories contain observed asking prices only. First discovery is not the 
 - Sources: year — Not yet verified; type — Not yet verified
 - Detail check: blocked · 2026-12-29
 - Energy: Not specified · Availability at discovery: Immediately
-- Time since first discovery: 25 days (not verified days on market)
+- Time since first discovery: 26 days (not verified days on market)
 - Asking-price observations (not completed-lease prices):
   - 2026-12-04: €1400/month (cold rent); 155 m² · Initial saved monitor record
 - Latest recorded quote: €1400/month (cold rent); last price observation 2026-12-09
